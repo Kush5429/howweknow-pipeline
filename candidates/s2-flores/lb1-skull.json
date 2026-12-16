@@ -1,0 +1,40 @@
+{
+  "query": "Homo floresiensis skull LB1",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:LB1 skull.jpg",
+      "title": "LB1 skull.jpg",
+      "creator": "Ray from Queens, USA",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:LB1_skull.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/LB1_skull.jpg/500px-LB1_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/LB1_skull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024,
+      "height": 768,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "2f6bc96c-7c30-4f2b-8249-c180fabe4501",
+      "title": "LB1 - Homo floresiensis [skull]",
+      "creator": "Thomas Flynn",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "http://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://sketchfab.com/3d-models/4e424b65d4804a6f9be00215e5172128",
+      "preview_url": "https://api.openverse.org/v1/images/2f6bc96c-7c30-4f2b-8249-c180fabe4501/thumb/",
+      "full_url": "https://media.sketchfab.com/models/4e424b65d4804a6f9be00215e5172128/thumbnails/da40b8e420e446499f531c38dd933eb9/1024x576.jpeg",
+      "width": 1024,
+      "height": 576,
+      "download_ping": ""
+    }
+  ]
+}
