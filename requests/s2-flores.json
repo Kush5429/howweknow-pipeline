@@ -1,0 +1,12 @@
+{
+  "slug": "s2-flores",
+  "mode": "search",
+  "searches": [
+    {"id": "liang-bua-cave", "query": "Liang Bua cave Flores", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"},
+    {"id": "lb1-skull", "query": "Homo floresiensis skull LB1", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"},
+    {"id": "floresiensis-reconstruction", "query": "Homo floresiensis reconstruction", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"},
+    {"id": "flores-island", "query": "Flores island Indonesia landscape", "sources": ["wikimedia", "openverse", "unsplash", "pexels"], "limit": 12, "orientation": "tall"},
+    {"id": "stegodon", "query": "Stegodon skeleton", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"},
+    {"id": "stone-tools", "query": "Liang Bua stone tools", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"}
+  ]
+}

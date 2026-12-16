@@ -1,0 +1,75 @@
+name: Fetch images
+
+on:
+  push:
+    branches: [main]
+    paths: ["requests/*.json"]
+  workflow_dispatch:
+    inputs:
+      request:
+        description: "Request file, e.g. requests/s2-flores.json"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-images
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Work out which requests to run
+        id: pick
+        env:
+          INPUT_REQUEST: ${{ github.event.inputs.request }}
+        run: |
+          if [ -n "$INPUT_REQUEST" ]; then
+            printf '%s\n' "$INPUT_REQUEST" > to_run.txt
+          else
+            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'requests/*.json' > to_run.txt || true
+          fi
+          cat to_run.txt
+
+      - name: Run requests
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          status=0
+          while IFS= read -r req; do
+            [ -z "$req" ] && continue
+            echo "::group::$req"
+            python3 -I scripts/fetch_images.py "$req" || status=1
+            echo "::endgroup::"
+          done < to_run.txt
+          rm -f to_run.txt
+          exit $status
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "howweknow-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add candidates images 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "Nothing new to commit"
+            exit 0
+          fi
+          git commit -m "Images for $(git diff --cached --name-only | cut -d/ -f2 | sort -u | paste -sd, -)"
+          for i in 1 2 3; do
+            git pull --rebase --quiet && git push && exit 0
+            sleep 5
+          done
+          exit 1

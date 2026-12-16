@@ -1,0 +1,382 @@
+#!/usr/bin/env python3
+"""Find and download free-licence images for How We Know videos.
+
+Reads one request file (requests/<slug>.json) and runs in one of two modes:
+
+  search  For each search, query the image libraries, keep only results whose
+          licence allows commercial use and changes (CC0, public domain,
+          CC BY, CC BY-SA, Unsplash, Pexels), save their metadata to
+          candidates/<slug>/<search_id>.json and a small preview of each to
+          candidates/<slug>/<search_id>/<n>.jpg.
+
+  fetch   For each chosen shot, look the pick up in the saved candidates,
+          download the full-size image to images/<slug>/<shot>.<ext> and add a
+          credit line to images/<slug>/CREDITS.md.
+
+The licence is always taken from the library's own metadata, never from the
+request, so a request can't smuggle in an image with a wrong licence.
+
+Standard library only. Keys come from the environment:
+  UNSPLASH_ACCESS_KEY, PEXELS_API_KEY  (optional; a source without a key is skipped)
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from dataclasses import asdict, dataclass
+from pathlib import Path
+
+USER_AGENT = "howweknow-pipeline/1.0 (GitHub Actions image fetcher)"
+TIMEOUT = 30
+MAX_BYTES = 25 * 1024 * 1024
+FULL_WIDTH = 2400
+ALLOWED_LICENCES = {"cc0", "pdm", "pd", "by", "by-sa", "unsplash", "pexels"}
+SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
+ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
+ROOT = Path(__file__).resolve().parent.parent
+
+
+class FetchError(Exception):
+    pass
+
+
+@dataclass
+class Candidate:
+    source: str
+    source_id: str
+    title: str
+    creator: str
+    licence: str
+    licence_label: str
+    licence_url: str
+    page_url: str
+    preview_url: str
+    full_url: str
+    width: int
+    height: int
+    download_ping: str = ""  # Unsplash asks for a ping when a photo is used
+
+
+# ---------------------------------------------------------------- http
+
+def _request(url: str, headers: dict[str, str] | None = None, limit: int = MAX_BYTES) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+                data = resp.read(limit + 1)
+                if len(data) > limit:
+                    raise FetchError(f"response over {limit} bytes: {url}")
+                return data
+        except urllib.error.HTTPError as err:
+            if err.code in (429, 500, 502, 503, 504) and attempt < 2:
+                time.sleep(2 ** attempt * 3)
+                continue
+            raise FetchError(f"HTTP {err.code} for {url}") from err
+        except urllib.error.URLError as err:
+            if attempt < 2:
+                time.sleep(2 ** attempt * 3)
+                continue
+            raise FetchError(f"network error for {url}: {err.reason}") from err
+    raise FetchError(f"gave up on {url}")
+
+
+def _json(url: str, headers: dict[str, str] | None = None) -> dict:
+    return json.loads(_request(url, headers, limit=5 * 1024 * 1024))
+
+
+# ---------------------------------------------------------------- sources
+
+def search_openverse(query: str, limit: int, orientation: str) -> list[Candidate]:
+    params = {
+        "q": query,
+        "license_type": "commercial,modification",
+        "page_size": str(min(limit, 20)),
+        "mature": "false",
+    }
+    if orientation in ("tall", "wide", "square"):
+        params["aspect_ratio"] = orientation
+    data = _json("https://api.openverse.org/v1/images/?" + urllib.parse.urlencode(params))
+    out = []
+    for r in data.get("results", []):
+        lic = (r.get("license") or "").lower()
+        version = r.get("license_version") or ""
+        out.append(Candidate(
+            source="openverse",
+            source_id=str(r.get("id", "")),
+            title=r.get("title") or "",
+            creator=r.get("creator") or "unknown",
+            licence=lic,
+            licence_label=f"CC {lic.upper()} {version}".strip() if lic not in ("cc0", "pdm") else lic.upper(),
+            licence_url=r.get("license_url") or "",
+            page_url=r.get("foreign_landing_url") or "",
+            preview_url=r.get("thumbnail") or r.get("url") or "",
+            full_url=r.get("url") or "",
+            width=int(r.get("width") or 0),
+            height=int(r.get("height") or 0),
+        ))
+    return out
+
+
+_WIKI_LICENCE = [
+    (re.compile(r"^cc0"), "cc0"),
+    (re.compile(r"^public domain|^pd\b|^pdm"), "pd"),
+    (re.compile(r"^cc[- ]by[- ]sa\b"), "by-sa"),
+    (re.compile(r"^cc[- ]by\b"), "by"),
+]
+
+
+def _wiki_licence(short_name: str) -> str:
+    name = short_name.strip().lower()
+    for pattern, code in _WIKI_LICENCE:
+        if pattern.search(name):
+            return code
+    return name or "unknown"
+
+
+def _strip_html(text: str) -> str:
+    return re.sub(r"<[^>]+>", "", text or "").strip()
+
+
+def search_wikimedia(query: str, limit: int, orientation: str) -> list[Candidate]:
+    params = {
+        "action": "query",
+        "format": "json",
+        "generator": "search",
+        "gsrsearch": f"{query} filetype:bitmap",
+        "gsrnamespace": "6",
+        "gsrlimit": str(min(limit, 30)),
+        "prop": "imageinfo",
+        "iiprop": "url|size|mime|extmetadata",
+        "iiurlwidth": "480",
+    }
+    data = _json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params))
+    out = []
+    pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
+    for page in pages:
+        info = (page.get("imageinfo") or [{}])[0]
+        if not info.get("mime", "").startswith("image/"):
+            continue
+        meta = info.get("extmetadata", {})
+        short = meta.get("LicenseShortName", {}).get("value", "")
+        width = int(info.get("width") or 0)
+        full = info.get("url", "")
+        thumb = info.get("thumburl", "")
+        if width > FULL_WIDTH and "/480px-" in thumb:
+            full = thumb.replace("/480px-", f"/{FULL_WIDTH}px-")
+        out.append(Candidate(
+            source="wikimedia",
+            source_id=page.get("title", ""),
+            title=page.get("title", "").removeprefix("File:"),
+            creator=_strip_html(meta.get("Artist", {}).get("value", "")) or "unknown",
+            licence=_wiki_licence(short),
+            licence_label=short or "unknown",
+            licence_url=meta.get("LicenseUrl", {}).get("value", ""),
+            page_url=info.get("descriptionurl", ""),
+            preview_url=thumb or full,
+            full_url=full,
+            width=width,
+            height=int(info.get("height") or 0),
+        ))
+    return out
+
+
+def search_unsplash(query: str, limit: int, orientation: str) -> list[Candidate]:
+    key = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
+    if not key:
+        return []
+    params = {"query": query, "per_page": str(min(limit, 30))}
+    if orientation in ("tall", "wide", "square"):
+        params["orientation"] = {"tall": "portrait", "wide": "landscape", "square": "squarish"}[orientation]
+    data = _json("https://api.unsplash.com/search/photos?" + urllib.parse.urlencode(params),
+                 {"Authorization": f"Client-ID {key}", "Accept-Version": "v1"})
+    out = []
+    for r in data.get("results", []):
+        urls = r.get("urls", {})
+        raw = urls.get("raw", "")
+        out.append(Candidate(
+            source="unsplash",
+            source_id=r.get("id", ""),
+            title=r.get("alt_description") or r.get("description") or "",
+            creator=(r.get("user") or {}).get("name") or "unknown",
+            licence="unsplash",
+            licence_label="Unsplash License",
+            licence_url="https://unsplash.com/license",
+            page_url=(r.get("links") or {}).get("html", ""),
+            preview_url=urls.get("small", ""),
+            full_url=f"{raw}&w={FULL_WIDTH}&fm=jpg&q=85" if raw else urls.get("full", ""),
+            width=int(r.get("width") or 0),
+            height=int(r.get("height") or 0),
+            download_ping=(r.get("links") or {}).get("download_location", ""),
+        ))
+    return out
+
+
+def search_pexels(query: str, limit: int, orientation: str) -> list[Candidate]:
+    key = os.environ.get("PEXELS_API_KEY", "").strip()
+    if not key:
+        return []
+    params = {"query": query, "per_page": str(min(limit, 40))}
+    if orientation in ("tall", "wide", "square"):
+        params["orientation"] = {"tall": "portrait", "wide": "landscape", "square": "square"}[orientation]
+    data = _json("https://api.pexels.com/v1/search?" + urllib.parse.urlencode(params),
+                 {"Authorization": key})
+    out = []
+    for r in data.get("photos", []):
+        src = r.get("src", {})
+        out.append(Candidate(
+            source="pexels",
+            source_id=str(r.get("id", "")),
+            title=r.get("alt") or "",
+            creator=r.get("photographer") or "unknown",
+            licence="pexels",
+            licence_label="Pexels License",
+            licence_url="https://www.pexels.com/license/",
+            page_url=r.get("url", ""),
+            preview_url=src.get("medium", ""),
+            full_url=src.get("large2x") or src.get("original", ""),
+            width=int(r.get("width") or 0),
+            height=int(r.get("height") or 0),
+        ))
+    return out
+
+
+SOURCES = {
+    "openverse": search_openverse,
+    "wikimedia": search_wikimedia,
+    "unsplash": search_unsplash,
+    "pexels": search_pexels,
+}
+
+
+# ---------------------------------------------------------------- modes
+
+def _ext_for(url: str, data: bytes) -> str:
+    if data[:3] == b"\xff\xd8\xff":
+        return "jpg"
+    if data[:8] == b"\x89PNG\r\n\x1a\n":
+        return "png"
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "webp"
+    raise FetchError(f"not a JPEG, PNG or WebP image: {url}")
+
+
+def run_search(slug: str, request: dict) -> int:
+    base = ROOT / "candidates" / slug
+    base.mkdir(parents=True, exist_ok=True)
+    failures = 0
+    for search in request.get("searches", []):
+        sid = search["id"]
+        if not ID_RE.match(sid):
+            raise FetchError(f"bad search id: {sid!r}")
+        limit = max(1, min(int(search.get("limit", 12)), 30))
+        orientation = search.get("orientation", "any")
+        found: list[Candidate] = []
+        for name in search.get("sources", ["openverse", "wikimedia", "unsplash", "pexels"]):
+            fn = SOURCES.get(name)
+            if fn is None:
+                print(f"::warning::unknown source {name}")
+                continue
+            try:
+                found += [c for c in fn(search["query"], limit, orientation) if c.licence in ALLOWED_LICENCES]
+            except FetchError as err:
+                failures += 1
+                print(f"::warning::{name} failed for {sid}: {err}")
+        folder = base / sid
+        folder.mkdir(exist_ok=True)
+        kept = []
+        for n, cand in enumerate(found, start=1):
+            try:
+                data = _request(cand.preview_url, limit=3 * 1024 * 1024)
+                ext = _ext_for(cand.preview_url, data)
+            except FetchError as err:
+                print(f"::warning::preview failed ({cand.source} {cand.source_id}): {err}")
+                continue
+            (folder / f"{n:02d}.{ext}").write_bytes(data)
+            kept.append({"n": n, "preview": f"{n:02d}.{ext}", **asdict(cand)})
+        (base / f"{sid}.json").write_text(json.dumps(
+            {"query": search["query"], "orientation": orientation, "candidates": kept}, indent=2) + "\n")
+        print(f"{sid}: {len(kept)} candidates")
+    return failures
+
+
+def run_fetch(slug: str, request: dict) -> int:
+    out_dir = ROOT / "images" / slug
+    out_dir.mkdir(parents=True, exist_ok=True)
+    source_slug = request.get("candidates_slug", slug)
+    if not SLUG_RE.match(source_slug):
+        raise FetchError(f"bad candidates_slug: {source_slug!r}")
+    credits = []
+    failures = 0
+    for pick in request.get("fetch", []):
+        shot, sid, n = pick["shot"], pick["search"], int(pick["n"])
+        if not (ID_RE.match(shot) and ID_RE.match(sid)):
+            raise FetchError(f"bad shot or search id: {shot!r} {sid!r}")
+        listing = json.loads((ROOT / "candidates" / source_slug / f"{sid}.json").read_text())
+        match = next((c for c in listing["candidates"] if c["n"] == n), None)
+        if match is None:
+            failures += 1
+            print(f"::error::{shot}: no candidate {n} in {sid}")
+            continue
+        if match["licence"] not in ALLOWED_LICENCES:
+            failures += 1
+            print(f"::error::{shot}: licence {match['licence']} not allowed")
+            continue
+        try:
+            data = _request(match["full_url"])
+            ext = _ext_for(match["full_url"], data)
+            if match.get("download_ping"):
+                key = os.environ.get("UNSPLASH_ACCESS_KEY", "")
+                _request(match["download_ping"], {"Authorization": f"Client-ID {key}"}, limit=1024 * 1024)
+        except FetchError as err:
+            failures += 1
+            print(f"::error::{shot}: {err}")
+            continue
+        for old in out_dir.glob(f"{shot}.*"):
+            old.unlink()
+        (out_dir / f"{shot}.{ext}").write_bytes(data)
+        credits.append(f"- {shot}: \"{match['title'] or 'Untitled'}\" by {match['creator']}, "
+                       f"{match['licence_label']} ({match['source']}) {match['page_url']}")
+        print(f"{shot}: saved {len(data)} bytes")
+    if credits:
+        (out_dir / "CREDITS.md").write_text(f"# Image credits: {slug}\n\n" + "\n".join(credits) + "\n")
+    return failures
+
+
+def main(argv: list[str]) -> int:
+    if len(argv) != 2:
+        print("usage: fetch_images.py requests/<slug>.json", file=sys.stderr)
+        return 2
+    path = (ROOT / argv[1]).resolve()
+    if path.parent != ROOT / "requests" or path.suffix != ".json":
+        print("request must be a .json file directly under requests/", file=sys.stderr)
+        return 2
+    request = json.loads(path.read_text())
+    slug = request.get("slug", "")
+    if not SLUG_RE.match(slug):
+        print(f"bad slug: {slug!r}", file=sys.stderr)
+        return 2
+    mode = request.get("mode")
+    if mode == "search":
+        failures = run_search(slug, request)
+    elif mode == "fetch":
+        failures = run_fetch(slug, request)
+    else:
+        print(f"mode must be search or fetch, got {mode!r}", file=sys.stderr)
+        return 2
+    print(f"done with {failures} failure(s)")
+    return 1 if failures and mode == "fetch" else 0
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main(sys.argv))
+    except FetchError as err:
+        print(f"::error::{err}", file=sys.stderr)
+        sys.exit(1)
