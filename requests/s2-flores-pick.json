@@ -1,0 +1,19 @@
+{
+  "slug": "s2-flores-pick",
+  "mode": "fetch",
+  "candidates_slug": "s2-flores",
+  "fetch": [
+    {"shot": "island-satellite", "search": "flores-island", "n": 8},
+    {"shot": "island-hills", "search": "flores-island", "n": 1},
+    {"shot": "island-tall", "search": "flores-island", "n": 4},
+    {"shot": "cave-dig", "search": "liang-bua-cave", "n": 1},
+    {"shot": "cave-mouth", "search": "liang-bua-cave", "n": 3},
+    {"shot": "skull-side", "search": "lb1-skull", "n": 1},
+    {"shot": "skull-front", "search": "lb1-skull", "n": 2},
+    {"shot": "face-colour", "search": "floresiensis-reconstruction", "n": 5},
+    {"shot": "face-colour-front", "search": "floresiensis-reconstruction", "n": 2},
+    {"shot": "face-grey", "search": "floresiensis-reconstruction", "n": 1},
+    {"shot": "skull-compare", "search": "floresiensis-reconstruction", "n": 9},
+    {"shot": "stegodon", "search": "stegodon", "n": 1}
+  ]
+}
