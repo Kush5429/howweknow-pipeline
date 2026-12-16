@@ -24,7 +24,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -34,12 +34,18 @@ jobs:
         id: pick
         env:
           INPUT_REQUEST: ${{ github.event.inputs.request }}
+          BEFORE: ${{ github.event.before }}
         run: |
           if [ -n "$INPUT_REQUEST" ]; then
             printf '%s\n' "$INPUT_REQUEST" > to_run.txt
+          elif [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ] \
+               && git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            git diff --name-only --diff-filter=AM "$BEFORE" HEAD -- 'requests/*.json' > to_run.txt
           else
-            git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'requests/*.json' > to_run.txt || true
+            # First push to the branch: take the requests added in this commit
+            git diff-tree --root --no-commit-id --name-only -r --diff-filter=AM HEAD -- 'requests/*.json' > to_run.txt
           fi
+          echo "Requests to run:"
           cat to_run.txt
 
       - name: Run requests
