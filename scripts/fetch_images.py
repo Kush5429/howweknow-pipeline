@@ -36,6 +36,7 @@ USER_AGENT = "howweknow-pipeline/1.0 (GitHub Actions image fetcher)"
 TIMEOUT = 30
 MAX_BYTES = 25 * 1024 * 1024
 FULL_WIDTH = 2400
+WIKIMEDIA_GAP = 2.0
 ALLOWED_LICENCES = {"cc0", "pdm", "pd", "by", "by-sa", "unsplash", "pexels"}
 SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
@@ -67,7 +68,10 @@ class Candidate:
 
 def _request(url: str, headers: dict[str, str] | None = None, limit: int = MAX_BYTES) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
-    for attempt in range(3):
+    attempts = 5
+    for attempt in range(attempts):
+        if "upload.wikimedia.org" in url:
+            time.sleep(WIKIMEDIA_GAP)  # Wikimedia rate-limits fast bulk downloads
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
                 data = resp.read(limit + 1)
@@ -75,13 +79,15 @@ def _request(url: str, headers: dict[str, str] | None = None, limit: int = MAX_B
                     raise FetchError(f"response over {limit} bytes: {url}")
                 return data
         except urllib.error.HTTPError as err:
-            if err.code in (429, 500, 502, 503, 504) and attempt < 2:
-                time.sleep(2 ** attempt * 3)
+            if err.code in (429, 500, 502, 503, 504) and attempt < attempts - 1:
+                retry_after = err.headers.get("Retry-After", "")
+                wait = int(retry_after) if retry_after.isdigit() else 5 * 2 ** attempt
+                time.sleep(min(wait, 60))
                 continue
             raise FetchError(f"HTTP {err.code} for {url}") from err
         except urllib.error.URLError as err:
-            if attempt < 2:
-                time.sleep(2 ** attempt * 3)
+            if attempt < attempts - 1:
+                time.sleep(5 * 2 ** attempt)
                 continue
             raise FetchError(f"network error for {url}: {err.reason}") from err
     raise FetchError(f"gave up on {url}")
@@ -358,7 +364,15 @@ def run_fetch(slug: str, request: dict) -> int:
                        f"{match['licence_label']} ({match['source']}) {match['page_url']}")
         print(f"{shot}: saved {len(data)} bytes")
     if credits:
-        (out_dir / "CREDITS.md").write_text(f"# Image credits: {slug}\n\n" + "\n".join(credits) + "\n")
+        credits_file = out_dir / "CREDITS.md"
+        merged: dict[str, str] = {}
+        if credits_file.exists():
+            for line in credits_file.read_text().splitlines():
+                if line.startswith("- ") and ":" in line:
+                    merged[line[2:].split(":", 1)[0]] = line
+        for line in credits:
+            merged[line[2:].split(":", 1)[0]] = line
+        credits_file.write_text(f"# Image credits: {slug}\n\n" + "\n".join(merged[k] for k in sorted(merged)) + "\n")
     return failures
 
 

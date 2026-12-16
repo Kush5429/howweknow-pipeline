@@ -1,0 +1,12 @@
+{
+  "slug": "s2-flores-pick",
+  "mode": "fetch",
+  "candidates_slug": "s2-flores",
+  "fetch": [
+    {"shot": "skull-side", "search": "lb1-skull", "n": 1},
+    {"shot": "face-colour", "search": "floresiensis-reconstruction", "n": 5},
+    {"shot": "face-colour-front", "search": "floresiensis-reconstruction", "n": 2},
+    {"shot": "face-grey", "search": "floresiensis-reconstruction", "n": 1},
+    {"shot": "stegodon", "search": "stegodon", "n": 1}
+  ]
+}
