@@ -68,7 +68,7 @@ jobs:
         run: |
           git config user.name "howweknow-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add candidates images 2>/dev/null || true
+          for d in candidates images; do if [ -d "$d" ]; then git add "$d"; fi; done
           if git diff --cached --quiet; then
             echo "Nothing new to commit"
             exit 0

@@ -284,7 +284,12 @@ def run_search(slug: str, request: dict) -> int:
                 print(f"::warning::unknown source {name}")
                 continue
             try:
-                found += [c for c in fn(search["query"], limit, orientation) if c.licence in ALLOWED_LICENCES]
+                results = fn(search["query"], limit, orientation)
+                allowed = [c for c in results if c.licence in ALLOWED_LICENCES]
+                dropped = sorted({c.licence for c in results if c.licence not in ALLOWED_LICENCES})
+                print(f"  {sid} / {name}: {len(results)} found, {len(allowed)} with an allowed licence"
+                      + (f" (dropped: {', '.join(dropped)})" if dropped else ""))
+                found += allowed
             except FetchError as err:
                 failures += 1
                 print(f"::warning::{name} failed for {sid}: {err}")
@@ -292,11 +297,19 @@ def run_search(slug: str, request: dict) -> int:
         folder.mkdir(exist_ok=True)
         kept = []
         for n, cand in enumerate(found, start=1):
-            try:
-                data = _request(cand.preview_url, limit=3 * 1024 * 1024)
-                ext = _ext_for(cand.preview_url, data)
-            except FetchError as err:
-                print(f"::warning::preview failed ({cand.source} {cand.source_id}): {err}")
+            data = None
+            for url, cap in ((cand.preview_url, 3), (cand.full_url, 15)):
+                if not url:
+                    continue
+                try:
+                    data = _request(url, limit=cap * 1024 * 1024)
+                    ext = _ext_for(url, data)
+                    break
+                except FetchError as err:
+                    data = None
+                    last_err = err
+            if data is None:
+                print(f"::warning::preview failed ({cand.source} {cand.source_id}): {last_err}")
                 continue
             (folder / f"{n:02d}.{ext}").write_bytes(data)
             kept.append({"n": n, "preview": f"{n:02d}.{ext}", **asdict(cand)})
