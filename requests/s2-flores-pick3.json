@@ -1,0 +1,10 @@
+{
+  "slug": "s2-flores-pick",
+  "mode": "fetch",
+  "candidates_slug": "s2-flores",
+  "fetch": [
+    {"shot": "face-pair", "search": "floresiensis-reconstruction", "n": 4},
+    {"shot": "face-colour-2", "search": "floresiensis-reconstruction", "n": 8},
+    {"shot": "face-grey-2", "search": "floresiensis-reconstruction", "n": 6}
+  ]
+}
