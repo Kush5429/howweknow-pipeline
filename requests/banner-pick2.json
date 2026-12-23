@@ -1,0 +1,8 @@
+{
+  "slug": "banner-pick",
+  "mode": "fetch",
+  "candidates_slug": "banner",
+  "fetch": [
+    {"shot": "skull", "search": "skull-by", "n": 1}
+  ]
+}
