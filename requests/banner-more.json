@@ -1,0 +1,8 @@
+{
+  "slug": "banner",
+  "mode": "search",
+  "searches": [
+    {"id": "hand-stencils-by", "query": "Cueva de las Manos hand stencils", "sources": ["wikimedia", "openverse"], "limit": 25, "licences": ["cc0", "pd", "pdm", "by"]},
+    {"id": "skull-by", "query": "Homo erectus skull", "sources": ["wikimedia", "openverse"], "limit": 25, "licences": ["cc0", "pd", "pdm", "by"]}
+  ]
+}

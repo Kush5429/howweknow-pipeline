@@ -1,0 +1,12 @@
+{
+  "slug": "banner-pick",
+  "mode": "fetch",
+  "candidates_slug": "banner",
+  "fetch": [
+    {"shot": "pantheon", "search": "pantheon-oculus", "n": 1},
+    {"shot": "pantheon-2", "search": "pantheon-oculus", "n": 5},
+    {"shot": "mammoth", "search": "mammoth", "n": 2},
+    {"shot": "map-ornate", "search": "old-map", "n": 6},
+    {"shot": "map-twin", "search": "old-map", "n": 3}
+  ]
+}
