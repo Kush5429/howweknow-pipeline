@@ -291,8 +291,9 @@ def run_search(slug: str, request: dict) -> int:
                 continue
             try:
                 results = fn(search["query"], limit, orientation)
-                allowed = [c for c in results if c.licence in ALLOWED_LICENCES]
-                dropped = sorted({c.licence for c in results if c.licence not in ALLOWED_LICENCES})
+                wanted = set(search.get("licences", ALLOWED_LICENCES)) & ALLOWED_LICENCES
+                allowed = [c for c in results if c.licence in wanted]
+                dropped = sorted({c.licence for c in results if c.licence not in wanted})
                 print(f"  {sid} / {name}: {len(results)} found, {len(allowed)} with an allowed licence"
                       + (f" (dropped: {', '.join(dropped)})" if dropped else ""))
                 found += allowed

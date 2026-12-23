@@ -1,0 +1,13 @@
+{
+  "slug": "banner",
+  "mode": "search",
+  "searches": [
+    {"id": "pantheon-oculus", "query": "Pantheon Rome oculus interior dome", "sources": ["wikimedia", "openverse"], "limit": 25, "licences": ["cc0", "pd", "pdm"]},
+    {"id": "hand-stencils", "query": "cave hand stencils prehistoric", "sources": ["wikimedia", "openverse"], "limit": 25, "licences": ["cc0", "pd", "pdm"]},
+    {"id": "fossil-skull", "query": "hominid fossil skull museum", "sources": ["wikimedia", "openverse"], "limit": 25, "licences": ["cc0", "pd", "pdm"]},
+    {"id": "excavation", "query": "archaeological excavation site", "sources": ["wikimedia", "openverse"], "limit": 25, "licences": ["cc0", "pd", "pdm"]},
+    {"id": "old-map", "query": "antique world map", "sources": ["wikimedia", "openverse"], "limit": 20, "licences": ["cc0", "pd", "pdm"]},
+    {"id": "milky-way", "query": "milky way night sky", "sources": ["wikimedia", "openverse"], "limit": 20, "licences": ["cc0", "pd", "pdm"]},
+    {"id": "mammoth", "query": "mammoth skeleton museum", "sources": ["wikimedia", "openverse"], "limit": 20, "licences": ["cc0", "pd", "pdm"]}
+  ]
+}
