@@ -1,0 +1,40 @@
+{
+  "query": "mammoth skeleton museum",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Mammoth skeleton - Smolensk Historical Museum.jpg",
+      "title": "Mammoth skeleton - Smolensk Historical Museum.jpg",
+      "creator": "\u041b\u0430\u043f\u043e\u0442\u044c",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Mammoth_skeleton_-_Smolensk_Historical_Museum.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Mammoth_skeleton_-_Smolensk_Historical_Museum.jpg/500px-Mammoth_skeleton_-_Smolensk_Historical_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Mammoth_skeleton_-_Smolensk_Historical_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3994,
+      "height": 4965,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "035bd8a8-6c5e-451f-9ec4-43b8825cc29a",
+      "title": "Mammoth skeleton museum",
+      "creator": "unknown",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page_url": "https://www.rawpixel.com/image/6035447/photo-image-public-domain-free-history",
+      "preview_url": "https://api.openverse.org/v1/images/035bd8a8-6c5e-451f-9ec4-43b8825cc29a/thumb/",
+      "full_url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJtYW1tb3RoX3NrZWxldG9uX211c2V1bV9leGhpYml0LWltYWdlLWt5YmRhOG85LmpwZw.jpg",
+      "width": 5456,
+      "height": 3632,
+      "download_ping": ""
+    }
+  ]
+}
