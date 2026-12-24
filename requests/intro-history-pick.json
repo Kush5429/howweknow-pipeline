@@ -1,0 +1,11 @@
+{
+  "slug": "intro-history-pick",
+  "mode": "fetch",
+  "candidates_slug": "intro-history",
+  "fetch": [
+    {"shot": "cosmos", "search": "nebula", "n": 1},
+    {"shot": "hand-axe", "search": "hand-axe", "n": 1},
+    {"shot": "hand-axe-2", "search": "hand-axe", "n": 3},
+    {"shot": "giza", "search": "giza", "n": 1}
+  ]
+}

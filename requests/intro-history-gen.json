@@ -1,0 +1,12 @@
+{
+  "slug": "intro-history-gen",
+  "mode": "generate",
+  "generate": [
+    {"id": "big-bang", "width": 2048, "height": 1152, "seed": 11, "prompt": "Epic cinematic wide shot of the birth of the universe, a blinding white-gold point of light at the exact centre exploding outward into streams of glowing plasma, nebula filaments and newborn stars, deep black space at the edges, volumetric light rays, IMAX documentary visual effects, ultra detailed, 24mm lens."},
+    {"id": "early-earth", "width": 2048, "height": 1152, "seed": 7, "prompt": "Cinematic wide shot of the young Earth 4.5 billion years ago seen from orbit, a glowing molten planet with rivers of orange lava cracking through a black crust, meteors burning in, a thin red haze of atmosphere, the young Sun rim-lighting the planet, black starfield, documentary visual effects, ultra detailed."},
+    {"id": "impact", "width": 2048, "height": 1152, "seed": 21, "prompt": "Cinematic wide shot of a giant asteroid streaking down through Earth's atmosphere 66 million years ago, a white-hot fireball with a long burning trail, seen above a dark prehistoric coastline and ocean, a shockwave of light on the horizon, low angle, dramatic sky, documentary visual effects, ultra detailed, 24mm lens."},
+    {"id": "ice-age", "width": 2048, "height": 1152, "seed": 5, "prompt": "Cinematic wide photo of a herd of woolly mammoths walking through a frozen tundra at golden hour, breath steaming, snow blowing, low warm sun behind them creating rim light, vast icy plain and distant glaciers, nature documentary cinematography, 85mm lens, shallow depth of field, film grain."},
+    {"id": "rome", "width": 2048, "height": 1152, "seed": 9, "prompt": "Cinematic wide photo of a towering ancient Roman stone aqueduct with tall double-tier arches crossing a valley at sunset, warm golden light through the arches, long shadows, haze, a few cypress trees, epic historical documentary cinematography, 24mm lens, film grain."},
+    {"id": "moon", "width": 2048, "height": 1152, "seed": 3, "prompt": "Cinematic wide photo of the grey lunar surface with a single crisp astronaut bootprint in the fine dust in the foreground, the blue Earth rising above the black horizon, harsh direct sunlight, deep black sky, documentary photography, 35mm lens, ultra detailed texture."}
+  ]
+}
