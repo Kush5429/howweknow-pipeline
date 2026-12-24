@@ -69,3 +69,24 @@ from its own slug otherwise.
 Actions → Fetch images → Run workflow → enter `requests/<slug>.json`.
 
 Locally: `python3 -I scripts/fetch_images.py requests/<slug>.json`.
+
+## Generate images (FLUX.1 Krea, free)
+
+Needs the repo secret `HF_TOKEN` (a free Hugging Face **Read** token); generation uses that account's
+free daily GPU allowance. FLUX.1 [dev]-family licence: outputs may be used commercially.
+
+```json
+{
+  "slug": "z1-gen",
+  "mode": "generate",
+  "generate": [
+    {"id": "zircon-macro", "prompt": "Macro photograph of a tiny zircon crystal ...", "width": 768, "height": 1344},
+    {"id": "early-earth", "prompt": "...", "width": 1344, "height": 768, "seed": 7}
+  ]
+}
+```
+
+Push it as `requests/<slug>.json`; images land in `images/<slug>/<id>.webp` (or .png) with every prompt
+logged in `images/<slug>/PROMPTS.md`. Leave out `seed` for a random one; keep it to redo the same image.
+Width/height up to about 1344 px. If the free allowance runs out, the job stops with a quota error and keeps
+what it already made.
