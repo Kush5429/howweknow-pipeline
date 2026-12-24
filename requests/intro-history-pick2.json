@@ -1,0 +1,12 @@
+{
+  "slug": "intro-history-pick2",
+  "mode": "fetch",
+  "candidates_slug": "intro-history-2",
+  "fetch": [
+    {"shot": "deep-field", "search": "deep-field-2", "n": 5},
+    {"shot": "early-earth", "search": "impact-art", "n": 4},
+    {"shot": "impact", "search": "impact", "n": 2},
+    {"shot": "cave-art", "search": "mammoth", "n": 3},
+    {"shot": "mammoths", "search": "mammoth", "n": 1}
+  ]
+}

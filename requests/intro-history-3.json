@@ -1,0 +1,104 @@
+{
+ "slug": "intro-history-3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "colosseum",
+   "query": "Colosseum Rome",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "forum",
+   "query": "Roman Forum",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "rome-aqueduct",
+   "query": "Aqua Claudia",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "apollo-landing",
+   "query": "Apollo 11 Moon landing",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "aldrin-visor",
+   "query": "AS11-40-5903",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "earthrise",
+   "query": "AS08-14-2383",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "moon",
+   "query": "Full Moon photograph",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  }
+ ]
+}
