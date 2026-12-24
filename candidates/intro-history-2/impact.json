@@ -1,0 +1,57 @@
+{
+  "query": "Chicxulub impact",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Chicxulub.jpg",
+      "title": "Chicxulub.jpg",
+      "creator": "Shuttle Radar Topography Mission",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chicxulub.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Chicxulub.jpg/500px-Chicxulub.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Chicxulub.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3010,
+      "height": 3416,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Chicxulub impact - artist impression.jpg",
+      "title": "Chicxulub impact - artist impression.jpg",
+      "creator": "Donald E. Davis",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Chicxulub_impact_-_artist_impression.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Chicxulub_impact_-_artist_impression.jpg/500px-Chicxulub_impact_-_artist_impression.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Chicxulub_impact_-_artist_impression.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2785,
+      "height": 2228,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Yucatan chix crater.jpg",
+      "title": "Yucatan chix crater.jpg",
+      "creator": "NASA/JPL-Caltech, modified b",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Yucatan_chix_crater.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Yucatan_chix_crater.jpg/500px-Yucatan_chix_crater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Yucatan_chix_crater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 715,
+      "height": 799,
+      "download_ping": ""
+    }
+  ]
+}
