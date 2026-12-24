@@ -1,0 +1,20 @@
+{
+  "slug": "intro-history",
+  "mode": "search",
+  "searches": [
+    {"id": "deep-field", "query": "Hubble Ultra Deep Field", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "wide", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "nebula", "query": "Carina Nebula James Webb", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "wide", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "early-earth", "query": "Hadean Earth artist concept", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "any", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "blue-marble", "query": "Blue Marble Earth from space NASA", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "any", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "impact", "query": "Chicxulub asteroid impact painting Donald Davis", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "any", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "impact-2", "query": "asteroid impact Earth artist concept NASA", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "wide", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "hand-axe", "query": "Acheulean hand axe", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "mammoth-knight", "query": "Charles R. Knight woolly mammoth painting", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "any", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "cave-painting", "query": "Lascaux cave painting", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "wide", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "giza", "query": "Giza pyramids", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "wide", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "aqueduct", "query": "Roman aqueduct Segovia", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "wide", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "pont-du-gard", "query": "Pont du Gard", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "wide", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "apollo", "query": "Apollo 11 Aldrin lunar surface", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "any", "licences": ["cc0", "pdm", "pd"]},
+    {"id": "earthrise", "query": "Earthrise Apollo 8", "sources": ["wikimedia", "openverse"], "limit": 8, "orientation": "any", "licences": ["cc0", "pdm", "pd"]}
+  ]
+}
