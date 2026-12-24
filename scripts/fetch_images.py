@@ -422,7 +422,7 @@ def run_generate(slug: str, request: dict) -> int:
             raise FetchError(f"unknown model {model!r}; allowed: {sorted(GEN_SPACES)}")
         space = GEN_SPACES[model]
         if space not in clients:
-            clients[space] = Client(space, hf_token=token)
+            clients[space] = Client(space, token=token)  # gradio_client >= 2 renamed hf_token
         size = z_size(int(item.get("width", 864)), int(item.get("height", 1536)))
         try:
             result = clients[space].predict(
