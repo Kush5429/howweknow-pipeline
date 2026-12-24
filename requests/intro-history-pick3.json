@@ -1,0 +1,9 @@
+{
+  "slug": "intro-history-pick3",
+  "mode": "fetch",
+  "candidates_slug": "intro-history-3",
+  "fetch": [
+    {"shot": "rome", "search": "rome-aqueduct", "n": 1},
+    {"shot": "moon", "search": "aldrin-visor", "n": 2}
+  ]
+}
