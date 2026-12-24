@@ -274,6 +274,8 @@ def _ext_for(url: str, data: bytes) -> str:
 
 
 def run_search(slug: str, request: dict) -> int:
+    global WIKIMEDIA_GAP
+    WIKIMEDIA_GAP = 0.6  # previews are small thumbnails; full downloads keep the longer gap
     base = ROOT / "candidates" / slug
     base.mkdir(parents=True, exist_ok=True)
     failures = 0
@@ -377,6 +379,60 @@ def run_fetch(slug: str, request: dict) -> int:
     return failures
 
 
+GEN_SPACES = {  # space id -> (gradio endpoint, how to pass the size)
+    "flux-krea": ("mcp-tools/FLUX.1-Krea-dev", "/infer"),
+}
+
+
+def run_generate(slug: str, request: dict) -> int:
+    """Generate images with a free Hugging Face Space, using the repo's HF_TOKEN allowance.
+
+    FLUX.1 [dev]-family licence: generated outputs may be used commercially.
+    """
+    import shutil
+    from gradio_client import Client  # installed by the workflow only for generate requests
+
+    token = os.environ.get("HF_TOKEN", "").strip()
+    if not token:
+        raise FetchError("HF_TOKEN secret is missing; add it under Settings > Secrets and variables > Actions")
+    out_dir = ROOT / "images" / slug
+    out_dir.mkdir(parents=True, exist_ok=True)
+    clients: dict[str, Client] = {}
+    log, failures = [], 0
+    for item in request.get("generate", []):
+        gid = item["id"]
+        if not ID_RE.match(gid):
+            raise FetchError(f"bad generate id: {gid!r}")
+        space, api = GEN_SPACES[item.get("model", "flux-krea")]
+        if space not in clients:
+            clients[space] = Client(space, hf_token=token)
+        w = int(item.get("width", 768)); h = int(item.get("height", 1344))
+        try:
+            result = clients[space].predict(
+                prompt=item["prompt"], seed=int(item.get("seed", 0)), randomize_seed="seed" not in item,
+                width=w, height=h, guidance_scale=float(item.get("guidance", 4.5)),
+                num_inference_steps=int(item.get("steps", 28)), api_name=api)
+        except Exception as err:  # Space errors (quota, queue) should not lose the other images
+            failures += 1
+            print(f"::error::{gid}: {err}")
+            if "quota" in str(err).lower():
+                break
+            continue
+        path = result[0] if isinstance(result, (list, tuple)) else result
+        if isinstance(path, dict):
+            path = path.get("path") or path.get("url")
+        ext = Path(str(path)).suffix or ".webp"
+        for old in out_dir.glob(f"{gid}.*"):
+            old.unlink()
+        shutil.copy(path, out_dir / f"{gid}{ext}")
+        log.append(f"- {gid} ({w}x{h}, {space}): {item['prompt']}")
+        print(f"{gid}: saved")
+    if log:
+        with open(out_dir / "PROMPTS.md", "a") as f:
+            f.write("\n".join(log) + "\n")
+    return failures
+
+
 def main(argv: list[str]) -> int:
     if len(argv) != 2:
         print("usage: fetch_images.py requests/<slug>.json", file=sys.stderr)
@@ -395,11 +451,13 @@ def main(argv: list[str]) -> int:
         failures = run_search(slug, request)
     elif mode == "fetch":
         failures = run_fetch(slug, request)
+    elif mode == "generate":
+        failures = run_generate(slug, request)
     else:
-        print(f"mode must be search or fetch, got {mode!r}", file=sys.stderr)
+        print(f"mode must be search, fetch or generate, got {mode!r}", file=sys.stderr)
         return 2
     print(f"done with {failures} failure(s)")
-    return 1 if failures and mode == "fetch" else 0
+    return 1 if failures and mode in ("fetch", "generate") else 0
 
 
 if __name__ == "__main__":
