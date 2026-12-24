@@ -1,0 +1,23 @@
+{
+  "query": "Giza pyramids",
+  "orientation": "wide",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "f6fc7ede-782d-40f3-9b3c-a1108b1d9314",
+      "title": "Giza-pyramids",
+      "creator": "Robster1983 at English Wikipedia",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=15798633",
+      "preview_url": "https://api.openverse.org/v1/images/f6fc7ede-782d-40f3-9b3c-a1108b1d9314/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Giza-pyramids.JPG",
+      "width": 1833,
+      "height": 1208,
+      "download_ping": ""
+    }
+  ]
+}

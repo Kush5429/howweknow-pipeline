@@ -1,0 +1,57 @@
+{
+  "query": "Acheulean hand axe",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Acheulean hand axe, c. 450,000 years before present, stone - Canterbury Museum - Christchurch, NZ - DSC02244.jpg",
+      "title": "Acheulean hand axe, c. 450,000 years before present, stone - Canterbury Museum - Christchurch, NZ - DSC02244.jpg",
+      "creator": "Daderot",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Acheulean_hand_axe,_c._450,000_years_before_present,_stone_-_Canterbury_Museum_-_Christchurch,_NZ_-_DSC02244.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Acheulean_hand_axe%2C_c._450%2C000_years_before_present%2C_stone_-_Canterbury_Museum_-_Christchurch%2C_NZ_-_DSC02244.jpg/500px-Acheulean_hand_axe%2C_c._450%2C000_years_before_present%2C_stone_-_Canterbury_Museum_-_Christchurch%2C_NZ_-_DSC02244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Acheulean_hand_axe%2C_c._450%2C000_years_before_present%2C_stone_-_Canterbury_Museum_-_Christchurch%2C_NZ_-_DSC02244.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2117,
+      "height": 2632,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Tools of Acheulean culture in the Timiryazev museum.jpg",
+      "title": "Tools of Acheulean culture in the Timiryazev museum.jpg",
+      "creator": "\u0410\u043b\u0435\u043a\u0441\u0430\u043d\u0434\u0440 \u0421\u0438\u0433\u0430\u0447\u0451\u0432",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tools_of_Acheulean_culture_in_the_Timiryazev_museum.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Tools_of_Acheulean_culture_in_the_Timiryazev_museum.jpg/500px-Tools_of_Acheulean_culture_in_the_Timiryazev_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Tools_of_Acheulean_culture_in_the_Timiryazev_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4000,
+      "height": 3000,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "37ed916c-2512-4a64-a4d7-b33441b7abc0",
+      "title": "Acheulean Hand Axe (518a2)",
+      "creator": "RLA Archaeology",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "http://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "page_url": "https://sketchfab.com/3d-models/06309df47b73468a8cd2500b236e80ee",
+      "preview_url": "https://api.openverse.org/v1/images/37ed916c-2512-4a64-a4d7-b33441b7abc0/thumb/",
+      "full_url": "https://media.sketchfab.com/models/06309df47b73468a8cd2500b236e80ee/thumbnails/7602b826d0d348fdb10d951fad8d9f56/b3e9332e721c4162b34a6d2417928ffe.jpeg",
+      "width": 1920,
+      "height": 1080,
+      "download_ping": ""
+    }
+  ]
+}
