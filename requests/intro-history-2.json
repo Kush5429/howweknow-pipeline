@@ -1,0 +1,188 @@
+{
+ "slug": "intro-history-2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "big-bang",
+   "query": "Big Bang illustration",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "deep-field-2",
+   "query": "Hubble eXtreme Deep Field",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "cosmic-cliffs",
+   "query": "Cosmic Cliffs Carina Webb",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "blue-marble",
+   "query": "The Blue Marble",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "early-earth",
+   "query": "early Earth artist impression",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "impact",
+   "query": "Chicxulub impact",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "impact-art",
+   "query": "asteroid impact artist's impression",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "mammoth",
+   "query": "woolly mammoth Charles Knight",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "aqueduct",
+   "query": "Aqueduct of Segovia",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "pont-du-gard",
+   "query": "Pont du Gard",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "aldrin",
+   "query": "Aldrin Apollo 11",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "earthrise",
+   "query": "Earthrise",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  },
+  {
+   "id": "bootprint",
+   "query": "Apollo 11 bootprint",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any",
+   "licences": [
+    "cc0",
+    "pdm",
+    "pd"
+   ]
+  }
+ ]
+}
