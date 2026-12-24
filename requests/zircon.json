@@ -1,0 +1,14 @@
+{
+  "slug": "zircon",
+  "mode": "search",
+  "searches": [
+    {"id": "zircon-crystal", "query": "zircon crystal", "sources": ["wikimedia", "openverse"], "limit": 25},
+    {"id": "zircon-micro", "query": "zircon grain microscope cathodoluminescence", "sources": ["wikimedia", "openverse"], "limit": 20},
+    {"id": "jack-hills", "query": "Jack Hills Western Australia", "sources": ["wikimedia", "openverse"], "limit": 20},
+    {"id": "outback", "query": "Western Australia outback red rock hills", "sources": ["wikimedia", "openverse"], "limit": 20, "orientation": "tall"},
+    {"id": "early-earth", "query": "early Earth Hadean illustration lava ocean", "sources": ["wikimedia", "openverse"], "limit": 20},
+    {"id": "atom-probe", "query": "atom probe tomography instrument", "sources": ["wikimedia", "openverse"], "limit": 15},
+    {"id": "uranium-ore", "query": "uraninite uranium ore mineral", "sources": ["wikimedia", "openverse"], "limit": 15},
+    {"id": "ocean-waves", "query": "dark ocean waves storm", "sources": ["wikimedia", "openverse"], "limit": 15, "orientation": "tall"}
+  ]
+}
