@@ -379,16 +379,30 @@ def run_fetch(slug: str, request: dict) -> int:
     return failures
 
 
-GEN_SPACES = {  # space id -> (gradio endpoint, how to pass the size)
-    "flux-krea": ("mcp-tools/FLUX.1-Krea-dev", "/infer"),
+# Only models whose licence allows commercial use of outputs (Apache 2.0).
+GEN_SPACES = {
+    "z-image": "mcp-tools/Z-Image-Turbo",   # Tongyi-MAI/Z-Image-Turbo, Apache 2.0
 }
+# Sizes the Z-Image Space accepts, as "WxH ( ratio )" strings.
+Z_SIZES = ["1024x1024 ( 1:1 )", "1152x896 ( 9:7 )", "896x1152 ( 7:9 )", "1152x864 ( 4:3 )",
+           "864x1152 ( 3:4 )", "1248x832 ( 3:2 )", "832x1248 ( 2:3 )", "1280x720 ( 16:9 )",
+           "720x1280 ( 9:16 )", "1344x576 ( 21:9 )", "576x1344 ( 9:21 )", "1280x1280 ( 1:1 )",
+           "1536x1024 ( 3:2 )", "1024x1536 ( 2:3 )", "1536x864 ( 16:9 )", "864x1536 ( 9:16 )",
+           "1680x720 ( 21:9 )", "720x1680 ( 9:21 )", "1536x1536 ( 1:1 )", "1872x1248 ( 3:2 )",
+           "1248x1872 ( 2:3 )", "2048x1152 ( 16:9 )", "1152x2048 ( 9:16 )", "2016x864 ( 21:9 )",
+           "864x2016 ( 9:21 )"]
+
+
+def z_size(w: int, h: int) -> str:
+    """Closest accepted size: same shape first, then nearest pixel count."""
+    def key(opt):
+        ow, oh = map(int, opt.split(" ")[0].split("x"))
+        return (abs(ow / oh - w / h), abs(ow * oh - w * h))
+    return min(Z_SIZES, key=key)
 
 
 def run_generate(slug: str, request: dict) -> int:
-    """Generate images with a free Hugging Face Space, using the repo's HF_TOKEN allowance.
-
-    FLUX.1 [dev]-family licence: generated outputs may be used commercially.
-    """
+    """Generate images with a free Hugging Face Space, on the repo's HF_TOKEN allowance."""
     import shutil
     from gradio_client import Client  # installed by the workflow only for generate requests
 
@@ -403,15 +417,18 @@ def run_generate(slug: str, request: dict) -> int:
         gid = item["id"]
         if not ID_RE.match(gid):
             raise FetchError(f"bad generate id: {gid!r}")
-        space, api = GEN_SPACES[item.get("model", "flux-krea")]
+        model = item.get("model", "z-image")
+        if model not in GEN_SPACES:
+            raise FetchError(f"unknown model {model!r}; allowed: {sorted(GEN_SPACES)}")
+        space = GEN_SPACES[model]
         if space not in clients:
             clients[space] = Client(space, hf_token=token)
-        w = int(item.get("width", 768)); h = int(item.get("height", 1344))
+        size = z_size(int(item.get("width", 864)), int(item.get("height", 1536)))
         try:
             result = clients[space].predict(
-                prompt=item["prompt"], seed=int(item.get("seed", 0)), randomize_seed="seed" not in item,
-                width=w, height=h, guidance_scale=float(item.get("guidance", 4.5)),
-                num_inference_steps=int(item.get("steps", 28)), api_name=api)
+                prompt=item["prompt"], resolution=size, seed=int(item.get("seed", 42)),
+                steps=int(item.get("steps", 8)), shift=float(item.get("shift", 3.0)),
+                random_seed="seed" not in item, api_name="/generate")
         except Exception as err:  # Space errors (quota, queue) should not lose the other images
             failures += 1
             print(f"::error::{gid}: {err}")
@@ -421,12 +438,13 @@ def run_generate(slug: str, request: dict) -> int:
         path = result[0] if isinstance(result, (list, tuple)) else result
         if isinstance(path, dict):
             path = path.get("path") or path.get("url")
+        seed_note = result[1] if isinstance(result, (list, tuple)) and len(result) > 1 else ""
         ext = Path(str(path)).suffix or ".webp"
         for old in out_dir.glob(f"{gid}.*"):
             old.unlink()
         shutil.copy(path, out_dir / f"{gid}{ext}")
-        log.append(f"- {gid} ({w}x{h}, {space}): {item['prompt']}")
-        print(f"{gid}: saved")
+        log.append(f"- {gid} ({size}, {space}, {seed_note}): {item['prompt']}")
+        print(f"{gid}: saved {size}")
     if log:
         with open(out_dir / "PROMPTS.md", "a") as f:
             f.write("\n".join(log) + "\n")
