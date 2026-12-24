@@ -1,0 +1,12 @@
+{
+  "slug": "z1-gen",
+  "mode": "generate",
+  "generate": [
+    {"id": "zircon-fingertip", "width": 768, "height": 1344, "prompt": "Extreme macro photograph of a single tiny translucent amber zircon crystal resting on a human fingertip, sharp prismatic facets with pyramid tips catching warm rim light, skin ridges visible, black background, 100mm macro lens, f/8, focus stacked, museum specimen photography, dramatic chiaroscuro."},
+    {"id": "zircon-lab", "width": 768, "height": 1344, "prompt": "Cinematic photo of a scientist's gloved hand holding fine steel tweezers with a tiny glinting crystal grain under a laboratory microscope, dark lab, cool blue monitor light and a warm desk lamp, shallow depth of field, 50mm lens, f/1.8, documentary style."},
+    {"id": "crystal-lattice", "width": 768, "height": 1344, "prompt": "Inside a transparent honey-coloured crystal, a regular lattice of glowing amber points suspended in amber glass, some points dimming to grey, deep black surroundings, volumetric light rays, macro photography look, scientific beauty shot, 85mm, high detail."},
+    {"id": "atom-probe", "width": 768, "height": 1344, "prompt": "A needle-sharp metallic sample tip glowing at its point inside a dark vacuum chamber, faint ion trails streaming upward like sparks, polished steel instrument parts, cool cyan and warm gold light, cinematic laboratory photography, 100mm lens, high detail."},
+    {"id": "early-earth", "width": 768, "height": 1344, "prompt": "Young Earth 4.3 billion years ago seen from a black volcanic shore: a dark restless ocean under a hazy orange sky, steaming volcanic islands on the horizon, a huge pale moon low and close in the sky, cinematic wide-angle landscape photography, 24mm lens, moody light."},
+    {"id": "outback-ridge", "width": 768, "height": 1344, "prompt": "Ancient eroded rocky ridge in the remote Western Australian outback at golden hour, red dirt, spinifex grass, long shadows, deep blue sky, rugged quartzite boulders in the foreground, landscape photography, 35mm lens, f/11."}
+  ]
+}
