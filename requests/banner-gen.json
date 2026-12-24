@@ -1,0 +1,10 @@
+{
+  "slug": "banner-gen",
+  "mode": "generate",
+  "generate": [
+    {"id": "desk", "width": 2048, "height": 1152, "prompt": "Wide cinematic photo of a dark wooden archaeologist's desk at night, fossils, a tree-ring slice, rock core samples, a brass magnifying glass and yellowed maps scattered on the right half, a single warm desk lamp, the left half falls into deep shadow, moody chiaroscuro, 35mm lens, f/2.8, film grain."},
+    {"id": "core-tray", "width": 2048, "height": 1152, "prompt": "Wide photo of geological drill core samples laid in long rows in a wooden tray, layered rock bands in rust, cream and charcoal, one core glowing faintly gold from within, low raking light, dark background on the left, documentary photography, 50mm lens, shallow depth of field."},
+    {"id": "museum-night", "width": 2048, "height": 1152, "prompt": "Wide cinematic shot of a grand natural history museum gallery at night, glass display cases softly lit in warm amber, fossils and minerals inside, polished floor reflections, deep blue shadows, empty and quiet, symmetrical perspective, 24mm lens, atmospheric haze."},
+    {"id": "strata-cliff", "width": 2048, "height": 1152, "prompt": "Dramatic wide photo of a towering cliff of layered sedimentary rock at dusk, hundreds of horizontal strata in red, ochre and grey, a tiny lone geologist with a headlamp at the base for scale, starry sky starting to appear, cinematic landscape photography, 24mm lens."}
+  ]
+}
