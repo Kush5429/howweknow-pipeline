@@ -1,0 +1,14 @@
+# Image credits: batch1-pick
+
+- f-bob-chrome: "Foucault pendulum with easy-to-track marks at Saitama Municipal Youth Astronomical Museum.jpg" by Syced, CC0 (wikimedia) https://commons.wikimedia.org/wiki/File:Foucault_pendulum_with_easy-to-track_marks_at_Saitama_Municipal_Youth_Astronomical_Museum.jpg
+- f-pantheon-1851: "Pendule de Foucault.jpg" by Arnaud 25, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:Pendule_de_Foucault.jpg
+- m-aldrin-carry: "AS11-40-5942 - Apollo 11 - Apollo 11 Mission image - Astronaut Edwin Aldrin carries experiments to deployment area - NARA - 16685259.jpg" by Neil Armstrong, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:AS11-40-5942_-_Apollo_11_-_Apollo_11_Mission_image_-_Astronaut_Edwin_Aldrin_carries_experiments_to_deployment_area_-_NARA_-_16685259.jpg
+- m-aldrin-deploy: "AS11-40-5947 - Apollo 11 - Apollo 11 Mission image - Astronaut Edwin Aldrin deploys the PSEP - NARA - 16685274.jpg" by Unknown authorUnknown author or not provided, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:AS11-40-5947_-_Apollo_11_-_Apollo_11_Mission_image_-_Astronaut_Edwin_Aldrin_deploys_the_PSEP_-_NARA_-_16685274.jpg
+- m-aldrin-look: "Aldrin Looks Back at Tranquility Base - GPN-2000-001102.jpg" by NASA Neil A. Armstrong, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:Aldrin_Looks_Back_at_Tranquility_Base_-_GPN-2000-001102.jpg
+- p-crater-postcard: "Winslow AZ - Meteor Crater (NBY 433303).jpg" by Unknown authorUnknown author, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:Winslow_AZ_-_Meteor_Crater_(NBY_433303).jpg
+- p-crater-top: "Meteor Crater - Arizona.jpg" by National Map Seamless Server, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:Meteor_Crater_-_Arizona.jpg
+- p-meteorite-cut: "A FRAGMENT OF CANYON DIABLO METEORITE AT THE MUSEUM OF MINERALOGY, SOFIA UNIVERSITY 'ST. KLIMENT OHRIDSKI'.jpg" by Motekov, CC0 (wikimedia) https://commons.wikimedia.org/wiki/File:A_FRAGMENT_OF_CANYON_DIABLO_METEORITE_AT_THE_MUSEUM_OF_MINERALOGY,_SOFIA_UNIVERSITY_%27ST._KLIMENT_OHRIDSKI%27.jpg
+- r-io-front: "PIA02860 Io in Front of Jupiter.jpg" by NASA/JPL/University of Arizona, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:PIA02860_Io_in_Front_of_Jupiter.jpg
+- r-jupiter-voyager: "Jupiter - Voyager 1 (46027301945).png" by Justin Cowart, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:Jupiter_-_Voyager_1_(46027301945).png
+- r-lightning: "Lightning NOAA.jpg" by C. Clark, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:Lightning_NOAA.jpg
+- r-lightning2: "Cloud-to-ground lightning2 - NOAA.jpg" by Photographer: C. Clark, Public domain (wikimedia) https://commons.wikimedia.org/wiki/File:Cloud-to-ground_lightning2_-_NOAA.jpg
