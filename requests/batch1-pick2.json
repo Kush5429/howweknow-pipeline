@@ -1,0 +1,8 @@
+{"slug": "batch1-pick", "mode": "fetch", "candidates_slug": "batch1", "fetch": [
+  {"shot": "r-io-transit", "search": "r-jupiter", "n": 3},
+  {"shot": "r-juno-shadow", "search": "r-jupiter", "n": 1},
+  {"shot": "f-bob-gold", "search": "f-engraving", "n": 3},
+  {"shot": "f-floor-dial", "search": "f-engraving", "n": 4},
+  {"shot": "p-crater-side", "search": "p-crater", "n": 5},
+  {"shot": "p-meteorite", "search": "p-meteorite", "n": 5}
+]}

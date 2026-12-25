@@ -1,0 +1,5 @@
+{"slug": "batch1b-pick", "mode": "fetch", "candidates_slug": "batch1b", "fetch": [
+  {"shot": "v-blackdrop-cook", "search": "v-blackdrop", "n": 2},
+  {"shot": "v-endeavour-luny", "search": "v-endeavour", "n": 1},
+  {"shot": "v-cook", "search": "v-cook", "n": 1}
+]}

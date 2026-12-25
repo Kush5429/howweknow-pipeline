@@ -1,0 +1,11 @@
+{"slug": "batch1c-pick", "mode": "fetch", "candidates_slug": "batch1c", "fetch": [
+  {"shot": "m-laser-goddard", "search": "m-laser", "n": 1},
+  {"shot": "m-laser-vertical", "search": "m-laser", "n": 5},
+  {"shot": "v-transit-sdo", "search": "v-transit", "n": 3},
+  {"shot": "v-transit-sdo2", "search": "v-transit", "n": 4},
+  {"shot": "r-observatory", "search": "r-obs", "n": 1},
+  {"shot": "r-observatory2", "search": "r-obs", "n": 2},
+  {"shot": "r-galilean", "search": "r-io", "n": 5},
+  {"shot": "r-romer-statue", "search": "r-romer", "n": 2},
+  {"shot": "m-retro", "search": "m-retro", "n": 2}
+]}
