@@ -1,0 +1,22 @@
+{
+  "slug": "batch1b",
+  "mode": "search",
+  "searches": [
+    {"id": "m-retro", "query": "Lunar Ranging Retro Reflector Apollo 11", "sources": ["wikimedia"], "limit": 8},
+    {"id": "m-laser", "query": "lunar laser ranging", "sources": ["wikimedia"], "limit": 10},
+    {"id": "m-moon", "query": "Full Moon Luc Viatour", "sources": ["wikimedia"], "limit": 6},
+    {"id": "r-romer", "query": "Ole Romer", "sources": ["wikimedia"], "limit": 8},
+    {"id": "r-obs", "query": "Observatoire de Paris 1680", "sources": ["wikimedia"], "limit": 8},
+    {"id": "r-io", "query": "Io Galileo true color", "sources": ["wikimedia"], "limit": 6},
+    {"id": "v-transit", "query": "Venus transit 2012 Solar Dynamics Observatory", "sources": ["wikimedia"], "limit": 10},
+    {"id": "v-endeavour", "query": "Endeavour ship 1768 painting", "sources": ["wikimedia"], "limit": 8},
+    {"id": "v-cook", "query": "Captain James Cook Dance", "sources": ["wikimedia"], "limit": 6},
+    {"id": "v-tahiti", "query": "Point Venus Tahiti", "sources": ["wikimedia"], "limit": 8},
+    {"id": "v-blackdrop", "query": "black drop effect Venus transit drawing", "sources": ["wikimedia"], "limit": 8},
+    {"id": "f-portrait", "query": "Leon Foucault", "sources": ["wikimedia"], "limit": 8},
+    {"id": "f-pantheon", "query": "Pantheon Paris pendulum", "sources": ["wikimedia"], "limit": 10},
+    {"id": "p-pump", "query": "Ethyl gasoline", "sources": ["wikimedia"], "limit": 8},
+    {"id": "p-traffic", "query": "Los Angeles smog 1950s", "sources": ["wikimedia"], "limit": 8},
+    {"id": "p-patterson", "query": "Clair Patterson", "sources": ["wikimedia"], "limit": 6}
+  ]
+}
