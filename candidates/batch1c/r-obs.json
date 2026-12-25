@@ -1,0 +1,57 @@
+{
+  "query": "Paris Observatory engraving",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "c4165817-ceb2-4aa1-961d-dfcf3be1f6a3",
+      "title": "'Gran anteojo ecuatorial del Observatorio de Paris'.",
+      "creator": "Biblioteca Rector Machado y Nu\u00f1ez",
+      "licence": "pdm",
+      "licence_label": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page_url": "https://www.flickr.com/photos/37667416@N04/4051853681",
+      "preview_url": "https://api.openverse.org/v1/images/c4165817-ceb2-4aa1-961d-dfcf3be1f6a3/thumb/",
+      "full_url": "https://live.staticflickr.com/2550/4051853681_c84768de52_b.jpg",
+      "width": 647,
+      "height": 1024,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "d426e573-c25f-44a6-a8b4-28f1a7adbbc9",
+      "title": "'Meridiana del Observatorio de Par\u00eds'.",
+      "creator": "Biblioteca Rector Machado y Nu\u00f1ez",
+      "licence": "pdm",
+      "licence_label": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page_url": "https://www.flickr.com/photos/37667416@N04/4051855561",
+      "preview_url": "https://api.openverse.org/v1/images/d426e573-c25f-44a6-a8b4-28f1a7adbbc9/thumb/",
+      "full_url": "https://live.staticflickr.com/2485/4051855561_ca1d517f99_b.jpg",
+      "width": 844,
+      "height": 1024,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "7964f855-d31e-475c-a8dd-061ee5a9a56b",
+      "title": "1871 observatory requesitioned as a cantine",
+      "creator": "quinet",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/91994044@N00/53625913303",
+      "preview_url": "https://api.openverse.org/v1/images/7964f855-d31e-475c-a8dd-061ee5a9a56b/thumb/",
+      "full_url": "https://live.staticflickr.com/65535/53625913303_0c943d5df8_b.jpg",
+      "width": 971,
+      "height": 1024,
+      "download_ping": ""
+    }
+  ]
+}
