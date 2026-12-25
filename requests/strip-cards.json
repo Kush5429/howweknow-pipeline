@@ -1,0 +1,9 @@
+{
+  "slug": "strip-cards",
+  "mode": "generate",
+  "generate": [
+    {"id": "lava-sea", "width": 864, "height": 1536, "prompt": "Vertical cinematic photo of glowing orange lava pouring into a dark ocean at night, huge clouds of steam lit from below, black volcanic rock, sparks, dramatic contrast, National Geographic style, 35mm lens."},
+    {"id": "hand-stencils", "width": 864, "height": 1536, "prompt": "Vertical photo of ancient red ochre hand stencils sprayed on a rough limestone cave wall, lit by a single warm torch from the side, deep shadows, texture of rock visible, archaeological documentary photography, 50mm lens."},
+    {"id": "canyon-strata", "width": 864, "height": 1536, "prompt": "Vertical landscape photo of towering canyon walls of horizontal red, cream and ochre rock layers glowing at sunset, a thin river far below, deep blue sky, cinematic, 24mm lens, high detail."}
+  ]
+}
