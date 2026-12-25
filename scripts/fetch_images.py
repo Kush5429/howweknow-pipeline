@@ -355,11 +355,11 @@ def run_fetch(slug: str, request: dict) -> int:
             try:
                 data = _request(url)
             except FetchError as err:
-                # huge Wikimedia originals: take the 2400 px rendition from the same file instead
+                # huge Wikimedia originals: take the 1920 px rendition from the same file instead
                 thumb = match.get("preview_url", "")
                 if "response over" not in str(err) or not re.search(r"/\d+px-", thumb):
                     raise
-                url = re.sub(r"/\d+px-", f"/{FULL_WIDTH}px-", thumb, count=1)
+                url = re.sub(r"/\d+px-", "/1920px-", thumb, count=1)  # Wikimedia serves only standard thumb widths
                 data = _request(url)
             ext = _ext_for(url, data)
             if match.get("download_ping"):
