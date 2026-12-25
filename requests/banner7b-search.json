@@ -1,0 +1,70 @@
+{
+  "slug": "banner7b",
+  "mode": "search",
+  "searches": [
+    {
+      "id": "lava",
+      "query": "lava ocean entry",
+      "sources": [
+        "wikimedia",
+        "openverse"
+      ],
+      "limit": 12,
+      "licences": [
+        "cc0",
+        "pd",
+        "pdm",
+        "by",
+        "by-sa"
+      ]
+    },
+    {
+      "id": "canyon",
+      "query": "Grand Canyon",
+      "sources": [
+        "wikimedia",
+        "openverse"
+      ],
+      "limit": 12,
+      "licences": [
+        "cc0",
+        "pd",
+        "pdm",
+        "by",
+        "by-sa"
+      ]
+    },
+    {
+      "id": "hands",
+      "query": "hand stencils cave",
+      "sources": [
+        "wikimedia",
+        "openverse"
+      ],
+      "limit": 12,
+      "licences": [
+        "cc0",
+        "pd",
+        "pdm",
+        "by",
+        "by-sa"
+      ]
+    },
+    {
+      "id": "trilobite",
+      "query": "trilobite",
+      "sources": [
+        "wikimedia",
+        "openverse"
+      ],
+      "limit": 10,
+      "licences": [
+        "cc0",
+        "pd",
+        "pdm",
+        "by",
+        "by-sa"
+      ]
+    }
+  ]
+}
