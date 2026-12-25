@@ -1,0 +1,8 @@
+{"slug": "batch1d", "mode": "search", "searches": [
+  {"id": "p-pump", "query": "vintage gas station 1950s", "sources": ["openverse"], "limit": 10},
+  {"id": "p-traffic", "query": "1960s traffic jam cars exhaust", "sources": ["openverse"], "limit": 10},
+  {"id": "p-lab", "query": "1950s laboratory scientist", "sources": ["openverse"], "limit": 10},
+  {"id": "f-portrait", "query": "Léon Foucault", "sources": ["openverse"], "limit": 6},
+  {"id": "v-thumb", "query": "thumb held up at arm's length sunset", "sources": ["openverse"], "limit": 10},
+  {"id": "m-hand", "query": "hand fingernails close up", "sources": ["openverse"], "limit": 8}
+]}
