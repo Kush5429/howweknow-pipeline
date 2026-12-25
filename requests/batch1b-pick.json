@@ -1,0 +1,12 @@
+{
+  "slug": "batch1b-pick",
+  "mode": "fetch",
+  "candidates_slug": "batch1b",
+  "fetch": [
+    {"shot": "m-moon-full", "search": "m-moon", "n": 1},
+    {"shot": "v-endeavour-luny", "search": "v-endeavour", "n": 1},
+    {"shot": "v-endeavour-atkins", "search": "v-endeavour", "n": 2},
+    {"shot": "v-cook", "search": "v-cook", "n": 1},
+    {"shot": "v-blackdrop-cook", "search": "v-blackdrop", "n": 2}
+  ]
+}

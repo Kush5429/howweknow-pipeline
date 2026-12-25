@@ -1,0 +1,26 @@
+{
+  "slug": "batch1-pick",
+  "mode": "fetch",
+  "candidates_slug": "batch1",
+  "fetch": [
+    {"shot": "m-aldrin-carry", "search": "m-aldrin", "n": 5},
+    {"shot": "m-aldrin-look", "search": "m-aldrin", "n": 1},
+    {"shot": "m-aldrin-deploy", "search": "m-aldrin", "n": 4},
+    {"shot": "r-io-transit", "search": "r-jupiter", "n": 2},
+    {"shot": "r-io-front", "search": "r-jupiter", "n": 10},
+    {"shot": "r-jupiter-voyager", "search": "r-jupiter", "n": 12},
+    {"shot": "r-juno-shadow", "search": "r-jupiter", "n": 1},
+    {"shot": "r-lightning", "search": "r-lightning", "n": 1},
+    {"shot": "r-lightning2", "search": "r-lightning", "n": 7},
+    {"shot": "f-pantheon-1851", "search": "f-engraving", "n": 5},
+    {"shot": "f-bob-gold", "search": "f-engraving", "n": 3},
+    {"shot": "f-bob-chrome", "search": "f-engraving", "n": 9},
+    {"shot": "f-floor-dial", "search": "f-engraving", "n": 4},
+    {"shot": "p-crater-top", "search": "p-crater", "n": 1},
+    {"shot": "p-crater-side", "search": "p-crater", "n": 5},
+    {"shot": "p-crater-postcard", "search": "p-crater", "n": 10},
+    {"shot": "p-crater-bw", "search": "p-crater", "n": 3},
+    {"shot": "p-meteorite", "search": "p-meteorite", "n": 5},
+    {"shot": "p-meteorite-cut", "search": "p-meteorite", "n": 3}
+  ]
+}
