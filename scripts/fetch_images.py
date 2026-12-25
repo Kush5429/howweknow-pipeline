@@ -351,8 +351,17 @@ def run_fetch(slug: str, request: dict) -> int:
             print(f"::error::{shot}: licence {match['licence']} not allowed")
             continue
         try:
-            data = _request(match["full_url"])
-            ext = _ext_for(match["full_url"], data)
+            url = match["full_url"]
+            try:
+                data = _request(url)
+            except FetchError as err:
+                # huge Wikimedia originals: take the 2400 px rendition from the same file instead
+                thumb = match.get("preview_url", "")
+                if "response over" not in str(err) or "/480px-" not in thumb:
+                    raise
+                url = thumb.replace("/480px-", f"/{FULL_WIDTH}px-")
+                data = _request(url)
+            ext = _ext_for(url, data)
             if match.get("download_ping"):
                 key = os.environ.get("UNSPLASH_ACCESS_KEY", "")
                 _request(match["download_ping"], {"Authorization": f"Client-ID {key}"}, limit=1024 * 1024)
