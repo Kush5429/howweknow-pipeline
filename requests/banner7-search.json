@@ -1,0 +1,12 @@
+{
+  "slug": "banner7",
+  "mode": "search",
+  "searches": [
+    {"id": "zircon", "query": "zircon crystal mineral specimen", "sources": ["wikimedia"], "limit": 12, "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "lava", "query": "lava entering ocean Hawaii USGS", "sources": ["wikimedia"], "limit": 12, "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "canyon", "query": "Grand Canyon National Park rock layers", "sources": ["wikimedia"], "limit": 12, "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "hands", "query": "Cueva de las Manos hand stencils", "sources": ["wikimedia"], "limit": 12, "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "mammoth", "query": "woolly mammoth skeleton museum", "sources": ["wikimedia"], "limit": 10, "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "trilobite", "query": "trilobite fossil", "sources": ["wikimedia"], "limit": 10, "licences": ["cc0", "pd", "pdm", "by", "by-sa"]}
+  ]
+}
