@@ -1,0 +1,11 @@
+{
+  "slug": "banner6-pick",
+  "mode": "fetch",
+  "candidates_slug": "banner6",
+  "fetch": [
+    {"shot": "museum-hall", "search": "museum", "n": 3},
+    {"shot": "museum-engraving", "search": "museum", "n": 9},
+    {"shot": "ammonite", "search": "ammonite", "n": 2},
+    {"shot": "milkyway", "search": "milkyway", "n": 4}
+  ]
+}
