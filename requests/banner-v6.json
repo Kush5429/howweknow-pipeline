@@ -1,0 +1,11 @@
+{
+  "slug": "banner-v6",
+  "mode": "generate",
+  "generate": [
+    {"id": "magnifier", "width": 2048, "height": 1152, "prompt": "Cinematic still life on pure black: an antique brass magnifying glass hovering over a slab of dark layered rock, and inside the lens the rock is revealed as glowing golden sediment layers and a tiny fossil shell, warm rim light, deep shadows, the right third of the frame holds the object, the left two thirds empty black, 85mm lens, high detail."},
+    {"id": "archive", "width": 2048, "height": 1152, "prompt": "Top-down photo of an archive table covered edge to edge with old field notebooks, yellowed maps, faded black-and-white expedition photographs, specimen labels, a brass compass and a fossil, warm tungsten light, film grain, rich browns and creams, a clear empty space of plain dark leather desk in the centre."},
+    {"id": "canyon", "width": 2048, "height": 1152, "prompt": "Epic wide landscape of a vast canyon of horizontal rock layers in red, ochre and cream at blue hour, a tiny lone explorer with a lantern standing on a ledge in the lower right, the first stars over a deep navy sky that fills the upper half, cinematic, atmospheric haze, 24mm lens."},
+    {"id": "museum", "width": 2048, "height": 1152, "prompt": "Symmetrical one-point perspective of a grand natural history museum hall at night, long rows of softly glowing glass cases with minerals, fossils and ancient tools on both sides, warm amber light, polished stone floor reflections, the far end of the hall a dark open archway in the exact centre, quiet and empty, cinematic."},
+    {"id": "question-rock", "width": 2048, "height": 1152, "prompt": "Surreal but photographic: a giant natural sandstone arch in a desert that forms the exact shape of a question mark, sunrise light, long shadows across rippled sand, clear pale sky, the formation in the right half of the frame, wide-angle landscape photography, high detail."}
+  ]
+}
