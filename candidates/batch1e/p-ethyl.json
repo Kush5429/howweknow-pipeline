@@ -1,0 +1,23 @@
+{
+  "query": "ethyl gasoline sign",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "8bf44573-1bbe-4382-8d9b-6acc29cb0500",
+      "title": "File:EthylCorporationSign.jpg",
+      "creator": "Plazak",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=10272416",
+      "preview_url": "https://api.openverse.org/v1/images/8bf44573-1bbe-4382-8d9b-6acc29cb0500/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/EthylCorporationSign.jpg",
+      "width": 1550,
+      "height": 1800,
+      "download_ping": ""
+    }
+  ]
+}
