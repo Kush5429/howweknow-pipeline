@@ -1,0 +1,18 @@
+{
+  "slug": "batch1c",
+  "mode": "search",
+  "searches": [
+    {"id": "m-retro", "query": "Apollo 11 retroreflector", "sources": ["openverse"], "limit": 10},
+    {"id": "m-laser", "query": "laser moon observatory", "sources": ["openverse"], "limit": 12},
+    {"id": "m-moon", "query": "full moon", "sources": ["openverse"], "limit": 12, "orientation": "tall"},
+    {"id": "r-romer", "query": "Ole Rømer", "sources": ["openverse", "wikimedia"], "limit": 8},
+    {"id": "r-obs", "query": "Paris Observatory engraving", "sources": ["openverse"], "limit": 12},
+    {"id": "r-io", "query": "Io moon Jupiter Galileo", "sources": ["openverse"], "limit": 10},
+    {"id": "v-transit", "query": "transit of Venus", "sources": ["openverse"], "limit": 14},
+    {"id": "v-tahiti", "query": "Matavai Bay Tahiti", "sources": ["openverse"], "limit": 10},
+    {"id": "f-portrait", "query": "Foucault physicist", "sources": ["openverse"], "limit": 8},
+    {"id": "f-pantheon", "query": "Panthéon Paris dome interior", "sources": ["openverse"], "limit": 12, "orientation": "tall"},
+    {"id": "p-pump", "query": "vintage gas pump 1930s", "sources": ["openverse"], "limit": 10},
+    {"id": "p-traffic", "query": "1950s traffic cars city", "sources": ["openverse"], "limit": 10}
+  ]
+}
