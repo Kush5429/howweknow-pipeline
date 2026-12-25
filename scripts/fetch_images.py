@@ -401,6 +401,21 @@ def z_size(w: int, h: int) -> str:
     return min(Z_SIZES, key=key)
 
 
+def api_image(token: str, prompt: str, size: str) -> str:
+    """Z-Image-Turbo through HF Inference Providers; returns a saved file path."""
+    import tempfile
+    from huggingface_hub import InferenceClient
+    w, h = map(int, size.split(" ")[0].split("x"))
+    img = InferenceClient(provider="auto", api_key=token).text_to_image(
+        prompt, model=GEN_MODEL_IDS["z-image"], width=w, height=h)
+    out = tempfile.NamedTemporaryFile(suffix=".png", delete=False).name
+    img.save(out)
+    return out
+
+
+GEN_MODEL_IDS = {"z-image": "Tongyi-MAI/Z-Image-Turbo"}
+
+
 def run_generate(slug: str, request: dict) -> int:
     """Generate images with a free Hugging Face Space, on the repo's HF_TOKEN allowance."""
     import shutil
@@ -430,11 +445,17 @@ def run_generate(slug: str, request: dict) -> int:
                 steps=int(item.get("steps", 8)), shift=float(item.get("shift", 3.0)),
                 random_seed="seed" not in item, api_name="/generate")
         except Exception as err:  # Space errors (quota, queue) should not lose the other images
-            failures += 1
-            print(f"::error::{gid}: {err}")
-            if "quota" in str(err).lower():
-                break
-            continue
+            if "quota" not in str(err).lower():
+                failures += 1
+                print(f"::error::{gid}: {err}")
+                continue
+            # free GPU time used up: same model through HF Inference Providers (free monthly credits)
+            try:
+                result = (api_image(token, item["prompt"], size), "via inference providers")
+            except Exception as err2:
+                failures += 1
+                print(f"::error::{gid}: GPU quota used up, and the inference fallback failed: {err2}")
+                continue
         path = result[0] if isinstance(result, (list, tuple)) else result
         if isinstance(path, dict):
             path = path.get("path") or path.get("url")
