@@ -1,0 +1,8 @@
+{"slug": "batch1e", "mode": "search", "searches": [
+  {"id": "p-pump", "query": "antique gas pump", "sources": ["openverse"], "limit": 12},
+  {"id": "p-ethyl", "query": "ethyl gasoline sign", "sources": ["openverse"], "limit": 10},
+  {"id": "p-exhaust", "query": "car exhaust smoke", "sources": ["openverse"], "limit": 10},
+  {"id": "p-smog", "query": "smog city skyline", "sources": ["openverse"], "limit": 10},
+  {"id": "v-thumb", "query": "thumbs up hand", "sources": ["openverse"], "limit": 10},
+  {"id": "f-portrait", "query": "Foucault Nadar portrait", "sources": ["openverse"], "limit": 6}
+]}
