@@ -357,9 +357,9 @@ def run_fetch(slug: str, request: dict) -> int:
             except FetchError as err:
                 # huge Wikimedia originals: take the 2400 px rendition from the same file instead
                 thumb = match.get("preview_url", "")
-                if "response over" not in str(err) or "/480px-" not in thumb:
+                if "response over" not in str(err) or not re.search(r"/\d+px-", thumb):
                     raise
-                url = thumb.replace("/480px-", f"/{FULL_WIDTH}px-")
+                url = re.sub(r"/\d+px-", f"/{FULL_WIDTH}px-", thumb, count=1)
                 data = _request(url)
             ext = _ext_for(url, data)
             if match.get("download_ping"):
