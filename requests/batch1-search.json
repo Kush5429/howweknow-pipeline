@@ -1,0 +1,27 @@
+{
+  "slug": "batch1",
+  "mode": "search",
+  "searches": [
+    {"id": "m-retro", "query": "Apollo 11 laser ranging retroreflector", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "m-laser", "query": "lunar laser ranging observatory laser beam night", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"},
+    {"id": "m-moon", "query": "full moon NASA high resolution", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "m-aldrin", "query": "Aldrin Apollo 11 EASEP deploy", "sources": ["wikimedia"], "limit": 8, "orientation": "any"},
+    {"id": "r-romer", "query": "Ole Rømer portrait", "sources": ["wikimedia"], "limit": 8, "orientation": "any"},
+    {"id": "r-obs", "query": "Observatoire de Paris 17th century engraving", "sources": ["wikimedia"], "limit": 12, "orientation": "any"},
+    {"id": "r-jupiter", "query": "Jupiter Io shadow transit", "sources": ["wikimedia"], "limit": 12, "orientation": "any"},
+    {"id": "r-io", "query": "Io moon Galileo spacecraft true color", "sources": ["wikimedia"], "limit": 8, "orientation": "any"},
+    {"id": "r-lightning", "query": "lightning storm night NOAA", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "v-transit", "query": "2012 transit of Venus SDO", "sources": ["wikimedia"], "limit": 12, "orientation": "any"},
+    {"id": "v-endeavour", "query": "HMS Endeavour painting", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "v-cook", "query": "Captain James Cook portrait Nathaniel Dance", "sources": ["wikimedia"], "limit": 6, "orientation": "any"},
+    {"id": "v-tahiti", "query": "Point Venus Tahiti Matavai Bay", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "v-chart", "query": "Cook voyage chart 1769 map Pacific", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "f-engraving", "query": "Foucault pendulum Panthéon 1851", "sources": ["wikimedia"], "limit": 12, "orientation": "any"},
+    {"id": "f-portrait", "query": "Léon Foucault portrait", "sources": ["wikimedia"], "limit": 6, "orientation": "any"},
+    {"id": "f-pantheon", "query": "Panthéon Paris interior dome", "sources": ["wikimedia"], "limit": 10, "orientation": "tall"},
+    {"id": "p-crater", "query": "Meteor Crater Arizona aerial", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "p-meteorite", "query": "Canyon Diablo meteorite", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "p-pump", "query": "Ethyl gasoline pump 1920s", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+    {"id": "p-traffic", "query": "1950s traffic jam Los Angeles freeway smog", "sources": ["wikimedia"], "limit": 10, "orientation": "any"}
+  ]
+}
