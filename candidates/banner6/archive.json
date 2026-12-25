@@ -1,0 +1,40 @@
+{
+  "query": "old maps antique documents table",
+  "orientation": "wide",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "72ed75d1-4a82-4804-ba56-8c2bb731c117",
+      "title": "Map showing the distribution of the slave population of the southern states of the United States.",
+      "creator": "TJJohn12",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/16171417@N00/8455345041",
+      "preview_url": "https://api.openverse.org/v1/images/72ed75d1-4a82-4804-ba56-8c2bb731c117/thumb/",
+      "full_url": "https://live.staticflickr.com/8387/8455345041_e3c9024581_b.jpg",
+      "width": 1024,
+      "height": 814,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "a5b7e44c-247b-4afc-a0f1-79a4688d45ea",
+      "title": "Inscription: Benjamin Franklin (1706-1790); Norris, Charles (1712-1766)",
+      "creator": "Provenance Online Project",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/58558794@N07/16965543566",
+      "preview_url": "https://api.openverse.org/v1/images/a5b7e44c-247b-4afc-a0f1-79a4688d45ea/thumb/",
+      "full_url": "https://live.staticflickr.com/8712/16965543566_437ff1539d_b.jpg",
+      "width": 1024,
+      "height": 1021,
+      "download_ping": ""
+    }
+  ]
+}

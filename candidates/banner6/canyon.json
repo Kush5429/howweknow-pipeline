@@ -1,0 +1,23 @@
+{
+  "query": "Grand Canyon rock layers sunset panorama",
+  "orientation": "wide",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "237a67f2-0bec-4cd0-9873-9d1a4ae66bd2",
+      "title": "Seeing All But In",
+      "creator": "cogdogblog",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/37996646802@N01/15564477520",
+      "preview_url": "https://api.openverse.org/v1/images/237a67f2-0bec-4cd0-9873-9d1a4ae66bd2/thumb/",
+      "full_url": "https://live.staticflickr.com/7549/15564477520_6d2c86733e_b.jpg",
+      "width": 1024,
+      "height": 264,
+      "download_ping": ""
+    }
+  ]
+}
