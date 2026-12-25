@@ -1,0 +1,7 @@
+{"slug": "batch1e-pick", "mode": "fetch", "candidates_slug": "batch1e", "fetch": [
+  {"shot": "p-ethyl", "search": "p-ethyl", "n": 1},
+  {"shot": "p-exhaust", "search": "p-exhaust", "n": 6},
+  {"shot": "p-smog", "search": "p-smog", "n": 4},
+  {"shot": "p-pump", "search": "p-pump", "n": 12},
+  {"shot": "v-thumb", "search": "v-thumb", "n": 3}
+]}
