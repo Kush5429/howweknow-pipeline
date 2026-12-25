@@ -1,0 +1,40 @@
+{
+  "query": "black drop effect Venus transit drawing",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Venus Transit Black Drop Effect with LG Lucid Droid 8366 (7158076495).jpg",
+      "title": "Venus Transit Black Drop Effect with LG Lucid Droid 8366 (7158076495).jpg",
+      "creator": "Jeff Barton from Richardson, TX, USA",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Venus_Transit_Black_Drop_Effect_with_LG_Lucid_Droid_8366_(7158076495).jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Venus_Transit_Black_Drop_Effect_with_LG_Lucid_Droid_8366_%287158076495%29.jpg/500px-Venus_Transit_Black_Drop_Effect_with_LG_Lucid_Droid_8366_%287158076495%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Venus_Transit_Black_Drop_Effect_with_LG_Lucid_Droid_8366_%287158076495%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 940,
+      "height": 660,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Venus Drawing.jpg",
+      "title": "Venus Drawing.jpg",
+      "creator": "Captain James Cook and Charles Green",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Venus_Drawing.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Venus_Drawing.jpg/500px-Venus_Drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Venus_Drawing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 734,
+      "height": 899,
+      "download_ping": ""
+    }
+  ]
+}
