@@ -1,0 +1,12 @@
+{
+  "slug": "banner6",
+  "mode": "search",
+  "searches": [
+    {"id": "canyon", "query": "Grand Canyon rock layers sunset panorama", "sources": ["wikimedia", "openverse"], "limit": 15, "orientation": "wide", "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "museum", "query": "natural history museum hall interior", "sources": ["wikimedia", "openverse"], "limit": 15, "orientation": "wide", "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "archive", "query": "old maps antique documents table", "sources": ["wikimedia", "openverse"], "limit": 15, "orientation": "wide", "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "milkyway", "query": "Milky Way over desert rock formation night", "sources": ["wikimedia", "openverse"], "limit": 15, "orientation": "wide", "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "ammonite", "query": "ammonite fossil close up", "sources": ["wikimedia", "openverse"], "limit": 12, "licences": ["cc0", "pd", "pdm", "by", "by-sa"]},
+    {"id": "cave-art", "query": "prehistoric cave painting hand stencils", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "wide", "licences": ["cc0", "pd", "pdm", "by", "by-sa"]}
+  ]
+}
