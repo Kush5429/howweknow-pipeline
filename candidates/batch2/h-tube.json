@@ -1,0 +1,23 @@
+{
+  "query": "helium discharge tube",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "7bb1230f-df73-4b6b-a7e4-22d440d9cc2e",
+      "title": "File:HeTube.jpg",
+      "creator": "User:Pslawinski",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=381567",
+      "preview_url": "https://api.openverse.org/v1/images/7bb1230f-df73-4b6b-a7e4-22d440d9cc2e/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/HeTube.jpg",
+      "width": 2000,
+      "height": 2000,
+      "download_ping": ""
+    }
+  ]
+}

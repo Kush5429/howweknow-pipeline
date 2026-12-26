@@ -1,0 +1,23 @@
+{
+  "query": "solar eclipse 1868",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "ff2f45fe-ac20-457f-a5a3-65123758e067",
+      "title": "Solar eclipse IMG 1868 (51574244957)",
+      "creator": "Nicole Sharp from Cumberland, Maryland, United States of America (USA)",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=118013916",
+      "preview_url": "https://api.openverse.org/v1/images/ff2f45fe-ac20-457f-a5a3-65123758e067/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Solar_eclipse_IMG_1868_%2851574244957%29.jpg",
+      "width": 6000,
+      "height": 4000,
+      "download_ping": ""
+    }
+  ]
+}

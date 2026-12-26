@@ -1,0 +1,57 @@
+{
+  "query": "William Ramsay chemist",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "d592315d-7ef3-4059-8796-de794283a7b1",
+      "title": "Sir WILLIAM RAMSAY - 12 Arundel Gardens Notting Hill London W11 2LA",
+      "creator": "Spudgun67",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/24701549@N07/17166991950",
+      "preview_url": "https://api.openverse.org/v1/images/d592315d-7ef3-4059-8796-de794283a7b1/thumb/",
+      "full_url": "https://live.staticflickr.com/7694/17166991950_e4cfea47d8_b.jpg",
+      "width": 768,
+      "height": 1024,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "12160ccd-88b9-49bc-9c93-55b98caa1bf8",
+      "title": "Sir WILLIAM RAMSAY 1852-1916 Chemist Discoverer of the Noble Gases lived here 1887-1902",
+      "creator": "Spudgun67",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/24701549@N07/17354193411",
+      "preview_url": "https://api.openverse.org/v1/images/12160ccd-88b9-49bc-9c93-55b98caa1bf8/thumb/",
+      "full_url": "https://live.staticflickr.com/7752/17354193411_5aca35d90d_b.jpg",
+      "width": 768,
+      "height": 1024,
+      "download_ping": ""
+    },
+    {
+      "n": 6,
+      "preview": "06.jpg",
+      "source": "openverse",
+      "source_id": "166891f7-523a-40b6-aede-36e793cdcae7",
+      "title": "Professor W. Ramsay & Prof. P. Curie in laboratory.",
+      "creator": "unknown",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://wellcomecollection.org/works/fjsgdyzk",
+      "preview_url": "https://api.openverse.org/v1/images/166891f7-523a-40b6-aede-36e793cdcae7/thumb/",
+      "full_url": "https://iiif.wellcomecollection.org/image/M0004621.jpg/full/512,/0/default.jpg",
+      "width": 0,
+      "height": 0,
+      "download_ping": ""
+    }
+  ]
+}

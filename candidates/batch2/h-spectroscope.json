@@ -1,0 +1,57 @@
+{
+  "query": "antique spectroscope",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "a496a952-bf1c-4f64-b4e5-63a6c21c4132",
+      "title": "105049",
+      "creator": "Biblioteca Rector Machado y Nu\u00f1ez",
+      "licence": "pdm",
+      "licence_label": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page_url": "https://www.flickr.com/photos/37667416@N04/4052587044",
+      "preview_url": "https://api.openverse.org/v1/images/a496a952-bf1c-4f64-b4e5-63a6c21c4132/thumb/",
+      "full_url": "https://live.staticflickr.com/2460/4052587044_aefa966779_b.jpg",
+      "width": 1024,
+      "height": 854,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "c0b45494-6479-4318-b180-852308ed09bb",
+      "title": "105051",
+      "creator": "Biblioteca Rector Machado y Nu\u00f1ez",
+      "licence": "pdm",
+      "licence_label": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page_url": "https://www.flickr.com/photos/37667416@N04/4052590942",
+      "preview_url": "https://api.openverse.org/v1/images/c0b45494-6479-4318-b180-852308ed09bb/thumb/",
+      "full_url": "https://live.staticflickr.com/2514/4052590942_913ab7dfb1_b.jpg",
+      "width": 833,
+      "height": 1024,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "35d5a066-b3b6-4277-927b-d6f6245f8d4e",
+      "title": "'Espectroscopio horizontal'.",
+      "creator": "Biblioteca Rector Machado y Nu\u00f1ez",
+      "licence": "pdm",
+      "licence_label": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page_url": "https://www.flickr.com/photos/37667416@N04/4052591004",
+      "preview_url": "https://api.openverse.org/v1/images/35d5a066-b3b6-4277-927b-d6f6245f8d4e/thumb/",
+      "full_url": "https://live.staticflickr.com/2765/4052591004_8b234b6c6b_b.jpg",
+      "width": 1017,
+      "height": 1024,
+      "download_ping": ""
+    }
+  ]
+}

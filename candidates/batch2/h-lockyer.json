@@ -1,0 +1,23 @@
+{
+  "query": "Norman Lockyer",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "41acf29c-d0f8-49c7-a37e-9dabc64aeca9",
+      "title": "C-2011 Comet PanStarrs taken from the Norman Lockyer Observatory on 26th May 2013 by John Maclean",
+      "creator": "Mallorcasaint / Mallorcasaint at English Wikipedia",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=29829829",
+      "preview_url": "https://api.openverse.org/v1/images/41acf29c-d0f8-49c7-a37e-9dabc64aeca9/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/C-2011_Comet_PanStarrs_taken_from_the_Norman_Lockyer_Observatory_on_26th_May_2013_by_John_Maclean.jpeg",
+      "width": 1391,
+      "height": 1039,
+      "download_ping": ""
+    }
+  ]
+}
