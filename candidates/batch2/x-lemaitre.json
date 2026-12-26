@@ -1,5 +1,74 @@
 {
   "query": "Georges Lemaitre",
   "orientation": "any",
-  "candidates": []
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "e070ee1b-8fda-4d62-b1a7-4535bd79d6e2",
+      "title": "Georges LeMaitre",
+      "creator": "boellstiftung",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/44112235@N04/5573783327",
+      "preview_url": "https://api.openverse.org/v1/images/e070ee1b-8fda-4d62-b1a7-4535bd79d6e2/thumb/",
+      "full_url": "https://live.staticflickr.com/5063/5573783327_e236a9ae7b_b.jpg",
+      "width": 1024,
+      "height": 681,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "e5ae842e-b10f-4511-b9bc-5ed5974b043c",
+      "title": "Georges LeMaitre",
+      "creator": "boellstiftung",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/44112235@N04/5574366618",
+      "preview_url": "https://api.openverse.org/v1/images/e5ae842e-b10f-4511-b9bc-5ed5974b043c/thumb/",
+      "full_url": "https://live.staticflickr.com/5184/5574366618_cff87a5163_b.jpg",
+      "width": 1024,
+      "height": 681,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "26ecdc0d-9bb2-4034-bc2c-fc1acfffdf80",
+      "title": "Portret Prof.dr. Georges Lemaitre",
+      "creator": "Frederik Mallet",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=140584047",
+      "preview_url": "https://api.openverse.org/v1/images/26ecdc0d-9bb2-4034-bc2c-fc1acfffdf80/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Portret_Prof.dr._Georges_Lemaitre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 480,
+      "height": 640,
+      "download_ping": ""
+    },
+    {
+      "n": 6,
+      "preview": "06.jpg",
+      "source": "openverse",
+      "source_id": "2eede897-3190-45ce-9135-53c3b29e21c6",
+      "title": "Georges Lema\u00eetre",
+      "creator": "tonynetone",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/26208889@N05/14578237295",
+      "preview_url": "https://api.openverse.org/v1/images/2eede897-3190-45ce-9135-53c3b29e21c6/thumb/",
+      "full_url": "https://live.staticflickr.com/3892/14578237295_4ca925fa03.jpg",
+      "width": 420,
+      "height": 500,
+      "download_ping": ""
+    }
+  ]
 }

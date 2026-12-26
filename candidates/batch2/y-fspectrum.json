@@ -1,5 +1,74 @@
 {
-  "query": "Fraunhofer solar spectrum 1814 drawing",
+  "query": "Fraunhofer lines",
   "orientation": "any",
-  "candidates": []
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "1426be1a-2584-4ccf-955d-39c04e1402b8",
+      "title": "Sunlight spectrum with Fraunhofer Lines",
+      "creator": "yellowcloud",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/63794141@N00/5794359801",
+      "preview_url": "https://api.openverse.org/v1/images/1426be1a-2584-4ccf-955d-39c04e1402b8/thumb/",
+      "full_url": "https://live.staticflickr.com/2685/5794359801_2118e580a3_b.jpg",
+      "width": 1024,
+      "height": 152,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "06c7c91f-31da-40cb-be63-00a6dadfc689",
+      "title": "Sunlight spectrum (partial) with Fraunhofer Lines",
+      "creator": "yellowcloud",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/63794141@N00/5794230729",
+      "preview_url": "https://api.openverse.org/v1/images/06c7c91f-31da-40cb-be63-00a6dadfc689/thumb/",
+      "full_url": "https://live.staticflickr.com/3645/5794230729_f09538372a_b.jpg",
+      "width": 1024,
+      "height": 769,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "77c7b8ee-edcf-49cf-aa0e-30419fe3072d",
+      "title": "Sunlight spectrum (partial) with Fraunhofer Lines",
+      "creator": "yellowcloud",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/63794141@N00/5794229647",
+      "preview_url": "https://api.openverse.org/v1/images/77c7b8ee-edcf-49cf-aa0e-30419fe3072d/thumb/",
+      "full_url": "https://live.staticflickr.com/5263/5794229647_be4db26b42_b.jpg",
+      "width": 1024,
+      "height": 769,
+      "download_ping": ""
+    },
+    {
+      "n": 8,
+      "preview": "08.jpg",
+      "source": "openverse",
+      "source_id": "527cd888-f772-43ac-b950-776ca54faae7",
+      "title": "Fraunhofer, 1816",
+      "creator": "NASA Universe",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/50306086@N07/6862978848",
+      "preview_url": "https://api.openverse.org/v1/images/527cd888-f772-43ac-b950-776ca54faae7/thumb/",
+      "full_url": "https://live.staticflickr.com/7098/6862978848_77f5b591eb_b.jpg",
+      "width": 768,
+      "height": 1024,
+      "download_ping": ""
+    }
+  ]
 }
