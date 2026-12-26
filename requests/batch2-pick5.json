@@ -1,0 +1,37 @@
+{
+ "slug": "batch2-pick5",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "w-horn",
+   "search": "w-horn2",
+   "n": 3
+  },
+  {
+   "shot": "w-horn2",
+   "search": "w-horn2",
+   "n": 1
+  },
+  {
+   "shot": "w-inside",
+   "search": "w-horn2",
+   "n": 5
+  },
+  {
+   "shot": "w-pigeon",
+   "search": "w-pigeon",
+   "n": 5
+  },
+  {
+   "shot": "w-planck",
+   "search": "w-planck",
+   "n": 2
+  },
+  {
+   "shot": "w-cmb",
+   "search": "w-cmb",
+   "n": 1
+  }
+ ]
+}
