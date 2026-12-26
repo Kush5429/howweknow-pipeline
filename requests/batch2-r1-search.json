@@ -1,0 +1,78 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "x-deepfield",
+   "query": "Hubble Ultra Deep Field",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "x-lemaitre",
+   "query": "Georges Lemaitre",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "x-lowell",
+   "query": "Lowell Observatory",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "x-shapley",
+   "query": "Harlow Shapley",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "x-starfield",
+   "query": "globular cluster Hubble",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-bunsenburner",
+   "query": "Bunsen burner",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-cav-alexander",
+   "query": "Henry Cavendish portrait",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-flametest",
+   "query": "flame test",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-fspectrum",
+   "query": "Fraunhofer lines",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  }
+ ]
+}
