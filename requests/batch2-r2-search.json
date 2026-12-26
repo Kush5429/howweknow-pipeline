@@ -1,0 +1,70 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "y-guntur",
+   "query": "Guntur",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-kb",
+   "query": "Kirchhoff Bunsen",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-lockyer",
+   "query": "Norman Lockyer",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-sodiumlamp",
+   "query": "sodium lamp",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-russell",
+   "query": "Henry Norris Russell",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-plate",
+   "query": "glass plate negative stars",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-platestacks",
+   "query": "Harvard plate stacks",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "y-spectrograph",
+   "query": "stellar spectrum",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  }
+ ]
+}
