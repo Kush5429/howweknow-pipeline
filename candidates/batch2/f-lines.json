@@ -1,0 +1,40 @@
+{
+  "query": "Fraunhofer lines solar spectrum",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.png",
+      "source": "openverse",
+      "source_id": "117cb5eb-b39e-47da-82be-3985e956f481",
+      "title": "File:Spectrum of blue sky.png",
+      "creator": "Remember the dot at English Wikipedia",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=27479792",
+      "preview_url": "https://api.openverse.org/v1/images/117cb5eb-b39e-47da-82be-3985e956f481/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Spectrum_of_blue_sky.png",
+      "width": 2501,
+      "height": 1596,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "9ecdc484-0880-451a-81dc-ca6ff156e702",
+      "title": "File:SpectreSolaireGradue DVD.jpg",
+      "creator": "Xofc",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=14689004",
+      "preview_url": "https://api.openverse.org/v1/images/9ecdc484-0880-451a-81dc-ca6ff156e702/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/3/38/SpectreSolaireGradue_DVD.jpg",
+      "width": 1278,
+      "height": 268,
+      "download_ping": ""
+    }
+  ]
+}

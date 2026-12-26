@@ -1,0 +1,40 @@
+{
+  "query": "Robert Bunsen",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "71e2b0ab-0bc2-4bd0-bf5f-1090875122fd",
+      "title": "ROBERT BUNSEN 1811-1899",
+      "creator": "jasonwoodhead23",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/80365963@N00/50442879511",
+      "preview_url": "https://api.openverse.org/v1/images/71e2b0ab-0bc2-4bd0-bf5f-1090875122fd/thumb/",
+      "full_url": "https://live.staticflickr.com/65535/50442879511_8c667fd468_b.jpg",
+      "width": 707,
+      "height": 1024,
+      "download_ping": ""
+    },
+    {
+      "n": 5,
+      "preview": "05.jpg",
+      "source": "openverse",
+      "source_id": "e85031d8-dad0-45fd-ad42-006400f72bcf",
+      "title": "Robert Bunsen (1856) Rudolf Hoffmann",
+      "creator": "unknown",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page_url": "https://www.rawpixel.com/image/11608030/image-paper-art-man",
+      "preview_url": "https://api.openverse.org/v1/images/e85031d8-dad0-45fd-ad42-006400f72bcf/thumb/",
+      "full_url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDIzLTA2L3dpZW53X185ODQtaW1hZ2UuanBn.jpg",
+      "width": 3500,
+      "height": 5067,
+      "download_ping": ""
+    }
+  ]
+}

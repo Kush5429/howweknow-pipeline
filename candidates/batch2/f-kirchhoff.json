@@ -1,0 +1,23 @@
+{
+  "query": "Gustav Kirchhoff",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 8,
+      "preview": "08.jpg",
+      "source": "openverse",
+      "source_id": "4b150f9e-d397-41bc-9a92-e16759afe69f",
+      "title": "1. VLN Race 2012",
+      "creator": "Neuwieser",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/65972318@N00/7035591431",
+      "preview_url": "https://api.openverse.org/v1/images/4b150f9e-d397-41bc-9a92-e16759afe69f/thumb/",
+      "full_url": "https://live.staticflickr.com/7136/7035591431_11e07ba85c_b.jpg",
+      "width": 1024,
+      "height": 682,
+      "download_ping": ""
+    }
+  ]
+}
