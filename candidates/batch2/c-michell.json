@@ -1,0 +1,57 @@
+{
+  "query": "John Michell astronomer",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:The Gorsedd of Bards of Caer Abiri, first ceremony, September 1993.jpg",
+      "title": "The Gorsedd of Bards of Caer Abiri, first ceremony, September 1993.jpg",
+      "creator": "Philip Shallcrass",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:The_Gorsedd_of_Bards_of_Caer_Abiri,_first_ceremony,_September_1993.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/The_Gorsedd_of_Bards_of_Caer_Abiri%2C_first_ceremony%2C_September_1993.jpg/500px-The_Gorsedd_of_Bards_of_Caer_Abiri%2C_first_ceremony%2C_September_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/The_Gorsedd_of_Bards_of_Caer_Abiri%2C_first_ceremony%2C_September_1993.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1025,
+      "height": 861,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "52897dd9-d08a-4db0-9375-4476232121d6",
+      "title": "Revd John Michell, Thornhill, Dewsbury",
+      "creator": "OpenPlaques",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/39377065@N08/6950323601",
+      "preview_url": "https://api.openverse.org/v1/images/52897dd9-d08a-4db0-9375-4476232121d6/thumb/",
+      "full_url": "https://live.staticflickr.com/7063/6950323601_6d96413745.jpg",
+      "width": 374,
+      "height": 500,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "426f1a8c-169f-4688-881a-14d0e4cea0de",
+      "title": "The Gorsedd of Bards of Caer Abiri, first ceremony, September 1993",
+      "creator": "Philip Shallcrass",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=99415508",
+      "preview_url": "https://api.openverse.org/v1/images/426f1a8c-169f-4688-881a-14d0e4cea0de/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/7/72/The_Gorsedd_of_Bards_of_Caer_Abiri%2C_first_ceremony%2C_September_1993.jpg",
+      "width": 1025,
+      "height": 861,
+      "download_ping": ""
+    }
+  ]
+}
