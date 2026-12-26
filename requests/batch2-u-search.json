@@ -1,0 +1,66 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "u-hubble",
+   "query": "Edwin Hubble telescope",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "u-hooker",
+   "query": "Hooker telescope Mount Wilson",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "u-andromeda",
+   "query": "Andromeda Galaxy",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "u-var",
+   "query": "Hubble VAR plate Andromeda",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "u-mtwilson",
+   "query": "Mount Wilson Observatory dome",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "u-v1",
+   "query": "Hubble V1 variable star Andromeda",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  }
+ ]
+}
