@@ -1,0 +1,24 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "w-penzias",
+   "query": "Arno Penzias",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 6
+  },
+  {
+   "id": "w-wilson",
+   "query": "Robert Woodrow Wilson",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 6
+  }
+ ]
+}
