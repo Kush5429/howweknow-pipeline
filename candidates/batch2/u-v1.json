@@ -1,0 +1,57 @@
+{
+  "query": "Hubble V1 variable star Andromeda",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "59b848e4-4a67-4e0e-b258-b2fb977b898b",
+      "title": "Messier 31 in Andromeda",
+      "creator": "kees scherer",
+      "licence": "pdm",
+      "licence_label": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page_url": "https://www.flickr.com/photos/50769593@N00/30243178338",
+      "preview_url": "https://api.openverse.org/v1/images/59b848e4-4a67-4e0e-b258-b2fb977b898b/thumb/",
+      "full_url": "https://live.staticflickr.com/1893/30243178338_d845c06706_b.jpg",
+      "width": 1024,
+      "height": 347,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "e4eff9d2-f8dc-475b-95bc-fa613ba71cff",
+      "title": "Snapshot of the Star that Changed the Universe",
+      "creator": "NASA Goddard Photo and Video",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/24662369@N07/5751899256",
+      "preview_url": "https://api.openverse.org/v1/images/e4eff9d2-f8dc-475b-95bc-fa613ba71cff/thumb/",
+      "full_url": "https://live.staticflickr.com/2167/5751899256_3d76653758_b.jpg",
+      "width": 1024,
+      "height": 819,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "128e44ec-2690-46e5-aaf3-235f7a94a016",
+      "title": "Hubble views the star that changed the Universe (opo1115a)",
+      "creator": "NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=192665433",
+      "preview_url": "https://api.openverse.org/v1/images/128e44ec-2690-46e5-aaf3-235f7a94a016/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Hubble_views_the_star_that_changed_the_Universe_%28opo1115a%29.jpg",
+      "width": 3000,
+      "height": 2400,
+      "download_ping": ""
+    }
+  ]
+}

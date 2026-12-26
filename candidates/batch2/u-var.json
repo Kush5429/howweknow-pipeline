@@ -1,0 +1,40 @@
+{
+  "query": "Hubble VAR plate Andromeda",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "e4eff9d2-f8dc-475b-95bc-fa613ba71cff",
+      "title": "Snapshot of the Star that Changed the Universe",
+      "creator": "NASA Goddard Photo and Video",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/24662369@N07/5751899256",
+      "preview_url": "https://api.openverse.org/v1/images/e4eff9d2-f8dc-475b-95bc-fa613ba71cff/thumb/",
+      "full_url": "https://live.staticflickr.com/2167/5751899256_3d76653758_b.jpg",
+      "width": 1024,
+      "height": 819,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "b57b0c73-e497-4ffc-9879-fcaef0d6a631",
+      "title": "Snapshots of the star that changed the Universe (opo1115d)",
+      "creator": "Illustration Credit: NASA, ESA and Z. Levay (STScI). Credit: NASA, ESA and the Hubble Heritage Team (STScI/AURA)",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=192665453",
+      "preview_url": "https://api.openverse.org/v1/images/b57b0c73-e497-4ffc-9879-fcaef0d6a631/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Snapshots_of_the_star_that_changed_the_Universe_%28opo1115d%29.jpg",
+      "width": 3000,
+      "height": 2400,
+      "download_ping": ""
+    }
+  ]
+}
