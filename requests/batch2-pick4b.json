@@ -1,0 +1,42 @@
+{
+ "slug": "batch2-pick4b",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "h-balloons2",
+   "search": "h-balloons",
+   "n": 5
+  },
+  {
+   "shot": "p-obs",
+   "search": "p-harvard-obs",
+   "n": 1
+  },
+  {
+   "shot": "l-plot",
+   "search": "l-plot",
+   "n": 3
+  },
+  {
+   "shot": "l-obs-clouds",
+   "search": "l-southern-sky",
+   "n": 6
+  },
+  {
+   "shot": "u-hooker",
+   "search": "u-hooker",
+   "n": 1
+  },
+  {
+   "shot": "u-hubble2",
+   "search": "u-hubble",
+   "n": 1
+  },
+  {
+   "shot": "u-var",
+   "search": "u-var",
+   "n": 2
+  }
+ ]
+}
