@@ -1,0 +1,42 @@
+{
+ "slug": "batch2-pick4a",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "c-diagram",
+   "search": "c-balance",
+   "n": 5
+  },
+  {
+   "shot": "p-computers",
+   "search": "p-computers",
+   "n": 1
+  },
+  {
+   "shot": "p-obs2",
+   "search": "p-harvard-obs",
+   "n": 4
+  },
+  {
+   "shot": "l-clouds",
+   "search": "l-southern-sky",
+   "n": 3
+  },
+  {
+   "shot": "u-andro-ir",
+   "search": "u-andromeda",
+   "n": 6
+  },
+  {
+   "shot": "u-hubble",
+   "search": "u-hubble",
+   "n": 3
+  },
+  {
+   "shot": "u-v1",
+   "search": "u-v1",
+   "n": 3
+  }
+ ]
+}
