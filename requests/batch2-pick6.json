@@ -1,0 +1,37 @@
+{
+ "slug": "batch2-pick6",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "c-diagram",
+   "search": "c-balance",
+   "n": 5
+  },
+  {
+   "shot": "l-obs-clouds",
+   "search": "l-southern-sky",
+   "n": 6
+  },
+  {
+   "shot": "u-hubble2",
+   "search": "u-hubble",
+   "n": 1
+  },
+  {
+   "shot": "u-v1",
+   "search": "u-v1",
+   "n": 3
+  },
+  {
+   "shot": "u-var",
+   "search": "u-var",
+   "n": 2
+  },
+  {
+   "shot": "y-kirchhoff",
+   "search": "y-kirchhoff",
+   "n": 1
+  }
+ ]
+}
