@@ -1,0 +1,42 @@
+{
+ "slug": "batch2-pick4c",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "p-payne",
+   "search": "p-payne",
+   "n": 2
+  },
+  {
+   "shot": "p-office2",
+   "search": "p-harvard-obs",
+   "n": 3
+  },
+  {
+   "shot": "l-plot2",
+   "search": "l-plot",
+   "n": 2
+  },
+  {
+   "shot": "u-andro",
+   "search": "u-andromeda",
+   "n": 1
+  },
+  {
+   "shot": "u-hooker2",
+   "search": "u-hooker",
+   "n": 7
+  },
+  {
+   "shot": "u-postcard",
+   "search": "u-mtwilson",
+   "n": 1
+  },
+  {
+   "shot": "y-kirchhoff",
+   "search": "y-kirchhoff",
+   "n": 1
+  }
+ ]
+}
