@@ -1,0 +1,107 @@
+{
+ "slug": "batch2-pick2",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "x-deepfield",
+   "search": "x-deepfield",
+   "n": 7
+  },
+  {
+   "shot": "x-lemaitre",
+   "search": "x-lemaitre",
+   "n": 6
+  },
+  {
+   "shot": "x-lowell",
+   "search": "x-lowell",
+   "n": 5
+  },
+  {
+   "shot": "x-shapley",
+   "search": "x-shapley",
+   "n": 6
+  },
+  {
+   "shot": "x-starfield",
+   "search": "x-starfield",
+   "n": 3
+  },
+  {
+   "shot": "x-milkyway",
+   "search": "x-milkyway",
+   "n": 3
+  },
+  {
+   "shot": "x-milkyway2",
+   "search": "x-milkyway",
+   "n": 8
+  },
+  {
+   "shot": "x-newton",
+   "search": "x-newton",
+   "n": 1
+  },
+  {
+   "shot": "x-newton-notes",
+   "search": "x-newton",
+   "n": 2
+  },
+  {
+   "shot": "x-slipher",
+   "search": "x-slipher",
+   "n": 1
+  },
+  {
+   "shot": "y-flametest",
+   "search": "y-bunsenburner",
+   "n": 1
+  },
+  {
+   "shot": "y-flame",
+   "search": "y-bunsenburner",
+   "n": 4
+  },
+  {
+   "shot": "c-cav",
+   "search": "y-cav-alexander",
+   "n": 6
+  },
+  {
+   "shot": "y-fspectrum",
+   "search": "y-fspectrum",
+   "n": 1
+  },
+  {
+   "shot": "y-kb",
+   "search": "y-kb",
+   "n": 1
+  },
+  {
+   "shot": "y-duboscq",
+   "search": "y-kb",
+   "n": 7
+  },
+  {
+   "shot": "y-sodiumlamp",
+   "search": "y-sodiumlamp",
+   "n": 7
+  },
+  {
+   "shot": "y-kirchhoff",
+   "search": "y-kirchhoff",
+   "n": 1
+  },
+  {
+   "shot": "y-earth",
+   "search": "y-bluemarble",
+   "n": 2
+  },
+  {
+   "shot": "y-water",
+   "search": "y-water",
+   "n": 1
+  }
+ ]
+}
