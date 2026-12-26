@@ -1,0 +1,47 @@
+{
+ "slug": "batch2-pick3",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "l-smc",
+   "search": "l-smc",
+   "n": 4
+  },
+  {
+   "shot": "l-smc2",
+   "search": "l-smc",
+   "n": 1
+  },
+  {
+   "shot": "l-lmc",
+   "search": "l-lmc",
+   "n": 2
+  },
+  {
+   "shot": "l-rs",
+   "search": "l-cepheid",
+   "n": 6
+  },
+  {
+   "shot": "l-smc-ir",
+   "search": "l-smc",
+   "n": 8
+  },
+  {
+   "shot": "u-andro-pdm",
+   "search": "u-andromeda",
+   "n": 11
+  },
+  {
+   "shot": "u-dome",
+   "search": "u-mtwilson",
+   "n": 11
+  },
+  {
+   "shot": "y-flametests",
+   "search": "y-flametest",
+   "n": 8
+  }
+ ]
+}
