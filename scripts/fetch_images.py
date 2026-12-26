@@ -66,9 +66,8 @@ class Candidate:
 
 # ---------------------------------------------------------------- http
 
-def _request(url: str, headers: dict[str, str] | None = None, limit: int = MAX_BYTES) -> bytes:
+def _request(url: str, headers: dict[str, str] | None = None, limit: int = MAX_BYTES, attempts: int = 5) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, **(headers or {})})
-    attempts = 5
     for attempt in range(attempts):
         if "upload.wikimedia.org" in url:
             time.sleep(WIKIMEDIA_GAP)  # Wikimedia rate-limits fast bulk downloads
@@ -311,7 +310,8 @@ def run_search(slug: str, request: dict) -> int:
                 if not url:
                     continue
                 try:
-                    data = _request(url, limit=cap * 1024 * 1024)
+                    # one try per preview: retries with back-off made a 60-search request outrun the job's 40 minutes
+                    data = _request(url, limit=cap * 1024 * 1024, attempts=1)
                     ext = _ext_for(url, data)
                     break
                 except FetchError as err:
