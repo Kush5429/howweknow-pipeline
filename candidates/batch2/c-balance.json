@@ -1,0 +1,57 @@
+{
+  "query": "Cavendish torsion balance",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "184d7c39-6ade-48ed-880d-fd6419cc49fa",
+      "title": "Drawing of Cavendish's torsion balance apparatus to measure the force of gravity between masses",
+      "creator": "Historystack",
+      "licence": "pdm",
+      "licence_label": "PDM",
+      "licence_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "page_url": "https://www.flickr.com/photos/125683438@N07/18743593148",
+      "preview_url": "https://api.openverse.org/v1/images/184d7c39-6ade-48ed-880d-fd6419cc49fa/thumb/",
+      "full_url": "https://live.staticflickr.com/336/18743593148_71a221b1f7.jpg",
+      "width": 500,
+      "height": 375,
+      "download_ping": ""
+    },
+    {
+      "n": 5,
+      "preview": "05.png",
+      "source": "openverse",
+      "source_id": "5b16e972-7114-4a03-b27d-0673099d3753",
+      "title": "Cavendish Torsion Balance Diagram de 02",
+      "creator": "Mrmw",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=102742145",
+      "preview_url": "https://api.openverse.org/v1/images/5b16e972-7114-4a03-b27d-0673099d3753/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Cavendish_Torsion_Balance_Diagram_de_02.svg",
+      "width": 500,
+      "height": 550,
+      "download_ping": ""
+    },
+    {
+      "n": 8,
+      "preview": "08.jpg",
+      "source": "openverse",
+      "source_id": "961477a3-dbcd-4330-bf3b-f50dfdddb284",
+      "title": "The Cavendish Experiment (2/2)- A quest to find G that let us 'weigh the earth.'",
+      "creator": "tdowd1982",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/128669234@N08/22330986913",
+      "preview_url": "https://api.openverse.org/v1/images/961477a3-dbcd-4330-bf3b-f50dfdddb284/thumb/",
+      "full_url": "https://live.staticflickr.com/670/22330986913_f09930c898_b.jpg",
+      "width": 1024,
+      "height": 665,
+      "download_ping": ""
+    }
+  ]
+}
