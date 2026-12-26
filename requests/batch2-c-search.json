@@ -1,0 +1,26 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "c-michell",
+   "query": "John Michell astronomer",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "c-clapham",
+   "query": "Clapham Common",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  }
+ ]
+}
