@@ -1,0 +1,18 @@
+{"slug": "batch2", "mode": "search", "searches": [
+ {"id": "y-cav-alexander", "query": "Henry Cavendish William Alexander sketch", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-leadballs", "query": "lead sphere weight", "sources": ["openverse"], "limit": 8},
+ {"id": "y-bluemarble", "query": "Blue Marble Earth NASA", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-water", "query": "glass of water", "sources": ["openverse"], "limit": 8},
+ {"id": "y-kirchhoff", "query": "Gustav Robert Kirchhoff portrait", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-kb", "query": "Kirchhoff Bunsen Roscoe", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-fspectrum", "query": "Fraunhofer solar spectrum 1814 drawing", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-flametest", "query": "flame test colors", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-bunsenburner", "query": "Bunsen burner flame", "sources": ["openverse"], "limit": 8},
+ {"id": "y-sodiumlamp", "query": "sodium vapor lamp", "sources": ["openverse"], "limit": 8},
+ {"id": "y-lockyer", "query": "Joseph Norman Lockyer", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-guntur", "query": "Guntur city", "sources": ["openverse"], "limit": 8},
+ {"id": "y-russell", "query": "Henry Norris Russell astronomer", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-plate", "query": "astronomical glass plate negative", "sources": ["wikimedia", "openverse"], "limit": 8},
+ {"id": "y-platestacks", "query": "Harvard plate stacks", "sources": ["openverse"], "limit": 8},
+ {"id": "y-spectrograph", "query": "objective prism spectra stars plate", "sources": ["wikimedia", "openverse"], "limit": 8}
+]}
