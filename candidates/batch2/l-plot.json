@@ -1,0 +1,57 @@
+{
+  "query": "Leavitt period luminosity 1912",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.png",
+      "source": "wikimedia",
+      "source_id": "File:HSLeavittHSCr13Fig1 1912.png",
+      "title": "HSLeavittHSCr13Fig1 1912.png",
+      "creator": "Henrietta Swan Leavitt, Edward Charles Pickering",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:HSLeavittHSCr13Fig1_1912.png",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/HSLeavittHSCr13Fig1_1912.png/500px-HSLeavittHSCr13Fig1_1912.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/HSLeavittHSCr13Fig1_1912.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1730,
+      "height": 1572,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.png",
+      "source": "wikimedia",
+      "source_id": "File:HSLeavittHSCr13Fig2 1912.png",
+      "title": "HSLeavittHSCr13Fig2 1912.png",
+      "creator": "Henrietta Swan Leavitt, Edward Charles Pickering",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:HSLeavittHSCr13Fig2_1912.png",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/HSLeavittHSCr13Fig2_1912.png/500px-HSLeavittHSCr13Fig2_1912.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/HSLeavittHSCr13Fig2_1912.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1509,
+      "height": 1566,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "wikimedia",
+      "source_id": "File:HSLeavittHSCr13Fig2 1912.jpg",
+      "title": "HSLeavittHSCr13Fig2 1912.jpg",
+      "creator": "Leavitt, Henrietta S; Pickering, Edward C",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:HSLeavittHSCr13Fig2_1912.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/HSLeavittHSCr13Fig2_1912.jpg/500px-HSLeavittHSCr13Fig2_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/HSLeavittHSCr13Fig2_1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 725,
+      "height": 767,
+      "download_ping": ""
+    }
+  ]
+}
