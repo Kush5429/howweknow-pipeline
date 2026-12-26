@@ -1,0 +1,96 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "f-lines",
+   "query": "Fraunhofer lines solar spectrum",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-portrait",
+   "query": "Joseph von Fraunhofer",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-wimmer",
+   "query": "Fraunhofer spectroscope painting",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-prism",
+   "query": "glass prism rainbow light",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-bunsen",
+   "query": "Robert Bunsen",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-kirchhoff",
+   "query": "Gustav Kirchhoff",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-sodium",
+   "query": "sodium flame test yellow",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-sun",
+   "query": "Sun SDO NASA",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "f-emission",
+   "query": "emission spectrum hydrogen lines",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  }
+ ]
+}
