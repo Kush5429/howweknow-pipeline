@@ -1,0 +1,57 @@
+{
+  "query": "CMB map",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "f9b6639f-9414-4c55-b1c2-475c38e15627",
+      "title": "The CMB Cold Spot",
+      "creator": "NASA Universe",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/50306086@N07/9405058754",
+      "preview_url": "https://api.openverse.org/v1/images/f9b6639f-9414-4c55-b1c2-475c38e15627/thumb/",
+      "full_url": "https://live.staticflickr.com/3751/9405058754_c33381d9ba_b.jpg",
+      "width": 1024,
+      "height": 512,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "418f182d-abe2-4405-aeb8-08a8b564b1b7",
+      "title": "Cosmic Microwave Background (CMB)",
+      "creator": "ESA and the Planck Collaboration",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=130789180",
+      "preview_url": "https://api.openverse.org/v1/images/418f182d-abe2-4405-aeb8-08a8b564b1b7/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Cosmic_Microwave_Background_%28CMB%29.jpeg",
+      "width": 2649,
+      "height": 1325,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.png",
+      "source": "openverse",
+      "source_id": "c2a28d3a-3c0c-4117-a6b3-d30b157243c9",
+      "title": "Axis od evil",
+      "creator": "ESA-Planck collaboration",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=91232198",
+      "preview_url": "https://api.openverse.org/v1/images/c2a28d3a-3c0c-4117-a6b3-d30b157243c9/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Axis_od_evil.png",
+      "width": 633,
+      "height": 326,
+      "download_ping": ""
+    }
+  ]
+}

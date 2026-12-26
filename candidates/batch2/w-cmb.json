@@ -1,5 +1,57 @@
 {
-  "query": "cosmic microwave background",
+  "query": "WMAP cosmic microwave background",
   "orientation": "any",
-  "candidates": []
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "f9b6639f-9414-4c55-b1c2-475c38e15627",
+      "title": "The CMB Cold Spot",
+      "creator": "NASA Universe",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/50306086@N07/9405058754",
+      "preview_url": "https://api.openverse.org/v1/images/f9b6639f-9414-4c55-b1c2-475c38e15627/thumb/",
+      "full_url": "https://live.staticflickr.com/3751/9405058754_c33381d9ba_b.jpg",
+      "width": 1024,
+      "height": 512,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.png",
+      "source": "openverse",
+      "source_id": "b1b2f8f6-7863-48d1-811d-fc7294719455",
+      "title": "Giant void",
+      "creator": "Pablo Carlos Budassi",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/94437715",
+      "preview_url": "https://api.openverse.org/v1/images/b1b2f8f6-7863-48d1-811d-fc7294719455/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Giant_void.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1360,
+      "height": 1372,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "5cfb2c71-f3d2-401b-abed-6d7177acbdbc",
+      "title": "Bridge diagram showing different measurements of the Hubble constant (bridge-info CORRECTED4)",
+      "creator": "NOIRLab/NSF/AURA/J. da Silva",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=134494281",
+      "preview_url": "https://api.openverse.org/v1/images/5cfb2c71-f3d2-401b-abed-6d7177acbdbc/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bridge_diagram_showing_different_measurements_of_the_Hubble_constant_%28bridge-info_CORRECTED4%29.jpg",
+      "width": 2880,
+      "height": 2880,
+      "download_ping": ""
+    }
+  ]
 }
