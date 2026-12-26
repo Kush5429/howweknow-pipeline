@@ -1,0 +1,24 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "w-cmb",
+   "query": "WMAP cosmic microwave background",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 6
+  },
+  {
+   "id": "w-planck",
+   "query": "CMB map",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 6
+  }
+ ]
+}
