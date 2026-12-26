@@ -1,0 +1,66 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "p-payne",
+   "query": "Cecilia Payne-Gaposchkin",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "p-harvard-obs",
+   "query": "Harvard College Observatory",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "p-plates",
+   "query": "Harvard plate stacks glass plates",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "p-computers",
+   "query": "Harvard computers women astronomers",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "p-russell",
+   "query": "Henry Norris Russell",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "p-spectra",
+   "query": "stellar spectra photographic plate",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  }
+ ]
+}
