@@ -1,5 +1,57 @@
 {
   "query": "Bell Labs Holmdel",
   "orientation": "any",
-  "candidates": []
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "c5d40b1e-133a-4e86-91c6-e5fa4869150b",
+      "title": "Bell Labs Holmdel, The Oval",
+      "creator": "Simply Curious",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/40775748@N00/490523884",
+      "preview_url": "https://api.openverse.org/v1/images/c5d40b1e-133a-4e86-91c6-e5fa4869150b/thumb/",
+      "full_url": "https://live.staticflickr.com/193/490523884_175d4e2eb2_b.jpg",
+      "width": 1024,
+      "height": 681,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "7318f8e4-3ac3-4ec8-a0e4-0f0f09d1a09d",
+      "title": "Bell Labs Holmdel",
+      "creator": "derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Oval2.png: *derivative work: MBisanz talk Bell_Labs_Holmdel,_The_Oval.jpg: Lee Beaumont",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=5005712",
+      "preview_url": "https://api.openverse.org/v1/images/7318f8e4-3ac3-4ec8-a0e4-0f0f09d1a09d/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Bell_Labs_Holmdel.jpg",
+      "width": 3008,
+      "height": 2000,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "ce8dd377-2db7-43fe-b9de-f1d77980dd62",
+      "title": "Bell Labs Holmdel, NJ",
+      "creator": "Lawrence Aberle",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=24831282",
+      "preview_url": "https://api.openverse.org/v1/images/ce8dd377-2db7-43fe-b9de-f1d77980dd62/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Bell_Labs_Holmdel%2C_NJ.jpg",
+      "width": 4592,
+      "height": 3056,
+      "download_ping": ""
+    }
+  ]
 }
