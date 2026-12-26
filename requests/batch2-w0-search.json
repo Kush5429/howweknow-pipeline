@@ -1,0 +1,24 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "w-horn",
+   "query": "Holmdel horn antenna NASA",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 6
+  },
+  {
+   "id": "w-horn2",
+   "query": "horn antenna Holmdel New Jersey",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 6
+  }
+ ]
+}
