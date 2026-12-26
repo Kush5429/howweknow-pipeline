@@ -1,0 +1,78 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "w-belllabs",
+   "query": "Bell Labs Holmdel",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "w-cmb",
+   "query": "cosmic microwave background",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "w-dicke",
+   "query": "Robert H. Dicke",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "w-horn",
+   "query": "Holmdel Horn Antenna",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "w-penzias",
+   "query": "Penzias Wilson horn antenna",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "w-pigeon",
+   "query": "pigeon",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "w-static",
+   "query": "tv static",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "x-comte",
+   "query": "Auguste Comte portrait",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  },
+  {
+   "id": "x-curtis",
+   "query": "Heber Doust Curtis",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 8
+  }
+ ]
+}
