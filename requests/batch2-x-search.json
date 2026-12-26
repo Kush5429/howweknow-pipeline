@@ -1,0 +1,106 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "x-newton",
+   "query": "Isaac Newton prism experiment",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-comte",
+   "query": "Auguste Comte",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-milkyway",
+   "query": "Milky Way night sky",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-shapley",
+   "query": "Harlow Shapley",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-curtis",
+   "query": "Heber Curtis",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-slipher",
+   "query": "Vesto Slipher",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-lemaitre",
+   "query": "Georges Lemaitre",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-lowell",
+   "query": "Lowell Observatory Flagstaff",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-deepfield",
+   "query": "Hubble Ultra Deep Field",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  },
+  {
+   "id": "x-starfield",
+   "query": "star cluster Hubble",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 8,
+   "orientation": "any"
+  }
+ ]
+}
