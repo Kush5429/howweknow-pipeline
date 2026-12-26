@@ -1,0 +1,40 @@
+{
+  "query": "Henry Norris Russell",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "fc3e72d1-9c84-4842-a452-e1c3fdf79181",
+      "title": "A few years ago. Snow in March.",
+      "creator": "JOHN K THORNE",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page_url": "https://www.flickr.com/photos/89918055@N05/52733517188",
+      "preview_url": "https://api.openverse.org/v1/images/fc3e72d1-9c84-4842-a452-e1c3fdf79181/thumb/",
+      "full_url": "https://live.staticflickr.com/65535/52733517188_d8e502de2e_b.jpg",
+      "width": 1024,
+      "height": 768,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "96bf5ed8-c7c3-4869-9d2a-7350cf6c6068",
+      "title": "HARLOW SHAPLEY",
+      "creator": "tonynetone",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/26208889@N05/44542890215",
+      "preview_url": "https://api.openverse.org/v1/images/96bf5ed8-c7c3-4869-9d2a-7350cf6c6068/thumb/",
+      "full_url": "https://live.staticflickr.com/1901/44542890215_db934903d8_b.jpg",
+      "width": 1024,
+      "height": 388,
+      "download_ping": ""
+    }
+  ]
+}

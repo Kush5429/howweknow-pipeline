@@ -1,0 +1,23 @@
+{
+  "query": "Harvard computers women astronomers",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Astronomer Edward Charles Pickering's Harvard computers.jpg",
+      "title": "Astronomer Edward Charles Pickering's Harvard computers.jpg",
+      "creator": "Harvard College Observatory",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg/500px-Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Astronomer_Edward_Charles_Pickering%27s_Harvard_computers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1502,
+      "download_ping": ""
+    }
+  ]
+}
