@@ -1,0 +1,23 @@
+{
+  "query": "Auguste Comte",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 6,
+      "preview": "06.jpg",
+      "source": "openverse",
+      "source_id": "77974080-a03a-411a-8da9-92960fe273e9",
+      "title": "Gare du Luxembourg acces rue Auguste-Comte",
+      "creator": "Geralix",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=22446934",
+      "preview_url": "https://api.openverse.org/v1/images/77974080-a03a-411a-8da9-92960fe273e9/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gare_du_Luxembourg_acces_rue_Auguste-Comte.jpg",
+      "width": 2560,
+      "height": 1920,
+      "download_ping": ""
+    }
+  ]
+}
