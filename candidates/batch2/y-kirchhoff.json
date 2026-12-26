@@ -1,0 +1,23 @@
+{
+  "query": "Gustav Robert Kirchhoff portrait",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "51c3cfa8-5f88-4bc5-bdb8-10fa87700660",
+      "title": "<div class='fn'> Gustav Robert Kirchhoff. Wood engraving.</div>",
+      "creator": "unknown",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=36399842",
+      "preview_url": "https://api.openverse.org/v1/images/51c3cfa8-5f88-4bc5-bdb8-10fa87700660/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Gustav_Robert_Kirchhoff._Wood_engraving._Wellcome_V0003228.jpg",
+      "width": 2077,
+      "height": 3389,
+      "download_ping": ""
+    }
+  ]
+}
