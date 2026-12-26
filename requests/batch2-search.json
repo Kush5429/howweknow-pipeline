@@ -1,0 +1,606 @@
+{
+ "slug": "batch2",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "c-balance",
+   "query": "Cavendish torsion balance",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-portrait",
+   "query": "Henry Cavendish",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-apparatus",
+   "query": "Cavendish experiment apparatus",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-leadball",
+   "query": "lead shot balls",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-michell",
+   "query": "John Michell astronomer",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-clapham",
+   "query": "Clapham Common",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-lines",
+   "query": "Fraunhofer lines solar spectrum",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-portrait",
+   "query": "Joseph von Fraunhofer",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-wimmer",
+   "query": "Fraunhofer spectroscope painting",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-prism",
+   "query": "glass prism rainbow light",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-bunsen",
+   "query": "Robert Bunsen",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-kirchhoff",
+   "query": "Gustav Kirchhoff",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-sodium",
+   "query": "sodium flame test yellow",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-sun",
+   "query": "Sun SDO NASA",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "f-emission",
+   "query": "emission spectrum hydrogen lines",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-eclipse1868",
+   "query": "solar eclipse 1868",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-janssen",
+   "query": "Jules Janssen astronomer",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-lockyer",
+   "query": "Norman Lockyer",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-prominence",
+   "query": "solar prominence",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-ramsay",
+   "query": "William Ramsay chemist",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-tube",
+   "query": "helium discharge tube",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-balloons",
+   "query": "helium balloons",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-guntur",
+   "query": "Guntur Andhra Pradesh",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-spectroscope",
+   "query": "antique spectroscope",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "h-totality",
+   "query": "total solar eclipse corona",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-payne",
+   "query": "Cecilia Payne-Gaposchkin",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-harvard-obs",
+   "query": "Harvard College Observatory",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-plates",
+   "query": "Harvard plate stacks glass plates",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-computers",
+   "query": "Harvard computers women astronomers",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-russell",
+   "query": "Henry Norris Russell",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-spectra",
+   "query": "stellar spectra photographic plate",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "l-leavitt",
+   "query": "Henrietta Swan Leavitt",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "l-smc",
+   "query": "Small Magellanic Cloud",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "l-lmc",
+   "query": "Large Magellanic Cloud",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "l-cepheid",
+   "query": "RS Puppis Cepheid",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "l-plot",
+   "query": "Leavitt period luminosity 1912",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "l-southern-sky",
+   "query": "Magellanic Clouds night sky",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "u-hubble",
+   "query": "Edwin Hubble telescope",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "u-hooker",
+   "query": "Hooker telescope Mount Wilson",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "u-andromeda",
+   "query": "Andromeda Galaxy",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "u-var",
+   "query": "Hubble VAR plate Andromeda",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "u-mtwilson",
+   "query": "Mount Wilson Observatory dome",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "u-v1",
+   "query": "Hubble V1 variable star Andromeda",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "w-horn",
+   "query": "Holmdel Horn Antenna",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "w-penzias",
+   "query": "Arno Penzias Robert Wilson",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "w-cmb",
+   "query": "cosmic microwave background WMAP",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "w-dicke",
+   "query": "Robert Dicke physicist",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "w-static",
+   "query": "television static noise",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "w-pigeon",
+   "query": "pigeon",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "w-belllabs",
+   "query": "Bell Labs Holmdel",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-newton",
+   "query": "Isaac Newton prism experiment",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-comte",
+   "query": "Auguste Comte",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-milkyway",
+   "query": "Milky Way night sky",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-shapley",
+   "query": "Harlow Shapley",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-curtis",
+   "query": "Heber Curtis",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-slipher",
+   "query": "Vesto Slipher",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-lemaitre",
+   "query": "Georges Lemaitre",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-lowell",
+   "query": "Lowell Observatory Flagstaff",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-deepfield",
+   "query": "Hubble Ultra Deep Field",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-starfield",
+   "query": "star cluster Hubble",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
