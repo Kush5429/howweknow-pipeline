@@ -1,0 +1,11 @@
+{
+  "slug": "batch2-gen",
+  "mode": "generate",
+  "generate": [
+    {"id": "cav-shed", "width": 1152, "height": 2048, "prompt": "Dim Georgian-era wooden shed interior in 1798 England, a large mahogany box on the floor housing a long wooden rod hanging from a thin wire, two large dull grey lead spheres beside it, a single shaft of daylight through a small window, a brass telescope poking through a hole in the wall, dust in the air, historical documentary photograph, 35mm, moody natural light."},
+    {"id": "cav-hands", "width": 1152, "height": 2048, "prompt": "Close-up of an 18th century gentleman's hands in lace cuffs adjusting a brass pulley rope beside a mahogany cabinet, candle light, shallow depth of field, historical reenactment photography, 85mm, warm tones."},
+    {"id": "guntur-camp", "width": 1152, "height": 2048, "prompt": "1868 eclipse expedition camp in southern India, a 19th century brass telescope and wooden spectroscope on a tripod under a palm tree, canvas tent, darkened midday sky with the Sun fully eclipsed showing a glowing corona, historical documentary photograph, 24mm, dramatic light."},
+    {"id": "horn-pigeons", "width": 1152, "height": 2048, "prompt": "Inside a huge metal horn radio antenna, riveted aluminium walls narrowing into darkness, two grey pigeons perched on a ledge inside, 1960s, soft daylight from the wide opening, documentary photograph, 28mm."},
+    {"id": "plates-desk", "width": 1152, "height": 2048, "prompt": "1920s astronomy office desk at Harvard, stacks of glass photographic plates in paper sleeves, a magnifying loupe on a wooden viewing frame lit from below, handwritten notebook, warm lamp light, period photograph, 50mm, shallow depth of field."}
+  ]
+}
