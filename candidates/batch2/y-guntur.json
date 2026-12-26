@@ -1,5 +1,57 @@
 {
-  "query": "Guntur city",
+  "query": "Guntur",
   "orientation": "any",
-  "candidates": []
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "0e7b88d1-94cb-43f4-b458-6c563cefe311",
+      "title": "Chestnut in Guntur",
+      "creator": "Gpics at English Wikipedia",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=8914820",
+      "preview_url": "https://api.openverse.org/v1/images/0e7b88d1-94cb-43f4-b458-6c563cefe311/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Chestnut_in_Guntur.jpg",
+      "width": 2272,
+      "height": 1704,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "c443ce0a-085a-4d56-8715-7f07dc85692f",
+      "title": "Indian relief from Amaravati, Guntur. Preserved in Guimet Museum",
+      "creator": "No machine-readable author provided. World Imaging assumed (based on copyright claims).",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=336244",
+      "preview_url": "https://api.openverse.org/v1/images/c443ce0a-085a-4d56-8715-7f07dc85692f/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Indian_relief_from_Amaravati%2C_Guntur._Preserved_in_Guimet_Museum.jpg",
+      "width": 870,
+      "height": 1057,
+      "download_ping": ""
+    },
+    {
+      "n": 8,
+      "preview": "08.jpg",
+      "source": "openverse",
+      "source_id": "d3a91379-78dc-4e0c-be31-c00b169b94ef",
+      "title": "Amvar Chejerla Kapoteswara temple in guntur district",
+      "creator": "Adityamadhav83",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=22118890",
+      "preview_url": "https://api.openverse.org/v1/images/d3a91379-78dc-4e0c-be31-c00b169b94ef/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Amvar_Chejerla_Kapoteswara_temple_in_guntur_district.jpg",
+      "width": 600,
+      "height": 450,
+      "download_ping": ""
+    }
+  ]
 }

@@ -1,5 +1,74 @@
 {
-  "query": "sodium vapor lamp",
+  "query": "sodium lamp",
   "orientation": "any",
-  "candidates": []
+  "candidates": [
+    {
+      "n": 5,
+      "preview": "05.jpg",
+      "source": "openverse",
+      "source_id": "85eda15a-6737-4cc7-88a0-db7486af2f01",
+      "title": "Low pressure sodium lamp",
+      "creator": "gones",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/32703174@N00/1827718622",
+      "preview_url": "https://api.openverse.org/v1/images/85eda15a-6737-4cc7-88a0-db7486af2f01/thumb/",
+      "full_url": "https://live.staticflickr.com/2371/1827718622_a6cff0dc85_b.jpg",
+      "width": 1024,
+      "height": 768,
+      "download_ping": ""
+    },
+    {
+      "n": 6,
+      "preview": "06.jpg",
+      "source": "openverse",
+      "source_id": "36b33993-250c-4db0-be04-03099be0d311",
+      "title": "Low pressure sodium lamp",
+      "creator": "gones",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/32703174@N00/1826882955",
+      "preview_url": "https://api.openverse.org/v1/images/36b33993-250c-4db0-be04-03099be0d311/thumb/",
+      "full_url": "https://live.staticflickr.com/2290/1826882955_b09bfe682b_b.jpg",
+      "width": 768,
+      "height": 1024,
+      "download_ping": ""
+    },
+    {
+      "n": 7,
+      "preview": "07.jpg",
+      "source": "openverse",
+      "source_id": "6f38641a-ebc8-4258-860b-51095884d3c8",
+      "title": "Under the Low pressure sodium lamp",
+      "creator": "gones",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/32703174@N00/1814349884",
+      "preview_url": "https://api.openverse.org/v1/images/6f38641a-ebc8-4258-860b-51095884d3c8/thumb/",
+      "full_url": "https://live.staticflickr.com/2324/1814349884_3dea5bb5d1.jpg",
+      "width": 375,
+      "height": 500,
+      "download_ping": ""
+    },
+    {
+      "n": 8,
+      "preview": "08.jpg",
+      "source": "openverse",
+      "source_id": "191c1c69-4b7e-43a8-ae16-9163c0b6071f",
+      "title": "Low pressure sodium lamp",
+      "creator": "gones",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/32703174@N00/1827716814",
+      "preview_url": "https://api.openverse.org/v1/images/191c1c69-4b7e-43a8-ae16-9163c0b6071f/thumb/",
+      "full_url": "https://live.staticflickr.com/2381/1827716814_653fcd1b41_b.jpg",
+      "width": 1024,
+      "height": 766,
+      "download_ping": ""
+    }
+  ]
 }
