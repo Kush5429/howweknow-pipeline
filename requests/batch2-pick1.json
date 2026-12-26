@@ -1,0 +1,287 @@
+{
+ "slug": "batch2-pick1",
+ "mode": "fetch",
+ "candidates_slug": "batch2",
+ "fetch": [
+  {
+   "shot": "c-app-pd",
+   "search": "c-apparatus",
+   "n": 2
+  },
+  {
+   "shot": "c-app-sepia",
+   "search": "c-apparatus",
+   "n": 1
+  },
+  {
+   "shot": "c-plaque",
+   "search": "c-portrait",
+   "n": 10
+  },
+  {
+   "shot": "c-clapham",
+   "search": "c-clapham",
+   "n": 7
+  },
+  {
+   "shot": "c-diagram",
+   "search": "c-balance",
+   "n": 5
+  },
+  {
+   "shot": "f-portrait",
+   "search": "f-portrait",
+   "n": 1
+  },
+  {
+   "shot": "f-wimmer",
+   "search": "f-wimmer",
+   "n": 1
+  },
+  {
+   "shot": "f-strip",
+   "search": "f-lines",
+   "n": 2
+  },
+  {
+   "shot": "f-prism-floor",
+   "search": "f-prism",
+   "n": 8
+  },
+  {
+   "shot": "f-prism-rainbow",
+   "search": "f-prism",
+   "n": 5
+  },
+  {
+   "shot": "f-sun",
+   "search": "f-sun",
+   "n": 7
+  },
+  {
+   "shot": "f-sun2",
+   "search": "f-sun",
+   "n": 3
+  },
+  {
+   "shot": "f-bunsen",
+   "search": "f-bunsen",
+   "n": 2
+  },
+  {
+   "shot": "f-bunsen-cc0",
+   "search": "f-bunsen",
+   "n": 5
+  },
+  {
+   "shot": "h-janssen",
+   "search": "h-janssen",
+   "n": 3
+  },
+  {
+   "shot": "h-janssen-group",
+   "search": "h-janssen",
+   "n": 6
+  },
+  {
+   "shot": "h-prom",
+   "search": "h-prominence",
+   "n": 5
+  },
+  {
+   "shot": "h-prom2",
+   "search": "h-prominence",
+   "n": 2
+  },
+  {
+   "shot": "h-total",
+   "search": "h-totality",
+   "n": 7
+  },
+  {
+   "shot": "h-total2",
+   "search": "h-totality",
+   "n": 3
+  },
+  {
+   "shot": "h-scope-man",
+   "search": "h-spectroscope",
+   "n": 1
+  },
+  {
+   "shot": "h-scope",
+   "search": "h-spectroscope",
+   "n": 3
+  },
+  {
+   "shot": "h-ramsay",
+   "search": "h-ramsay",
+   "n": 6
+  },
+  {
+   "shot": "h-ramsay-plaque",
+   "search": "h-ramsay",
+   "n": 3
+  },
+  {
+   "shot": "h-tube",
+   "search": "h-tube",
+   "n": 1
+  },
+  {
+   "shot": "h-balloons",
+   "search": "h-balloons",
+   "n": 15
+  },
+  {
+   "shot": "h-balloons2",
+   "search": "h-balloons",
+   "n": 5
+  },
+  {
+   "shot": "p-payne",
+   "search": "p-payne",
+   "n": 2
+  },
+  {
+   "shot": "p-plaque",
+   "search": "p-payne",
+   "n": 4
+  },
+  {
+   "shot": "p-computers",
+   "search": "p-computers",
+   "n": 1
+  },
+  {
+   "shot": "p-obs",
+   "search": "p-harvard-obs",
+   "n": 1
+  },
+  {
+   "shot": "p-office",
+   "search": "p-harvard-obs",
+   "n": 2
+  },
+  {
+   "shot": "p-office2",
+   "search": "p-harvard-obs",
+   "n": 3
+  },
+  {
+   "shot": "p-obs2",
+   "search": "p-harvard-obs",
+   "n": 4
+  },
+  {
+   "shot": "p-women",
+   "search": "p-harvard-obs",
+   "n": 6
+  },
+  {
+   "shot": "l-leavitt",
+   "search": "l-leavitt",
+   "n": 1
+  },
+  {
+   "shot": "l-plot",
+   "search": "l-plot",
+   "n": 3
+  },
+  {
+   "shot": "l-plot2",
+   "search": "l-plot",
+   "n": 2
+  },
+  {
+   "shot": "l-smc",
+   "search": "l-smc",
+   "n": 4
+  },
+  {
+   "shot": "l-smc2",
+   "search": "l-smc",
+   "n": 1
+  },
+  {
+   "shot": "l-lmc",
+   "search": "l-lmc",
+   "n": 2
+  },
+  {
+   "shot": "l-rs",
+   "search": "l-cepheid",
+   "n": 6
+  },
+  {
+   "shot": "l-clouds",
+   "search": "l-southern-sky",
+   "n": 3
+  },
+  {
+   "shot": "l-obs-clouds",
+   "search": "l-southern-sky",
+   "n": 6
+  },
+  {
+   "shot": "l-smc-ir",
+   "search": "l-smc",
+   "n": 8
+  },
+  {
+   "shot": "u-andro",
+   "search": "u-andromeda",
+   "n": 1
+  },
+  {
+   "shot": "u-andro-pdm",
+   "search": "u-andromeda",
+   "n": 11
+  },
+  {
+   "shot": "u-andro-ir",
+   "search": "u-andromeda",
+   "n": 6
+  },
+  {
+   "shot": "u-hooker",
+   "search": "u-hooker",
+   "n": 1
+  },
+  {
+   "shot": "u-hooker2",
+   "search": "u-hooker",
+   "n": 7
+  },
+  {
+   "shot": "u-hubble",
+   "search": "u-hubble",
+   "n": 3
+  },
+  {
+   "shot": "u-hubble2",
+   "search": "u-hubble",
+   "n": 1
+  },
+  {
+   "shot": "u-postcard",
+   "search": "u-mtwilson",
+   "n": 1
+  },
+  {
+   "shot": "u-dome",
+   "search": "u-mtwilson",
+   "n": 11
+  },
+  {
+   "shot": "u-v1",
+   "search": "u-v1",
+   "n": 3
+  },
+  {
+   "shot": "u-var",
+   "search": "u-var",
+   "n": 2
+  }
+ ]
+}
