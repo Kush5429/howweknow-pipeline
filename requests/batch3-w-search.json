@@ -1,0 +1,267 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "r-portrait-w",
+   "query": "Ernest Rutherford",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "r-geiger-w",
+   "query": "Hans Geiger",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "r-apparatus-w",
+   "query": "Geiger Marsden experiment apparatus",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "r-zns-w",
+   "query": "zinc sulfide scintillation screen",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "t-cavlab-w",
+   "query": "Cavendish Laboratory Free School Lane",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "t-crookes-w",
+   "query": "Crookes tube",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "t-plum-w",
+   "query": "Plum pudding atom model",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "t-portrait-w",
+   "query": "Joseph John Thomson",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "e-1904-w",
+   "query": "Albert Einstein 1904",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "e-annalen-w",
+   "query": "Annalen der Physik 1905",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "e-young-w",
+   "query": "Einstein patent office Bern 1905",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "e-brownian-w",
+   "query": "Einstein Brownian motion 1905 paper",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "p-paths-w",
+   "query": "Perrin mouvement brownien",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "p-nobel-w",
+   "query": "Jean Baptiste Perrin",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "p-atomes-w",
+   "query": "Les Atomes Perrin 1913",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "c-portrait-w",
+   "query": "James Chadwick",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "c-apparatus-w",
+   "query": "Chadwick neutron chamber",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "c-cavlab-w",
+   "query": "Cavendish Laboratory 1930s",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "c-irene-w",
+   "query": "Ir\u00e8ne Joliot-Curie",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "c-frederic-w",
+   "query": "Fr\u00e9d\u00e9ric Joliot-Curie",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "a-muller-w",
+   "query": "Erwin Wilhelm M\u00fcller field ion",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "a-fim-w",
+   "query": "field ion microscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "a-psu-w",
+   "query": "Osmond Laboratory Penn State",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "a-dalton-symbols-w",
+   "query": "Dalton symbols of elements 1808",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "a-dalton-w",
+   "query": "John Dalton portrait",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "a-tungsten-w",
+   "query": "field ion microscopy tungsten tip",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "a-stm-w",
+   "query": "scanning tunneling microscope image atoms",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "n-millikan-w",
+   "query": "Millikan oil drop experiment",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  },
+  {
+   "id": "b-brownian-w",
+   "query": "Brownian motion microscope particles",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 12,
+   "orientation": "any"
+  }
+ ]
+}
