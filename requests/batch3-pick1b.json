@@ -1,0 +1,57 @@
+{
+ "slug": "batch3-pick1b",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "p-lab",
+   "search": "p-portrait",
+   "n": 2
+  },
+  {
+   "shot": "p-sorbonne",
+   "search": "p-sorbonne",
+   "n": 5
+  },
+  {
+   "shot": "r-plaque",
+   "search": "r-marsden",
+   "n": 2
+  },
+  {
+   "shot": "r-alpha",
+   "search": "n-cloud",
+   "n": 5
+  },
+  {
+   "shot": "c-frederic",
+   "search": "c-frederic",
+   "n": 1
+  },
+  {
+   "shot": "a-democritus",
+   "search": "a-democritus",
+   "n": 4
+  },
+  {
+   "shot": "a-dalton-statue",
+   "search": "a-dalton",
+   "n": 2
+  },
+  {
+   "shot": "a-stm",
+   "search": "a-stm",
+   "n": 2
+  },
+  {
+   "shot": "n-solvay27",
+   "search": "n-solvay",
+   "n": 1
+  },
+  {
+   "shot": "n-cloud7",
+   "search": "n-cloud",
+   "n": 7
+  }
+ ]
+}
