@@ -1,0 +1,23 @@
+{
+  "query": "Io moon Galileo spacecraft true color",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.png",
+      "source": "openverse",
+      "source_id": "4f0175d8-f425-4688-a845-af884d1ed35d",
+      "title": "Jupiter and the Galilean Satellites (True Color)",
+      "creator": "WhatADrag07",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=175775037",
+      "preview_url": "https://api.openverse.org/v1/images/4f0175d8-f425-4688-a845-af884d1ed35d/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Jupiter_and_the_Galilean_Satellites_%28True_Color%29.png",
+      "width": 500,
+      "height": 714,
+      "download_ping": ""
+    }
+  ]
+}

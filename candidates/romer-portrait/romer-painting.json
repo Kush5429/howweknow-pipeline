@@ -1,0 +1,23 @@
+{
+  "query": "Ole R\u00f8mer portrait",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "b43d76b3-6854-4344-8e31-30897c5a3a5d",
+      "title": "Astronomer Ole R\u00f8mer",
+      "creator": "unknown",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page_url": "https://www.rawpixel.com/image/8796841/astronomer-ole-romer",
+      "preview_url": "https://api.openverse.org/v1/images/b43d76b3-6854-4344-8e31-30897c5a3a5d/thumb/",
+      "full_url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvZmlsZXMvd2Vic2l0ZS8yMDIyLTExL3Nta2ttczUyMDEtaW1hZ2UuanBn.jpg",
+      "width": 1087,
+      "height": 1600,
+      "download_ping": ""
+    }
+  ]
+}
