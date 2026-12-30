@@ -1,0 +1,57 @@
+{
+  "query": "Thomson cathode ray tube",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "62ab38a9-28fd-42be-9099-8ecc2d47ac9a",
+      "title": "J J Thomsons cathode ray tube with magnet coils, 1897. (9663807404)",
+      "creator": "Science Museum London / Science and Society Picture Library",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=28024305",
+      "preview_url": "https://api.openverse.org/v1/images/62ab38a9-28fd-42be-9099-8ecc2d47ac9a/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/J_J_Thomsons_cathode_ray_tube_with_magnet_coils%2C_1897._%289663807404%29.jpg",
+      "width": 1250,
+      "height": 832,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "92c7d3be-075c-4eaa-89dc-2a1696ed7128",
+      "title": "JJThomsonGasDischargeTubeElectronCavendishLab2013-08-29-17-11-41",
+      "creator": "Rolf Kickuth",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=103442270",
+      "preview_url": "https://api.openverse.org/v1/images/92c7d3be-075c-4eaa-89dc-2a1696ed7128/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/JJThomsonGasDischargeTubeElectronCavendishLab2013-08-29-17-11-41.jpg",
+      "width": 3627,
+      "height": 2464,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "77f6a48d-bda6-4c09-9c43-c93af2aac256",
+      "title": "J. J. Thomson with his cathode-ray tube",
+      "creator": "pixel17.com",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/193673378@N02/51375595078",
+      "preview_url": "https://api.openverse.org/v1/images/77f6a48d-bda6-4c09-9c43-c93af2aac256/thumb/",
+      "full_url": "https://live.staticflickr.com/65535/51375595078_cca3f5d2fb_b.jpg",
+      "width": 1024,
+      "height": 576,
+      "download_ping": ""
+    }
+  ]
+}
