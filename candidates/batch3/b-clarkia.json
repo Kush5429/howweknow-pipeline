@@ -1,0 +1,57 @@
+{
+  "query": "Clarkia pulchella",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "48caa794-2b0c-4d87-929c-496218c75026",
+      "title": "Clarkia pulchella flower",
+      "creator": "This illustration was made by Citron You must credit this : Citron / CC-BY-SA-3.0",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=32571197",
+      "preview_url": "https://api.openverse.org/v1/images/48caa794-2b0c-4d87-929c-496218c75026/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Clarkia_pulchella_flower.jpg",
+      "width": 1100,
+      "height": 733,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "openverse",
+      "source_id": "2c1ab5cf-600a-468e-8a26-1820df1168e5",
+      "title": "\u514b\u62c9\u82b1\u5c6c Clarkia pulchella [\u502b\u6566\u690d\u7269\u5712 Kew Gardens, London]",
+      "creator": "\u963f\u6a4b\u82b1\u8b5c KHQ Flower Guide",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/52582306@N03/9200883394",
+      "preview_url": "https://api.openverse.org/v1/images/2c1ab5cf-600a-468e-8a26-1820df1168e5/thumb/",
+      "full_url": "https://live.staticflickr.com/7370/9200883394_a0c4772f65_b.jpg",
+      "width": 1024,
+      "height": 768,
+      "download_ping": ""
+    },
+    {
+      "n": 9,
+      "preview": "09.jpg",
+      "source": "openverse",
+      "source_id": "0fd01f5b-1e22-41cc-8500-48424b2a8834",
+      "title": "Clarkia, White-margined (Clarkia pulchella, var",
+      "creator": "bhl",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "page_url": "https://www.rawpixel.com/image/16658685/image-flower-plant-pattern",
+      "preview_url": "https://api.openverse.org/v1/images/0fd01f5b-1e22-41cc-8500-48424b2a8834/thumb/",
+      "full_url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTEyL2Zsb3JhbG1hZ2F6aW5lY28yMTg2dW5zZV8wMjM2XzIuanBn.jpg",
+      "width": 3162,
+      "height": 4937,
+      "download_ping": ""
+    }
+  ]
+}

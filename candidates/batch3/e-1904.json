@@ -1,0 +1,23 @@
+{
+  "query": "Albert Einstein 1904",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "82ae9d60-9b9a-4b93-8721-5b1756cf392f",
+      "title": "DSC_0525",
+      "creator": "Puntin1969",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/14506152@N03/5799634166",
+      "preview_url": "https://api.openverse.org/v1/images/82ae9d60-9b9a-4b93-8721-5b1756cf392f/thumb/",
+      "full_url": "https://live.staticflickr.com/3037/5799634166_a067a6d542_b.jpg",
+      "width": 685,
+      "height": 1024,
+      "download_ping": ""
+    }
+  ]
+}

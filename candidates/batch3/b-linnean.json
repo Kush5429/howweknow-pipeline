@@ -1,0 +1,57 @@
+{
+  "query": "Linnean Society",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 4,
+      "preview": "04.jpg",
+      "source": "openverse",
+      "source_id": "7e081734-9a60-459e-a5a9-efaaaf144cfc",
+      "title": "Caution Ladders sign, Linnean Society, Picadilly, London, UK",
+      "creator": "gruntzooki",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/37996580417@N01/11398435705",
+      "preview_url": "https://api.openverse.org/v1/images/7e081734-9a60-459e-a5a9-efaaaf144cfc/thumb/",
+      "full_url": "https://live.staticflickr.com/3751/11398435705_82368435f1_b.jpg",
+      "width": 1024,
+      "height": 768,
+      "download_ping": ""
+    },
+    {
+      "n": 8,
+      "preview": "08.jpg",
+      "source": "openverse",
+      "source_id": "259d7261-4138-4eca-8571-14f4274ceb36",
+      "title": "Linnean Society of London",
+      "creator": "Matt From London",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/57868312@N00/2257614721",
+      "preview_url": "https://api.openverse.org/v1/images/259d7261-4138-4eca-8571-14f4274ceb36/thumb/",
+      "full_url": "https://live.staticflickr.com/2395/2257614721_e3ba5ea501.jpg",
+      "width": 347,
+      "height": 500,
+      "download_ping": ""
+    },
+    {
+      "n": 10,
+      "preview": "10.png",
+      "source": "openverse",
+      "source_id": "046f4998-2e37-4dda-bc04-b5274d46288e",
+      "title": "John Claudius Loudon Painting that used to hang on the Linnean society's staircase",
+      "creator": "Alex132219georgia",
+      "licence": "cc0",
+      "licence_label": "CC0",
+      "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=178397029",
+      "preview_url": "https://api.openverse.org/v1/images/046f4998-2e37-4dda-bc04-b5274d46288e/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/John_Claudius_Loudon_Painting_that_used_to_hang_on_the_Linnean_society%27s_staircase.png",
+      "width": 233,
+      "height": 270,
+      "download_ping": ""
+    }
+  ]
+}

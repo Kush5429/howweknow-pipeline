@@ -1,0 +1,57 @@
+{
+  "query": "Einsteinhaus Bern Kramgasse",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Einstein Haus.jpg",
+      "title": "Einstein Haus.jpg",
+      "creator": "Aliman5040",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Einstein_Haus.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Einstein_Haus.jpg/500px-Einstein_Haus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Einstein_Haus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 2560,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Einsteinhausberne.jpg",
+      "title": "Einsteinhausberne.jpg",
+      "creator": "Gerd Kortemeyer (talk)",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Einsteinhausberne.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Einsteinhausberne.jpg/500px-Einsteinhausberne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Einsteinhausberne.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3072,
+      "height": 2304,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "wikimedia",
+      "source_id": "File:PlaqueEinsteinHaus.JPG",
+      "title": "PlaqueEinsteinHaus.JPG",
+      "creator": "BiiJii",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:PlaqueEinsteinHaus.JPG",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/PlaqueEinsteinHaus.JPG/500px-PlaqueEinsteinHaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/PlaqueEinsteinHaus.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2419,
+      "height": 1457,
+      "download_ping": ""
+    }
+  ]
+}

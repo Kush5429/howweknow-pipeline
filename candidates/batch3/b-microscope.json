@@ -1,0 +1,23 @@
+{
+  "query": "Robert Brown microscope",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "7985e708-2762-4a13-a366-e631359ac4e0",
+      "title": "Leucopogon glabellus",
+      "creator": "jeans_Photos",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/63479603@N00/4681617788",
+      "preview_url": "https://api.openverse.org/v1/images/7985e708-2762-4a13-a366-e631359ac4e0/thumb/",
+      "full_url": "https://live.staticflickr.com/4021/4681617788_7f2e265b62_b.jpg",
+      "width": 686,
+      "height": 1024,
+      "download_ping": ""
+    }
+  ]
+}

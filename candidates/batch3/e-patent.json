@@ -1,0 +1,40 @@
+{
+  "query": "Einstein patent office Bern",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "8b34b219-fb83-45a6-84ae-77c81019abcb",
+      "title": "Einstein Museum, Bern",
+      "creator": "Luigi Selmi",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/13685498@N00/15566045480",
+      "preview_url": "https://api.openverse.org/v1/images/8b34b219-fb83-45a6-84ae-77c81019abcb/thumb/",
+      "full_url": "https://live.staticflickr.com/7520/15566045480_1d10146e39_b.jpg",
+      "width": 1024,
+      "height": 768,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "openverse",
+      "source_id": "3fd74ae4-ec83-4acf-8412-344acbf73903",
+      "title": "Einsteins apartment in Bern",
+      "creator": "martin_vmorris",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/24108242@N05/16540419593",
+      "preview_url": "https://api.openverse.org/v1/images/3fd74ae4-ec83-4acf-8412-344acbf73903/thumb/",
+      "full_url": "https://live.staticflickr.com/7591/16540419593_2d020048a3_b.jpg",
+      "width": 1024,
+      "height": 683,
+      "download_ping": ""
+    }
+  ]
+}
