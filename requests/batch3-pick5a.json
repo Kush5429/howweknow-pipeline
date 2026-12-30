@@ -1,0 +1,37 @@
+{
+ "slug": "batch3-pick5a",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "n-solvay27",
+   "search": "n-solvay",
+   "n": 1
+  },
+  {
+   "shot": "n-moseley",
+   "search": "n-moseley",
+   "n": 15
+  },
+  {
+   "shot": "t-plum",
+   "search": "t-plum-w",
+   "n": 3
+  },
+  {
+   "shot": "a-fim2",
+   "search": "a-fim-w",
+   "n": 6
+  },
+  {
+   "shot": "p-fig4",
+   "search": "p-atomes-w",
+   "n": 4
+  },
+  {
+   "shot": "t-democritus",
+   "search": "a-democritus",
+   "n": 1
+  }
+ ]
+}
