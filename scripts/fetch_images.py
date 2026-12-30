@@ -150,11 +150,15 @@ def _strip_html(text: str) -> str:
 
 
 def search_wikimedia(query: str, limit: int, orientation: str) -> list[Candidate]:
+    kind = "bitmap"
+    for k in ("video", "audio"):  # "video: cloud chamber" / "audio: geiger counter" search moving footage or sound
+        if query.startswith(k + ":"):
+            kind, query = k, query[len(k) + 1:].strip()
     params = {
         "action": "query",
         "format": "json",
         "generator": "search",
-        "gsrsearch": f"{query} filetype:bitmap",
+        "gsrsearch": f"{query} filetype:{kind}",
         "gsrnamespace": "6",
         "gsrlimit": str(min(limit, 30)),
         "prop": "imageinfo",
@@ -177,7 +181,7 @@ def search_wikimedia(query: str, limit: int, orientation: str) -> list[Candidate
     pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     for page in pages:
         info = (page.get("imageinfo") or [{}])[0]
-        if not info.get("mime", "").startswith("image/"):
+        if not info.get("mime", "").startswith(("image/", "video/", "audio/", "application/ogg")):
             continue
         meta = info.get("extmetadata", {})
         short = meta.get("LicenseShortName", {}).get("value", "")
@@ -282,7 +286,19 @@ def _ext_for(url: str, data: bytes) -> str:
         return "png"
     if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
         return "webp"
-    raise FetchError(f"not a JPEG, PNG or WebP image: {url}")
+    if data[:4] == b"\x1a\x45\xdf\xa3":
+        return "webm"
+    if data[:4] == b"OggS":
+        return "ogg"
+    if data[4:8] == b"ftyp":
+        return "mp4"
+    if data[:4] == b"RIFF" and data[8:12] == b"WAVE":
+        return "wav"
+    if data[:4] == b"fLaC":
+        return "flac"
+    if data[:3] == b"ID3" or data[:2] == b"\xff\xfb":
+        return "mp3"
+    raise FetchError(f"not a JPEG, PNG, WebP image or a known video/audio file: {url}")
 
 
 def run_search(slug: str, request: dict) -> int:
@@ -373,10 +389,22 @@ def run_fetch(slug: str, request: dict) -> int:
             except FetchError as err:
                 # huge Wikimedia originals: take the 1920 px rendition from the same file instead
                 thumb = match.get("preview_url", "")
-                if "response over" not in str(err) or not re.search(r"/\d+px-", thumb):
+                vid = re.match(r"(https://upload\.wikimedia\.org/wikipedia/commons)/(\w/\w\w)/([^/?]+\.(?:webm|ogv|mp4|mpg|mpeg))", url, re.I)
+                if "response over" in str(err) and vid:  # big videos: Wikimedia's own 720p / 480p transcodes
+                    for q in ("720p.vp9.webm", "480p.vp9.webm", "360p.vp9.webm"):
+                        url = f"{vid[1]}/transcoded/{vid[2]}/{vid[3]}/{vid[3]}.{q}"
+                        try:
+                            data = _request(url)
+                            break
+                        except FetchError:
+                            data = None
+                    if data is None:
+                        raise
+                elif "response over" not in str(err) or not re.search(r"/\d+px-", thumb):
                     raise
-                url = re.sub(r"/\d+px-", "/1920px-", thumb, count=1)  # Wikimedia serves only standard thumb widths
-                data = _request(url)
+                else:
+                    url = re.sub(r"/\d+px-", "/1920px-", thumb, count=1)  # Wikimedia serves only standard thumb widths
+                    data = _request(url)
             ext = _ext_for(url, data)
             if match.get("download_ping"):
                 key = os.environ.get("UNSPLASH_ACCESS_KEY", "")

@@ -1,0 +1,87 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "v-brownian",
+   "query": "video: Brownian motion",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-brownian2",
+   "query": "video: Brownian motion particles microscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-pollen",
+   "query": "video: pollen grains microscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-cloud",
+   "query": "video: cloud chamber alpha particles",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-cloud2",
+   "query": "video: cloud chamber",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-spinth",
+   "query": "video: spinthariscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-micro",
+   "query": "video: microscope water drop",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "s-geiger",
+   "query": "audio: Geiger counter",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "s-click",
+   "query": "audio: Geiger counter clicks radiation",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
