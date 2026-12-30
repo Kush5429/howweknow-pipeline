@@ -1,0 +1,40 @@
+{
+  "query": "video: cloud chamber alpha particles",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Cloud chamber.ogv",
+      "title": "Cloud chamber.ogv",
+      "creator": "aza (talk)",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Cloud_chamber.ogv",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Cloud_chamber.ogv/500px-Cloud_chamber.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Cloud_chamber.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 804,
+      "height": 272,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Wilson chamber.webm",
+      "title": "Wilson chamber.webm",
+      "creator": "Bilovitskiy",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Wilson_chamber.webm",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Wilson_chamber.webm/500px-Wilson_chamber.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Wilson_chamber.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1080,
+      "download_ping": ""
+    }
+  ]
+}

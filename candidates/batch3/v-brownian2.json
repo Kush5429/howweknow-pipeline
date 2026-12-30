@@ -1,0 +1,57 @@
+{
+  "query": "video: Brownian motion particles microscope",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Pleurotaenium ends brownian motion DSC 6855.webm",
+      "title": "Pleurotaenium ends brownian motion DSC 6855.webm",
+      "creator": "Brandon Seah",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pleurotaenium_ends_brownian_motion_DSC_6855.webm",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Pleurotaenium_ends_brownian_motion_DSC_6855.webm/500px-Pleurotaenium_ends_brownian_motion_DSC_6855.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pleurotaenium_ends_brownian_motion_DSC_6855.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1080,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Pleurotaenium ends brownian motionDSC 6856.webm",
+      "title": "Pleurotaenium ends brownian motionDSC 6856.webm",
+      "creator": "Brandon Seah",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Pleurotaenium_ends_brownian_motionDSC_6856.webm",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Pleurotaenium_ends_brownian_motionDSC_6856.webm/500px-Pleurotaenium_ends_brownian_motionDSC_6856.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Pleurotaenium_ends_brownian_motionDSC_6856.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1920,
+      "height": 1080,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "wikimedia",
+      "source_id": "File:A-Submersible-Off-Axis-Holographic-Microscope-for-Detection-of-Microbial-Motility-and-Morphology-in-pone.0147700.s003.ogv",
+      "title": "A-Submersible-Off-Axis-Holographic-Microscope-for-Detection-of-Microbial-Motility-and-Morphology-in-pone.0147700.s003.ogv",
+      "creator": "Lindensmith C, Rider S, Bedrossian M, Wallace J, Serabyn E, Showalter G, Deming J, Nadeau J",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:A-Submersible-Off-Axis-Holographic-Microscope-for-Detection-of-Microbial-Motility-and-Morphology-in-pone.0147700.s003.ogv",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/A-Submersible-Off-Axis-Holographic-Microscope-for-Detection-of-Microbial-Motility-and-Morphology-in-pone.0147700.s003.ogv/330px-A-Submersible-Off-Axis-Holographic-Microscope-for-Detection-of-Microbial-Motility-and-Morphology-in-pone.0147700.s003.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/A-Submersible-Off-Axis-Holographic-Microscope-for-Detection-of-Microbial-Motility-and-Morphology-in-pone.0147700.s003.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 483,
+      "height": 420,
+      "download_ping": ""
+    }
+  ]
+}
