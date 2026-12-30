@@ -1,0 +1,12 @@
+{
+ "slug": "batch3-pick4b",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "c-chadwick",
+   "search": "c-portrait-w2",
+   "n": 2
+  }
+ ]
+}
