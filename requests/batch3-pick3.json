@@ -1,0 +1,27 @@
+{
+ "slug": "batch3-pick3",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "c-chadwick",
+   "search": "c-portrait-w2",
+   "n": 2
+  },
+  {
+   "shot": "e-mach",
+   "search": "e-mach-w2",
+   "n": 8
+  },
+  {
+   "shot": "e-annalen",
+   "search": "e-annalen-w2",
+   "n": 11
+  },
+  {
+   "shot": "m-tungsten",
+   "search": "m-tungsten-w2",
+   "n": 4
+  }
+ ]
+}
