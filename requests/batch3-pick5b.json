@@ -1,0 +1,32 @@
+{
+ "slug": "batch3-pick5b",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "n-solvay11",
+   "search": "n-solvay",
+   "n": 3
+  },
+  {
+   "shot": "n-cloud7",
+   "search": "n-cloud",
+   "n": 7
+  },
+  {
+   "shot": "a-dalton-symbols",
+   "search": "a-dalton-symbols-w",
+   "n": 1
+  },
+  {
+   "shot": "a-fim-lab",
+   "search": "a-fim-w",
+   "n": 4
+  },
+  {
+   "shot": "a-nist",
+   "search": "a-stm-w",
+   "n": 9
+  }
+ ]
+}
