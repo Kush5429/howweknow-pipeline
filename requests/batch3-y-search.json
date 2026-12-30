@@ -1,0 +1,9 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {"id": "y-perrinplot", "query": "PerrinPlot2", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+  {"id": "y-brownpaths", "query": "Perrin Brownian motion trajectories Les Atomes", "sources": ["wikimedia"], "limit": 10, "orientation": "any"},
+  {"id": "y-paraffin", "query": "paraffin wax block", "sources": ["wikimedia", "openverse"], "limit": 10, "orientation": "any"}
+ ]
+}

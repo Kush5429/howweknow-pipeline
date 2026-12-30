@@ -1,0 +1,8 @@
+{
+ "slug": "batch3-pick6",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {"shot": "c-setup", "search": "c-portrait-w2", "n": 7}
+ ]
+}
