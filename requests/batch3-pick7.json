@@ -1,0 +1,17 @@
+{
+ "slug": "batch3-pick7",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "r-staff1910",
+   "search": "y-manlab",
+   "n": 1
+  },
+  {
+   "shot": "r-ruthplaque",
+   "search": "y-manlab",
+   "n": 2
+  }
+ ]
+}
