@@ -1,0 +1,237 @@
+{
+ "slug": "batch3-pick1",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "b-eye",
+   "search": "b-pollen",
+   "n": 6
+  },
+  {
+   "shot": "b-brown",
+   "search": "b-portrait",
+   "n": 20
+  },
+  {
+   "shot": "b-clarkia",
+   "search": "b-clarkia",
+   "n": 9
+  },
+  {
+   "shot": "b-clarkia-photo",
+   "search": "b-clarkia",
+   "n": 3
+  },
+  {
+   "shot": "b-pollen",
+   "search": "b-pollen",
+   "n": 5
+  },
+  {
+   "shot": "b-micro",
+   "search": "b-brass",
+   "n": 14
+  },
+  {
+   "shot": "b-micro2",
+   "search": "b-brass",
+   "n": 11
+  },
+  {
+   "shot": "b-bust",
+   "search": "b-portrait",
+   "n": 16
+  },
+  {
+   "shot": "b-plaque",
+   "search": "b-portrait",
+   "n": 17
+  },
+  {
+   "shot": "b-slides",
+   "search": "b-slide",
+   "n": 6
+  },
+  {
+   "shot": "p-1908",
+   "search": "p-portrait",
+   "n": 3
+  },
+  {
+   "shot": "p-1926",
+   "search": "p-portrait",
+   "n": 1
+  },
+  {
+   "shot": "p-lab",
+   "search": "p-portrait",
+   "n": 2
+  },
+  {
+   "shot": "p-gamboge",
+   "search": "p-gamboge",
+   "n": 2
+  },
+  {
+   "shot": "p-gamboge-stick",
+   "search": "p-gamboge",
+   "n": 3
+  },
+  {
+   "shot": "p-sediment",
+   "search": "p-gamboge",
+   "n": 9
+  },
+  {
+   "shot": "p-ostwald",
+   "search": "p-ostwald",
+   "n": 6
+  },
+  {
+   "shot": "p-sorbonne",
+   "search": "p-sorbonne",
+   "n": 5
+  },
+  {
+   "shot": "t-thomson-tube",
+   "search": "t-tube",
+   "n": 3
+  },
+  {
+   "shot": "t-tube-magnet",
+   "search": "t-tube",
+   "n": 1
+  },
+  {
+   "shot": "t-tube-big",
+   "search": "t-tube",
+   "n": 2
+  },
+  {
+   "shot": "t-portrait",
+   "search": "t-portrait",
+   "n": 5
+  },
+  {
+   "shot": "t-ri",
+   "search": "t-royal",
+   "n": 7
+  },
+  {
+   "shot": "r-marsden",
+   "search": "r-marsden",
+   "n": 1
+  },
+  {
+   "shot": "r-plaque",
+   "search": "r-marsden",
+   "n": 2
+  },
+  {
+   "shot": "r-diagram",
+   "search": "r-marsden",
+   "n": 10
+  },
+  {
+   "shot": "r-tracks",
+   "search": "n-cloud",
+   "n": 1
+  },
+  {
+   "shot": "r-alpha",
+   "search": "n-cloud",
+   "n": 5
+  },
+  {
+   "shot": "r-cgi",
+   "search": "r-marsden",
+   "n": 7
+  },
+  {
+   "shot": "c-irene",
+   "search": "c-joliot",
+   "n": 1
+  },
+  {
+   "shot": "c-frederic",
+   "search": "c-frederic",
+   "n": 1
+  },
+  {
+   "shot": "c-beryllium",
+   "search": "c-beryllium",
+   "n": 2
+  },
+  {
+   "shot": "c-radon",
+   "search": "n-cloud",
+   "n": 10
+  },
+  {
+   "shot": "a-democritus",
+   "search": "a-democritus",
+   "n": 4
+  },
+  {
+   "shot": "a-democritus-statue",
+   "search": "a-democritus",
+   "n": 1
+  },
+  {
+   "shot": "a-dust",
+   "search": "a-dust",
+   "n": 10
+  },
+  {
+   "shot": "a-dalton-statue",
+   "search": "a-dalton",
+   "n": 2
+  },
+  {
+   "shot": "a-dalton-plaque",
+   "search": "a-dalton",
+   "n": 7
+  },
+  {
+   "shot": "a-fim",
+   "search": "a-fim",
+   "n": 1
+  },
+  {
+   "shot": "a-stm",
+   "search": "a-stm",
+   "n": 2
+  },
+  {
+   "shot": "a-stm-si",
+   "search": "a-stm",
+   "n": 5
+  },
+  {
+   "shot": "a-afm-fe",
+   "search": "a-stm",
+   "n": 8
+  },
+  {
+   "shot": "n-solvay27",
+   "search": "n-solvay",
+   "n": 1
+  },
+  {
+   "shot": "n-solvay11",
+   "search": "n-solvay",
+   "n": 3
+  },
+  {
+   "shot": "n-moseley",
+   "search": "n-moseley",
+   "n": 15
+  },
+  {
+   "shot": "n-cloud7",
+   "search": "n-cloud",
+   "n": 7
+  }
+ ]
+}
