@@ -1,0 +1,9 @@
+{
+  "slug": "romer-portrait",
+  "mode": "search",
+  "searches": [
+    {"id": "romer-painting", "query": "Ole Rømer portrait", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"},
+    {"id": "romer-roemer", "query": "Ole Roemer astronomer", "sources": ["wikimedia", "openverse"], "limit": 12, "orientation": "any"},
+    {"id": "io-galileo", "query": "Io moon Galileo spacecraft true color", "sources": ["wikimedia", "openverse"], "limit": 8, "orientation": "any"}
+  ]
+}
