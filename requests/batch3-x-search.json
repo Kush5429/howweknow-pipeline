@@ -1,0 +1,177 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "x-stadium",
+   "query": "cricket stadium aerial",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-stadium2",
+   "query": "cricket ground stadium",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-peas",
+   "query": "green peas",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-wax",
+   "query": "paraffin wax",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-candle",
+   "query": "white candle wax block",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-phone",
+   "query": "smartphone screen glowing",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-crt",
+   "query": "cathode ray tube glow",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-neon",
+   "query": "neon tube glow",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-goldleaf",
+   "query": "gold leaf sheet",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-darkroom",
+   "query": "darkroom red light",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-manchester",
+   "query": "Manchester University old building",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-bern",
+   "query": "Bern old town",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-typewriter",
+   "query": "old typewriter 1900",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-pencil",
+   "query": "pencil writing paper",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-water",
+   "query": "glass of water",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-tablespoon",
+   "query": "tablespoon of water",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-greek",
+   "query": "ancient greek pottery",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-tungsten",
+   "query": "tungsten wire filament",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "x-slide",
+   "query": "kodachrome slide 1950s",
+   "sources": [
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
