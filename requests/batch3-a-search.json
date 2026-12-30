@@ -1,0 +1,206 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "b-portrait",
+   "query": "Robert Brown botanist",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "b-clarkia",
+   "query": "Clarkia pulchella",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "b-pollen",
+   "query": "pollen grains microscope",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "b-microscope",
+   "query": "Robert Brown microscope",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "b-brass",
+   "query": "antique brass microscope",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "b-brownian",
+   "query": "Brownian motion",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "b-slide",
+   "query": "antique microscope slide",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "b-linnean",
+   "query": "Linnean Society",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "e-1904",
+   "query": "Albert Einstein 1904",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "e-patent",
+   "query": "Einstein patent office Bern",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "e-annalen",
+   "query": "Annalen der Physik 1905",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "e-bern",
+   "query": "Einsteinhaus Bern Kramgasse",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "e-olympia",
+   "query": "Olympia Academy Einstein",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-portrait",
+   "query": "Jean Perrin",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-paths",
+   "query": "Perrin Brownian motion",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-gamboge",
+   "query": "gamboge",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-nobel",
+   "query": "Jean Perrin 1926",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-sorbonne",
+   "query": "Sorbonne 1900",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-ostwald",
+   "query": "Wilhelm Ostwald",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "p-mach",
+   "query": "Ernst Mach",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
