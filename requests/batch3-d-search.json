@@ -1,0 +1,136 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "c-portrait",
+   "query": "James Chadwick",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-apparatus",
+   "query": "Chadwick neutron apparatus",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-joliot",
+   "query": "Ir\u00e8ne Joliot-Curie",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-frederic",
+   "query": "Fr\u00e9d\u00e9ric Joliot",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-beryllium",
+   "query": "beryllium metal",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-paraffin",
+   "query": "paraffin wax block",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-cockcroft",
+   "query": "Cavendish Laboratory 1930s physicists",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-bothe",
+   "query": "Walther Bothe",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "n-bohr",
+   "query": "Niels Bohr",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "n-moseley",
+   "query": "Henry Moseley",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "n-millikan",
+   "query": "Millikan oil drop apparatus",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "n-cloud",
+   "query": "cloud chamber tracks",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "n-solvay",
+   "query": "Solvay conference 1911",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
