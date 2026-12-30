@@ -1,0 +1,23 @@
+{
+  "query": "Fr\u00e9d\u00e9ric Joliot",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "f5692c4c-c433-478f-b724-9f190567e21c",
+      "title": "Fr\u00e9d\u00e9ric Joliot-Curie Harcourt",
+      "creator": "Harcourt",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/wiki/Special:Redirect/page/32782177",
+      "preview_url": "https://api.openverse.org/v1/images/f5692c4c-c433-478f-b724-9f190567e21c/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Fr%C3%A9d%C3%A9ric_Joliot-Curie_Harcourt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 282,
+      "height": 379,
+      "download_ping": ""
+    }
+  ]
+}

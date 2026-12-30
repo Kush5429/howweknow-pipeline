@@ -1,0 +1,57 @@
+{
+  "query": "paraffin wax block",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Tissue MicroArray Block.jpg",
+      "title": "Tissue MicroArray Block.jpg",
+      "creator": "unknown",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Tissue_MicroArray_Block.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Tissue_MicroArray_Block.jpg/500px-Tissue_MicroArray_Block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Tissue_MicroArray_Block.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 722,
+      "height": 480,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Parallel fabrication of the theragrippers and their in vitro drug loading and release characteristics.jpg",
+      "title": "Parallel fabrication of the theragrippers and their in vitro drug loading and release characteristics.jpg",
+      "creator": "Authors of the study: Arijit Ghosh https://orcid.org/0000-0003-3449-2317, Ling Li https://orcid.org/0000-0003-4498-9466, Liyi Xu https://orcid.org/0000-0001-7946-4139, Ranjeet P. Dash, Neha Gupta https://orcid.org/0000-0002-7362-2383, Jenny Lam https://orcid.org/0000-0002-7915-3530, Qianru Jin https://orcid.org/0000-0003-3182-8188, Venkata Akshintala https://orcid.org/0000-0002-8909-1951, Gayatri Pahapale https://orcid.org/0000-0003-2434-0918, Wangqu Liu https://orcid.org/0000-0002-6526-5398, Anjishnu Sarkar https://orcid.org/0000-0001-9691-5851, Rana Rais https://orcid.org/0000-0003-4059-2453, David H. Gracias https://orcid.org/0000-0003-2735-4725 , and Florin M. Selaru",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Parallel_fabrication_of_the_theragrippers_and_their_in_vitro_drug_loading_and_release_characteristics.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Parallel_fabrication_of_the_theragrippers_and_their_in_vitro_drug_loading_and_release_characteristics.jpg/500px-Parallel_fabrication_of_the_theragrippers_and_their_in_vitro_drug_loading_and_release_characteristics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Parallel_fabrication_of_the_theragrippers_and_their_in_vitro_drug_loading_and_release_characteristics.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 660,
+      "height": 742,
+      "download_ping": ""
+    },
+    {
+      "n": 4,
+      "preview": "04.jpg",
+      "source": "wikimedia",
+      "source_id": "File:242-A Evaporator hot cell window refurb saves repair cost (7825633118).jpg",
+      "title": "242-A Evaporator hot cell window refurb saves repair cost (7825633118).jpg",
+      "creator": "ENERGY.GOV",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:242-A_Evaporator_hot_cell_window_refurb_saves_repair_cost_(7825633118).jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/242-A_Evaporator_hot_cell_window_refurb_saves_repair_cost_%287825633118%29.jpg/500px-242-A_Evaporator_hot_cell_window_refurb_saves_repair_cost_%287825633118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/242-A_Evaporator_hot_cell_window_refurb_saves_repair_cost_%287825633118%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1024,
+      "height": 622,
+      "download_ping": ""
+    }
+  ]
+}
