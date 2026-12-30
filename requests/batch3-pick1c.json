@@ -1,0 +1,57 @@
+{
+ "slug": "batch3-pick1c",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "p-gamboge-stick",
+   "search": "p-gamboge",
+   "n": 3
+  },
+  {
+   "shot": "t-tube-big",
+   "search": "t-tube",
+   "n": 2
+  },
+  {
+   "shot": "r-diagram",
+   "search": "r-marsden",
+   "n": 10
+  },
+  {
+   "shot": "r-cgi",
+   "search": "r-marsden",
+   "n": 7
+  },
+  {
+   "shot": "c-beryllium",
+   "search": "c-beryllium",
+   "n": 2
+  },
+  {
+   "shot": "a-democritus-statue",
+   "search": "a-democritus",
+   "n": 1
+  },
+  {
+   "shot": "a-dalton-plaque",
+   "search": "a-dalton",
+   "n": 7
+  },
+  {
+   "shot": "a-stm-si",
+   "search": "a-stm",
+   "n": 5
+  },
+  {
+   "shot": "n-solvay11",
+   "search": "n-solvay",
+   "n": 3
+  },
+  {
+   "shot": "r-stadium",
+   "search": "x-stadium",
+   "n": 8
+  }
+ ]
+}
