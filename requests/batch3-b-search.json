@@ -1,0 +1,146 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "a-democritus",
+   "query": "Democritus",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-dalton",
+   "query": "John Dalton",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-dalton-symbols",
+   "query": "Dalton atomic symbols",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-lucretius",
+   "query": "Lucretius De rerum natura",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-dust",
+   "query": "dust in sunbeam",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-boltzmann",
+   "query": "Ludwig Boltzmann",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-avogadro",
+   "query": "Amedeo Avogadro",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-fim",
+   "query": "field ion microscope image",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-muller",
+   "query": "Erwin Wilhelm M\u00fcller",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-stm",
+   "query": "scanning tunneling microscope atoms",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-iontrap",
+   "query": "single atom ion trap",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-xenon",
+   "query": "IBM atoms xenon",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-psu",
+   "query": "Penn State Osmond Laboratory",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-afm",
+   "query": "atomic force microscope image atoms",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
