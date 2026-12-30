@@ -1,0 +1,156 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "t-portrait",
+   "query": "J. J. Thomson",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "t-tube",
+   "query": "Thomson cathode ray tube",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "t-crookes",
+   "query": "Crookes tube",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "t-cavlab",
+   "query": "Cavendish Laboratory Cambridge",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "t-plum",
+   "query": "plum pudding model",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "t-royal",
+   "query": "Royal Institution lecture theatre",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "t-electrometer",
+   "query": "electrometer",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-portrait",
+   "query": "Ernest Rutherford",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-geiger",
+   "query": "Hans Geiger",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-marsden",
+   "query": "Ernest Marsden",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-apparatus",
+   "query": "Geiger Marsden apparatus",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-foil",
+   "query": "gold leaf",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-manchester",
+   "query": "Rutherford Manchester laboratory",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-shell",
+   "query": "15 inch naval shell",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "r-scint",
+   "query": "spinthariscope",
+   "sources": [
+    "openverse",
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
