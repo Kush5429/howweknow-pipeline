@@ -161,6 +161,10 @@ def search_wikimedia(query: str, limit: int, orientation: str) -> list[Candidate
         "iiprop": "url|size|mime|extmetadata",
         "iiurlwidth": "480",
     }
+    if query.startswith("File:"):  # exact titles ("File:A.jpg|File:B.svg"): no CirrusSearch, so no too-busy errors
+        for k in ("generator", "gsrsearch", "gsrnamespace", "gsrlimit"):
+            params.pop(k)
+        params["titles"] = query
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
     for attempt in range(4):  # the API answers throttling with an "error" body, not an HTTP error
         time.sleep(WIKIMEDIA_GAP)
@@ -180,7 +184,9 @@ def search_wikimedia(query: str, limit: int, orientation: str) -> list[Candidate
         width = int(info.get("width") or 0)
         full = info.get("url", "")
         thumb = info.get("thumburl", "")
-        if width > FULL_WIDTH and "/480px-" in thumb:
+        if info.get("mime") == "image/svg+xml" and "/480px-" in thumb:  # fetch a PNG rendering, not the SVG
+            full = thumb.replace("/480px-", f"/{FULL_WIDTH}px-")
+        elif width > FULL_WIDTH and "/480px-" in thumb:
             full = thumb.replace("/480px-", f"/{FULL_WIDTH}px-")
         out.append(Candidate(
             source="wikimedia",

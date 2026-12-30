@@ -1,0 +1,7 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {"id": "z-perrinplot", "query": "File:PerrinPlot2.svg|File:Brownian motion Perrin.png|File:Perrin Brownian motion.png", "sources": ["wikimedia"], "limit": 5, "orientation": "any"}
+ ]
+}
