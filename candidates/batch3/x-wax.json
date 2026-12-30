@@ -1,0 +1,57 @@
+{
+  "query": "paraffin wax",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "b7d3a5cb-5d49-4dc2-b0c1-a0fbca4c1f8f",
+      "title": "Bicycle chain in paraffin wax just about to solidify",
+      "creator": "Sauer202",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=169797118",
+      "preview_url": "https://api.openverse.org/v1/images/b7d3a5cb-5d49-4dc2-b0c1-a0fbca4c1f8f/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Bicycle_chain_in_paraffin_wax_just_about_to_solidify.jpg",
+      "width": 3024,
+      "height": 4032,
+      "download_ping": ""
+    },
+    {
+      "n": 7,
+      "preview": "07.jpg",
+      "source": "openverse",
+      "source_id": "741b2e81-5367-4537-a911-692e766327a8",
+      "title": "Templo candles, by OCTAEVO, unscented paraffin wax with natural lead-free cotton wick, at sale at The Edit shop (Strada Icoanei no. 20), Bucharest, Romania (01)",
+      "creator": "Neoclassicism Enthusiast",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "page_url": "https://commons.wikimedia.org/w/index.php?curid=133554638",
+      "preview_url": "https://api.openverse.org/v1/images/741b2e81-5367-4537-a911-692e766327a8/thumb/",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Templo_candles%2C_by_OCTAEVO%2C_unscented_paraffin_wax_with_natural_lead-free_cotton_wick%2C_at_sale_at_The_Edit_shop_%28Strada_Icoanei_no._20%29%2C_Bucharest%2C_Romania_%2801%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3762,
+      "height": 1982,
+      "download_ping": ""
+    },
+    {
+      "n": 8,
+      "preview": "08.jpg",
+      "source": "openverse",
+      "source_id": "2a87b1a0-31ad-45f6-9ac5-f50c99d10539",
+      "title": "Candle flame",
+      "creator": "Pitel",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/26079562@N00/534277331",
+      "preview_url": "https://api.openverse.org/v1/images/2a87b1a0-31ad-45f6-9ac5-f50c99d10539/thumb/",
+      "full_url": "https://live.staticflickr.com/1092/534277331_495f6e4159_b.jpg",
+      "width": 1024,
+      "height": 770,
+      "download_ping": ""
+    }
+  ]
+}
