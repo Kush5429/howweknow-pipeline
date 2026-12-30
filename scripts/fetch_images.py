@@ -161,7 +161,14 @@ def search_wikimedia(query: str, limit: int, orientation: str) -> list[Candidate
         "iiprop": "url|size|mime|extmetadata",
         "iiurlwidth": "480",
     }
-    data = _json("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params))
+    url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
+    for attempt in range(4):  # the API answers throttling with an "error" body, not an HTTP error
+        time.sleep(WIKIMEDIA_GAP)
+        data = _json(url)
+        if "error" not in data:
+            break
+        print(f"  wikimedia API said {data['error'].get('code', '?')}; waiting", file=sys.stderr)
+        time.sleep(15 * (attempt + 1))
     out = []
     pages = sorted(data.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 0))
     for page in pages:
