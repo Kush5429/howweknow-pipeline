@@ -1,0 +1,62 @@
+{
+ "slug": "batch3-pick1a",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "p-1926",
+   "search": "p-portrait",
+   "n": 1
+  },
+  {
+   "shot": "p-sediment",
+   "search": "p-gamboge",
+   "n": 9
+  },
+  {
+   "shot": "r-marsden",
+   "search": "r-marsden",
+   "n": 1
+  },
+  {
+   "shot": "r-tracks",
+   "search": "n-cloud",
+   "n": 1
+  },
+  {
+   "shot": "c-irene",
+   "search": "c-joliot",
+   "n": 1
+  },
+  {
+   "shot": "c-radon",
+   "search": "n-cloud",
+   "n": 10
+  },
+  {
+   "shot": "a-dust",
+   "search": "a-dust",
+   "n": 10
+  },
+  {
+   "shot": "a-fim",
+   "search": "a-fim",
+   "n": 1
+  },
+  {
+   "shot": "a-afm-fe",
+   "search": "a-stm",
+   "n": 8
+  },
+  {
+   "shot": "n-moseley",
+   "search": "n-moseley",
+   "n": 15
+  },
+  {
+   "shot": "c-wax",
+   "search": "x-wax",
+   "n": 8
+  }
+ ]
+}
