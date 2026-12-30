@@ -1,0 +1,40 @@
+{
+  "query": "Geiger Marsden experiment apparatus",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.png",
+      "source": "wikimedia",
+      "source_id": "File:Geiger-Marsden apparatus CGI mock-up.png",
+      "title": "Geiger-Marsden apparatus CGI mock-up.png",
+      "creator": "Kurzon",
+      "licence": "by",
+      "licence_label": "CC BY 3.0",
+      "licence_url": "https://creativecommons.org/licenses/by/3.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Geiger-Marsden_apparatus_CGI_mock-up.png",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Geiger-Marsden_apparatus_CGI_mock-up.png/500px-Geiger-Marsden_apparatus_CGI_mock-up.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Geiger-Marsden_apparatus_CGI_mock-up.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 752,
+      "height": 802,
+      "download_ping": ""
+    },
+    {
+      "n": 2,
+      "preview": "02.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Geiger-Marsden apparatus 2 CGI mock-up.jpg",
+      "title": "Geiger-Marsden apparatus 2 CGI mock-up.jpg",
+      "creator": "Kurzon",
+      "licence": "by",
+      "licence_label": "CC BY 4.0",
+      "licence_url": "https://creativecommons.org/licenses/by/4.0",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Geiger-Marsden_apparatus_2_CGI_mock-up.jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg/500px-Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Geiger-Marsden_apparatus_2_CGI_mock-up.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 940,
+      "height": 1080,
+      "download_ping": ""
+    }
+  ]
+}
