@@ -1,0 +1,66 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "c-portrait-w2",
+   "query": "James Chadwick physicist",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "e-mach-w2",
+   "query": "Ernst Mach",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "a-muller-w2",
+   "query": "Erwin Wilhelm M\u00fcller",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "e-annalen-w2",
+   "query": "Annalen der Physik",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "m-tungsten-w2",
+   "query": "tungsten filament",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "c-chadwick-w3",
+   "query": "Chadwick Nobel 1935",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
