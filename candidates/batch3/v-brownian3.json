@@ -1,0 +1,23 @@
+{
+  "query": "video: Brownian motion milk",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Milkbrownar.ogv",
+      "title": "Milkbrownar.ogv",
+      "creator": "No machine-readable author provided. Akroti~commonswiki assumed (based on copyright claims).",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.5",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Milkbrownar.ogv",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Milkbrownar.ogv/330px-Milkbrownar.ogv.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Milkbrownar.ogv?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 352,
+      "height": 288,
+      "download_ping": ""
+    }
+  ]
+}
