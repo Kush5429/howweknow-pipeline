@@ -1,0 +1,40 @@
+{
+  "query": "single atom ion trap",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "wikimedia",
+      "source_id": "File:Stylus trap (5940501089).jpg",
+      "title": "Stylus trap (5940501089).jpg",
+      "creator": "National Institute of Standards and Technology",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:Stylus_trap_(5940501089).jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Stylus_trap_%285940501089%29.jpg/500px-Stylus_trap_%285940501089%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Stylus_trap_%285940501089%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2220,
+      "height": 1606,
+      "download_ping": ""
+    },
+    {
+      "n": 3,
+      "preview": "03.jpg",
+      "source": "wikimedia",
+      "source_id": "File:NISTs Second Quantum Logic Clock Based on Aluminum Ion is Now Worlds Most Precise Clock (5941058358).jpg",
+      "title": "NISTs Second Quantum Logic Clock Based on Aluminum Ion is Now Worlds Most Precise Clock (5941058358).jpg",
+      "creator": "National Institute of Standards and Technology",
+      "licence": "pd",
+      "licence_label": "Public domain",
+      "licence_url": "",
+      "page_url": "https://commons.wikimedia.org/wiki/File:NISTs_Second_Quantum_Logic_Clock_Based_on_Aluminum_Ion_is_Now_Worlds_Most_Precise_Clock_(5941058358).jpg",
+      "preview_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/NISTs_Second_Quantum_Logic_Clock_Based_on_Aluminum_Ion_is_Now_Worlds_Most_Precise_Clock_%285941058358%29.jpg/500px-NISTs_Second_Quantum_Logic_Clock_Based_on_Aluminum_Ion_is_Now_Worlds_Most_Precise_Clock_%285941058358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "full_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/NISTs_Second_Quantum_Logic_Clock_Based_on_Aluminum_Ion_is_Now_Worlds_Most_Precise_Clock_%285941058358%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 810,
+      "height": 1440,
+      "download_ping": ""
+    }
+  ]
+}

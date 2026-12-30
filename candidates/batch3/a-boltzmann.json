@@ -1,0 +1,23 @@
+{
+  "query": "Ludwig Boltzmann",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 4,
+      "preview": "04.jpg",
+      "source": "openverse",
+      "source_id": "adfb2bd9-916c-480c-acad-e9a9d4f1c62f",
+      "title": "Ludwig Boltzmann",
+      "creator": "Juanjo Marin",
+      "licence": "by-sa",
+      "licence_label": "CC BY-SA 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "page_url": "https://www.flickr.com/photos/60308233@N00/3874499826",
+      "preview_url": "https://api.openverse.org/v1/images/adfb2bd9-916c-480c-acad-e9a9d4f1c62f/thumb/",
+      "full_url": "https://live.staticflickr.com/2663/3874499826_9d71bd01a4_b.jpg",
+      "width": 682,
+      "height": 1024,
+      "download_ping": ""
+    }
+  ]
+}

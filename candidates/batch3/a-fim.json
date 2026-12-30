@@ -1,0 +1,23 @@
+{
+  "query": "field ion microscope image",
+  "orientation": "any",
+  "candidates": [
+    {
+      "n": 1,
+      "preview": "01.jpg",
+      "source": "openverse",
+      "source_id": "a9bfdb1d-45ce-4e77-bb36-1ec91c9c0058",
+      "title": "platinum",
+      "creator": "mdxdt",
+      "licence": "by",
+      "licence_label": "CC BY 2.0",
+      "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+      "page_url": "https://www.flickr.com/photos/74624435@N00/315745462",
+      "preview_url": "https://api.openverse.org/v1/images/a9bfdb1d-45ce-4e77-bb36-1ec91c9c0058/thumb/",
+      "full_url": "https://live.staticflickr.com/117/315745462_4de2db9561.jpg",
+      "width": 500,
+      "height": 494,
+      "download_ping": ""
+    }
+  ]
+}
