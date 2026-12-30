@@ -1,0 +1,102 @@
+{
+ "slug": "batch3-pick2",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "c-irene2",
+   "search": "c-irene-w",
+   "n": 3
+  },
+  {
+   "shot": "r-rutherford",
+   "search": "r-portrait-w",
+   "n": 3
+  },
+  {
+   "shot": "r-geiger",
+   "search": "r-geiger-w",
+   "n": 1
+  },
+  {
+   "shot": "e-einstein",
+   "search": "e-1904-w",
+   "n": 4
+  },
+  {
+   "shot": "e-office",
+   "search": "e-1904-w",
+   "n": 8
+  },
+  {
+   "shot": "e-bern",
+   "search": "e-bern",
+   "n": 2
+  },
+  {
+   "shot": "e-plaque",
+   "search": "e-bern",
+   "n": 3
+  },
+  {
+   "shot": "t-portrait2",
+   "search": "t-portrait-w",
+   "n": 1
+  },
+  {
+   "shot": "t-plum",
+   "search": "t-plum-w",
+   "n": 3
+  },
+  {
+   "shot": "a-dalton-symbols",
+   "search": "a-dalton-symbols-w",
+   "n": 1
+  },
+  {
+   "shot": "m-osmond",
+   "search": "a-psu-w",
+   "n": 1
+  },
+  {
+   "shot": "a-fim2",
+   "search": "a-fim-w",
+   "n": 6
+  },
+  {
+   "shot": "a-fim-lab",
+   "search": "a-fim-w",
+   "n": 4
+  },
+  {
+   "shot": "p-atomes",
+   "search": "p-atomes-w",
+   "n": 3
+  },
+  {
+   "shot": "p-fig4",
+   "search": "p-atomes-w",
+   "n": 4
+  },
+  {
+   "shot": "a-nist",
+   "search": "a-stm-w",
+   "n": 9
+  },
+  {
+   "shot": "a-au",
+   "search": "a-stm-w",
+   "n": 7
+  },
+  {
+   "shot": "t-beta",
+   "search": "n-cloud",
+   "n": 8
+  },
+  {
+   "shot": "t-democritus",
+   "search": "a-democritus",
+   "n": 1
+  }
+ ]
+}
