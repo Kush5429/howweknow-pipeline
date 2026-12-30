@@ -1,0 +1,60 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "v-brownian3",
+   "query": "video: Brownian motion milk",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-brownian4",
+   "query": "video: Brownian motion of particles",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-brownian5",
+   "query": "video: Brownsche Bewegung",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-alpha",
+   "query": "video: alpha particles",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-scint",
+   "query": "video: scintillation zinc sulfide",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-gold",
+   "query": "video: gold leaf",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}

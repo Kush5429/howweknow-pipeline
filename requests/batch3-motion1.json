@@ -1,0 +1,62 @@
+{
+ "slug": "batch3-motion1",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "m-brown1",
+   "search": "v-brownian2",
+   "n": 1
+  },
+  {
+   "shot": "m-brown2",
+   "search": "v-brownian2",
+   "n": 2
+  },
+  {
+   "shot": "m-holo",
+   "search": "v-brownian2",
+   "n": 3
+  },
+  {
+   "shot": "m-pollen",
+   "search": "v-pollen",
+   "n": 1
+  },
+  {
+   "shot": "m-wilson",
+   "search": "v-cloud2",
+   "n": 1
+  },
+  {
+   "shot": "m-cloudslow",
+   "search": "v-cloud2",
+   "n": 2
+  },
+  {
+   "shot": "m-cloudhome",
+   "search": "v-cloud2",
+   "n": 4
+  },
+  {
+   "shot": "m-cloudlmu",
+   "search": "v-cloud2",
+   "n": 6
+  },
+  {
+   "shot": "x-geiger-cc0",
+   "search": "s-geiger",
+   "n": 5
+  },
+  {
+   "shot": "x-geiger",
+   "search": "s-geiger",
+   "n": 2
+  },
+  {
+   "shot": "x-geiger-calm",
+   "search": "s-geiger",
+   "n": 3
+  }
+ ]
+}
