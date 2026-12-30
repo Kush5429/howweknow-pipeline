@@ -359,6 +359,9 @@ def run_fetch(slug: str, request: dict) -> int:
             continue
         try:
             url = match["full_url"]
+            thumb0 = match.get("preview_url", "")
+            if re.search(r"\.tiff?($|\?)", url, re.I) and re.search(r"/\d+px-", thumb0):
+                url = re.sub(r"/\d+px-", "/1280px-", thumb0, count=1)  # TIFF originals: take Wikimedia's JPEG rendition
             try:
                 data = _request(url)
             except FetchError as err:
