@@ -1,0 +1,56 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "y-manlab",
+   "query": "Rutherford laboratory Manchester",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "y-schuster",
+   "query": "Schuster Laboratory Manchester",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "y-gmapp",
+   "query": "Geiger Marsden apparatus",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "y-ruth1911",
+   "query": "Rutherford 1911 scattering alpha beta particles matter structure atom",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "y-ruthlab",
+   "query": "Rutherford Geiger laboratory Manchester 1908",
+   "sources": [
+    "wikimedia",
+    "openverse"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
