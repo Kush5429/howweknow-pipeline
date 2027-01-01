@@ -1,0 +1,82 @@
+{
+ "slug": "batch3-motion3",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "t-crookes",
+   "search": "v-crookes",
+   "n": 2
+  },
+  {
+   "shot": "t-kr",
+   "search": "v-discharge",
+   "n": 2
+  },
+  {
+   "shot": "t-xe",
+   "search": "v-discharge",
+   "n": 4
+  },
+  {
+   "shot": "t-neon",
+   "search": "v-discharge",
+   "n": 3
+  },
+  {
+   "shot": "m-ln2",
+   "search": "v-ln2",
+   "n": 1
+  },
+  {
+   "shot": "m-ln2b",
+   "search": "v-ln2",
+   "n": 2
+  },
+  {
+   "shot": "m-stm",
+   "search": "v-microscope",
+   "n": 4
+  },
+  {
+   "shot": "m-afm",
+   "search": "v-microscope",
+   "n": 10
+  },
+  {
+   "shot": "c-cloudhome",
+   "search": "v-proton",
+   "n": 4
+  },
+  {
+   "shot": "c-am241",
+   "search": "v-alpha",
+   "n": 2
+  },
+  {
+   "shot": "c-abg",
+   "search": "v-alpha",
+   "n": 3
+  },
+  {
+   "shot": "e-bern2",
+   "search": "v-bern",
+   "n": 1
+  },
+  {
+   "shot": "e-bern4",
+   "search": "v-bern",
+   "n": 3
+  },
+  {
+   "shot": "p-milk",
+   "search": "v-microscope",
+   "n": 7
+  },
+  {
+   "shot": "e-random",
+   "search": "v-randomwalk",
+   "n": 1
+  }
+ ]
+}
