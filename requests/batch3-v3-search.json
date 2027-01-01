@@ -1,0 +1,204 @@
+{
+ "slug": "batch3",
+ "mode": "search",
+ "searches": [
+  {
+   "id": "v-cathode",
+   "query": "video: cathode ray tube",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-crookes",
+   "query": "video: Crookes tube",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-maltese",
+   "query": "video: Maltese cross tube",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-beamdeflect",
+   "query": "video: electron beam magnet",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-teltron",
+   "query": "video: fine beam tube",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-discharge",
+   "query": "video: gas discharge tube",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-fim",
+   "query": "video: field ion microscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-stm",
+   "query": "video: scanning tunneling microscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-tungsten",
+   "query": "video: tungsten filament",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-ln2",
+   "query": "video: liquid nitrogen",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-atomsee",
+   "query": "video: atoms microscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-neutron",
+   "query": "video: neutron",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-cherenkov",
+   "query": "video: Cherenkov reactor",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-paraffin",
+   "query": "video: paraffin wax",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-polonium",
+   "query": "video: radioactive source",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-proton",
+   "query": "video: cloud chamber",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-ink",
+   "query": "video: ink in water",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-diffusion",
+   "query": "video: diffusion",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-randomwalk",
+   "query": "video: random walk",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-bern",
+   "query": "video: Bern",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-gamboge",
+   "query": "video: gamboge",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  },
+  {
+   "id": "v-microscope",
+   "query": "video: microscope",
+   "sources": [
+    "wikimedia"
+   ],
+   "limit": 10,
+   "orientation": "any"
+  }
+ ]
+}
