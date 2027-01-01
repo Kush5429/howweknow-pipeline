@@ -1,0 +1,32 @@
+{
+ "slug": "batch3-motion4",
+ "mode": "fetch",
+ "candidates_slug": "batch3",
+ "fetch": [
+  {
+   "shot": "t-kr",
+   "search": "v-discharge",
+   "n": 2
+  },
+  {
+   "shot": "t-xe",
+   "search": "v-discharge",
+   "n": 4
+  },
+  {
+   "shot": "m-stm",
+   "search": "v-microscope",
+   "n": 4
+  },
+  {
+   "shot": "c-am241",
+   "search": "v-alpha",
+   "n": 2
+  },
+  {
+   "shot": "p-milk",
+   "search": "v-microscope",
+   "n": 7
+  }
+ ]
+}
