@@ -394,7 +394,7 @@ def run_fetch(slug: str, request: dict) -> int:
                     for q in ("720p.vp9.webm", "480p.vp9.webm", "360p.vp9.webm"):
                         url = f"{vid[1]}/transcoded/{vid[2]}/{vid[3]}/{vid[3]}.{q}"
                         try:
-                            data = _request(url)
+                            data = _request(url, limit=80 * 1024 * 1024)  # long clips: allow up to 80 MB (GitHub's limit is 100 MB)
                             break
                         except FetchError:
                             data = None
