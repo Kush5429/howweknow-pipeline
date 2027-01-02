@@ -549,7 +549,14 @@ def main(argv: list[str]) -> int:
         print(f"mode must be search, fetch or generate, got {mode!r}", file=sys.stderr)
         return 2
     print(f"done with {failures} failure(s)")
-    return 1 if failures and mode in ("fetch", "generate") else 0
+    if not failures or mode == "search":
+        return 0
+    total = len(request.get(mode, []))
+    if failures < total:
+        # Some items landed: warn (no red run, no failure mail) and let the rest be committed.
+        print(f"::warning::{slug}: {failures} of {total} item(s) could not be fetched; see the errors above")
+        return 0
+    return 1
 
 
 if __name__ == "__main__":
